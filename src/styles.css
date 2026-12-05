@@ -258,6 +258,12 @@ svg { display: block; }
 /* ---- bottom bars ------------------------------------------------------- */
 .bottom-left { position: absolute; z-index: 4; bottom: 24px; left: var(--panel-left); display: flex; gap: 12px; }
 .bottom-left .round-btn { width: 60px; height: 60px; border-radius: 50%; font-size: 30px; }
+.round-btn:disabled { opacity: 0.45; cursor: default; }
+.undo-chip {
+  position: absolute; z-index: 6; left: 50%; bottom: 104px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px;
+  padding: 8px 8px 8px 20px; border-radius: 24px; background: var(--ink); color: #fff6e4; font-weight: 800; box-shadow: var(--shadow);
+}
+.undo-chip button { padding: 6px 16px; border-radius: 18px; background: #ffd27a; color: var(--ink); font-weight: 900; }
 .bottom-right { position: absolute; z-index: 4; bottom: 24px; right: var(--right-pad); display: flex; align-items: center; gap: 18px; }
 .toggle-ui {
   width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-size: 24px; color: var(--ink);

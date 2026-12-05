@@ -1,11 +1,11 @@
 import { signal } from '@preact/signals';
 import { useEffect } from 'preact/hooks';
-import { CATEGORIES, type Catalog, loadCatalog } from './lib/data';
+import { APPEARANCE_SLOTS, CATEGORIES, type Catalog, type EquipSlot, loadCatalog } from './lib/data';
 import { t, type StringKey } from './lib/i18n';
 import { analyse, decodeShare } from './lib/outfit';
 import {
   activeFilterCount, catalog, category, focusMode, focused, openInfo, outfit, panel,
-  query, target, wishlist,
+  query, resetOutfit, target, undoOutfit, undoReset, wishlist,
 } from './state';
 import { Doll3D } from './components/Doll3D';
 import { Icon, Icons } from './components/icons';
@@ -135,7 +135,23 @@ function DressUp({ catalog: c }: { catalog: Catalog }) {
         <button class="round-btn" onClick={() => (panel.value = 'compare')} aria-label={t('compare')} title={t('compare')}>
           <Icons.compare />
         </button>
+        <button
+          class="round-btn"
+          onClick={resetOutfit}
+          aria-label={t('resetOutfit')}
+          title={t('resetOutfit')}
+          disabled={!Object.keys(outfit.value).some((s) => !APPEARANCE_SLOTS.includes(s as EquipSlot))}
+        >
+          <Icons.reset />
+        </button>
       </div>
+
+      {undoOutfit.value && (
+        <div class="undo-chip" role="status">
+          {t('outfitReset')}
+          <button onClick={undoReset}>{t('undo')}</button>
+        </div>
+      )}
 
       <div class="bottom-right">
         <button

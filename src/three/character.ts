@@ -6,11 +6,12 @@ import {
 } from 'three';
 import { COLOR_HEX, type Catalog, type EquipSlot, imageUrl, type Item } from '../lib/data';
 import type { Outfit } from '../lib/outfit';
-import { arm, B, capsule, ellipsoid, headPatch, headPoint, latheShape, leg, torsoGeometry, torsoR, torsoShell, tube } from './body';
+import { arm, B, capsule, ellipsoid, headPatch, headPoint, LAYER, latheShape, leg, torsoGeometry, torsoR, torsoShell, tube } from './body';
 import { FACE, paintFace } from './face';
 import {
-  backKind, bottomKind, faceKind, hairKind, hatKind, onePieceKind, shoeKind, sockKind, topKind,
+  backKind, bottomKind, faceKind, type HairSpec, hairSpec, hatKind, onePieceKind, type ShoeKind, shoeKind, sockKind, topKind,
 } from './kinds';
+import { buildHair, earringX, type HairCover, hairCrown, hairSide } from './hair';
 import { cutout, loadTexture, planarUV, plain, printed, setMap, toonRamp } from './material';
 
 export const DEFAULT_SKIN = '#f3d6bd';
@@ -51,7 +52,8 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
     return m;
   };
   /** Flat cut-outs that turn to face the camera (see applyBillboards). */
-  const addBillboard = (at: Vector3, outward: number, mesh: Mesh, front = 0) => {
+  const addBillboard = (at: Vector3, outward: number, mesh: Mesh, front = 0, name = 'billboard') => {
+    mesh.name = name;
     const pivot = new Group();
     pivot.position.copy(at);
     pivot.userData.billboard = { outward, side: Math.sign(at.x), front };
@@ -107,30 +109,42 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
   add(headPatch(B.headR + 0.002, FACE.phiStart, FACE.phiLength, FACE.thetaStart, FACE.thetaLength), faceMat, 'face');
 
   // ---- hair ------------------------------------------------------------
-  buildHair(hairstyle, hairColor, add);
+  const hat = get('headwear');
+  const onepiece = get('onepiece');
+  const hatK = hat ? hatKind(hat) : null;
+  const cover: HairCover =
+    hatK === 'helmet' || (onepiece && onePieceKind(onepiece) === 'onesie') ? 'hood'
+      : hatK === 'band' ? 'band'
+        : hatK && hatK !== 'dome' ? 'crown' : 'none';
+  const hs = hairSpec(hairstyle);
+  const faceItem = get('face');
+  const ear = get('ear') ?? (faceItem && faceKind(faceItem) === 'earring' ? faceItem : undefined);
+  buildHair(hs, hairColor, hairstyle ? `hairstyle:${hairstyle.id}` : 'hair', cover, add, Boolean(ear));
 
   // ---- clothes ---------------------------------------------------------
-  const onepiece = get('onepiece');
   const top = get('top');
   const bottom = get('bottom');
 
   if (onepiece) garment(onepiece, onePieceParts(onepiece));
-  if (!onepiece && !top) add(torsoShell(0.62, 1.02, 0.01), plain(BASE_TOP), 'base');
+  if (!onepiece && !top) add(torsoShell(0.62, 1.02, LAYER.underwear), plain(BASE_TOP), 'base');
   if (!onepiece && !bottom) {
     const mat = plain(BASE_BOTTOM);
-    add(torsoShell(0.545, 0.7, 0.013), mat, 'base');
+    add(torsoShell(0.545, 0.7, LAYER.underwear + 0.003), mat, 'base');
     for (const s of SIDES) add(tube(new Vector3(s * B.legX, 0.5, 0), new Vector3(s * B.legX, 0.62, 0), B.legR + 0.018), mat, 'base');
   }
 
   const socks = get('socks');
-  if (socks) garment(socks, sockParts(socks));
   const shoes = get('footwear');
+  const shoeK = shoes ? shoeKind(shoes) : null;
+  if (socks) garment(socks, sockParts(socks, shoeK));
   if (shoes) garment(shoes, shoeParts(shoes));
-  else {
+  if (shoeK === 'sandals' && !socks) for (const s of SIDES) add(sandalFoot(s), skinMat, 'body');
+  if (!shoes && !socks) {
+    // barefoot: soft house slippers
     const mat = plain('#f8f1e4');
     for (const s of SIDES) add(ellipsoid(new Vector3(s * B.legX, 0.05, 0.035), new Vector3(0.082, 0.054, 0.122)), mat, 'base');
   }
-  if (bottom) garment(bottom, bottomParts(bottom));
+  if (bottom) garment(bottom, bottomParts(bottom, shoeK));
   if (top) garment(top, topParts(top));
 
   const gloves = get('hand');
@@ -153,7 +167,7 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
       waits.push(
         loadTexture(url).then((t) => {
           if (!t) return;
-          addBillboard(hand.clone().setZ(0.06), W * 0.28, new Mesh(new PlaneGeometry(W, H).translate(0, H * 0.3, 0), cutout(t)));
+          addBillboard(hand.clone().setZ(0.06), W * 0.28, new Mesh(new PlaneGeometry(W, H).translate(0, H * 0.3, 0), cutout(t)), 0, `handheld:${held.id}`);
         }),
       );
     }
@@ -193,22 +207,20 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
     }
   }
 
-  const faceItem = get('face');
-  const ear = get('ear') ?? (faceItem && faceKind(faceItem) === 'earring' ? faceItem : undefined);
   if (ear) {
     const m1 = plain(accentColor(ear));
     const m2 = plain(baseColor(ear));
     for (const s of SIDES) {
-      // hung just outside the side locks so they stay visible
-      add(ellipsoid(new Vector3(s * 0.47, 1.38, 0.03), new Vector3(0.03, 0.03, 0.03)), m1, `ear:${ear.id}`);
-      add(new OctahedronGeometry(0.06).applyMatrix4(new Matrix4().compose(new Vector3(s * 0.48, 1.28, 0.03), new Quaternion(), new Vector3(0.8, 1.25, 0.8))), m2, `ear:${ear.id}`);
+      // hung at the earlobe, just outside the hair, so they stay visible
+      const x = s * earringX(hs);
+      add(ellipsoid(new Vector3(x, 1.33, 0.1), new Vector3(0.03, 0.03, 0.03)), m1, `ear:${ear.id}`);
+      add(new OctahedronGeometry(0.06).applyMatrix4(new Matrix4().compose(new Vector3(x * 1.02, 1.23, 0.1), new Quaternion(), new Vector3(0.8, 1.25, 0.8))), m2, `ear:${ear.id}`);
     }
   }
 
   if (faceItem && faceKind(faceItem) === 'glasses') buildGlasses(faceItem, add);
 
-  const hat = get('headwear');
-  if (hat) buildHat(hat, garment, addBillboard, waits);
+  if (hat) buildHat(hat, garment, addBillboard, waits, hs);
 
   return {
     group,
@@ -237,18 +249,19 @@ function topParts(it: Item): BufferGeometry[] {
   const kind = topKind(it);
   const parts: BufferGeometry[] = [];
   if (kind === 'sleeveless') {
-    parts.push(torsoShell(0.6, 1.0, 0.018));
+    parts.push(torsoShell(0.6, 1.0, LAYER.top, (y) => (y < 0.66 ? (0.66 - y) * 0.4 : 0)));
     return parts;
   }
   if (kind === 'long') {
-    parts.push(torsoShell(0.52, 1.045, 0.03, (y) => (y < 0.64 ? (0.64 - y) * 0.45 : 0)));
+    // the hem flares out like a coat (the torso itself closes up below the hips)
+    parts.push(torsoShell(0.52, 1.045, LAYER.top + 0.006, (y) => (y < 0.64 ? torsoR(0.64) - Math.max(torsoR(y), 0.05) + (0.64 - y) * 0.35 : 0)));
     for (const s of SIDES) {
       parts.push(sleeve(s, B.armLen - 0.02, B.armR + 0.03, B.armR + 0.038));
       parts.push(shoulderBall(s, 0.088));
     }
     return parts;
   }
-  parts.push(torsoShell(0.6, 1.045, 0.022, (y) => (y < 0.66 ? (0.66 - y) * 0.4 : 0)));
+  parts.push(torsoShell(0.6, 1.045, LAYER.top, (y) => (y < 0.66 ? (0.66 - y) * 0.4 : 0)));
   for (const s of SIDES) {
     parts.push(sleeve(s, 0.15, B.armR + 0.028, B.armR + 0.036));
     parts.push(shoulderBall(s, 0.082));
@@ -274,12 +287,15 @@ function skirtProfile(it: Item, waistY: number, offset: number): [number, number
   return pts;
 }
 
-function bottomParts(it: Item): BufferGeometry[] {
+/** Trousers end above the shoe's collar (or tuck into boots) so the hem never pokes out. */
+function bottomParts(it: Item, shoe: ShoeKind | null = null): BufferGeometry[] {
   const kind = bottomKind(it);
-  if (kind === 'skirt') return [latheShape(skirtProfile(it, 0.75, 0.025), 0.86)];
-  const parts = [torsoShell(0.53, 0.75, 0.026)];
+  const hem = shoe === 'boots' ? 0.2 : shoe === 'sandals' ? 0.19 : shoe ? 0.13 : 0.07;
+  // the waistband sits under any top's hem (y 0.6), so a top always falls over the skirt
+  if (kind === 'skirt') return [latheShape(skirtProfile(it, 0.62, LAYER.bottom), B.torsoDepth)];
+  const parts = [torsoShell(0.53, 0.75, LAYER.bottom)];
   for (const s of SIDES) {
-    if (kind === 'pants') parts.push(legTube(s, 0.07, 0.6, B.legR + 0.02, B.legR + 0.032));
+    if (kind === 'pants') parts.push(legTube(s, hem, 0.6, B.legR + 0.02, B.legR + 0.032));
     else parts.push(legTube(s, 0.4, 0.6, B.legR + 0.035, B.legR + 0.038));
   }
   return parts;
@@ -318,16 +334,28 @@ function onePieceParts(it: Item): BufferGeometry[] {
   return parts;
 }
 
-function sockParts(it: Item): BufferGeometry[] {
+/** The foot standing on a sandal's sole (skin or sock). */
+const sandalFoot = (s: 1 | -1, grow = 0) =>
+  ellipsoid(new Vector3(s * B.legX, 0.072, 0.04), new Vector3(0.08 + grow, 0.05 + grow, 0.12 + grow));
+
+/** Socks/tights. Inside shoes the foot is left out and the leg starts in the shoe's collar; in sandals the foot stands on the sole. */
+function sockParts(it: Item, shoe: ShoeKind | null = null): BufferGeometry[] {
+  const inShoes = shoe === 'shoes' || shoe === 'boots';
   const parts: BufferGeometry[] = [];
   const n = it.name.toLowerCase();
   const tights = sockKind(it) === 'tights';
-  const topY = tights ? 0.62 : n.includes('ankle') ? 0.13 : /(knee|long|over)/.test(n) ? 0.44 : 0.27;
+  const topY = tights ? 0.62 : n.includes('ankle') ? 0.15 : /(knee|long|over)/.test(n) ? 0.44 : 0.27;
+  const r0 = B.legR + (tights ? LAYER.tights : LAYER.socks);
   for (const s of SIDES) {
-    parts.push(legTube(s, 0.06, topY, B.legR + 0.008, B.legR + (tights ? 0.01 : 0.014)));
-    parts.push(ellipsoid(new Vector3(s * B.legX, 0.05, 0.035), new Vector3(0.082, 0.056, 0.124)));
+    parts.push(legTube(s, inShoes ? 0.12 : shoe === 'sandals' ? 0.1 : 0.06, topY, r0, r0 + 0.004));
+    if (shoe === 'sandals') {
+      // rounded heel like the bare foot's, so the sole still shows behind it
+      parts.push(sandalFoot(s, 0.003));
+      parts.push(ellipsoid(new Vector3(s * B.legX, 0.105, 0), new Vector3(B.legR + 0.005, 0.06, B.legR + 0.005)));
+    }
+    else if (!inShoes) parts.push(ellipsoid(new Vector3(s * B.legX, 0.05, 0.035), new Vector3(0.082, 0.056, 0.124)));
   }
-  if (tights) parts.push(torsoShell(0.545, 0.68, 0.009));
+  if (tights) parts.push(torsoShell(0.545, 0.68, LAYER.tights));
   return parts;
 }
 
@@ -337,79 +365,31 @@ function shoeParts(it: Item): BufferGeometry[] {
   for (const s of SIDES) {
     const x = s * B.legX;
     if (kind === 'sandals') {
-      parts.push(new CylinderGeometry(0.09, 0.09, 0.022, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.011, 0.04), new Quaternion(), new Vector3(1, 1, 1.45))));
-      parts.push(tube(new Vector3(x - 0.07, 0.03, 0.08), new Vector3(x + 0.07, 0.03, 0.08), 0.018));
+      // sole wider than the foot all round, so a sock never hides its edge
+      parts.push(new CylinderGeometry(0.1, 0.1, 0.024, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.012, 0.02), new Quaternion(), new Vector3(1, 1, 1.55))));
+      // strap: an arch over the foot, clear of it (and of a sock)
+      parts.push(new TorusGeometry(0.125, 0.016, 8, 24, Math.PI).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.02, 0.07), new Quaternion(), new Vector3(1, 1.1, 1))));
       continue;
     }
     parts.push(ellipsoid(new Vector3(x, 0.058, 0.045), new Vector3(0.094, 0.066, 0.14)));
     parts.push(new CylinderGeometry(0.098, 0.098, 0.026, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.013, 0.045), new Quaternion(), new Vector3(1, 1, 1.45))));
-    if (kind === 'boots') parts.push(legTube(x > 0 ? 1 : -1, 0.06, 0.32, B.legR + 0.032, B.legR + 0.04));
+    const side = x > 0 ? 1 : -1;
+    if (kind === 'boots') parts.push(legTube(side, 0.06, 0.32, B.legR + LAYER.shoe, B.legR + LAYER.shoe + 0.008));
+    else parts.push(legTube(side, 0.05, 0.125, B.legR + LAYER.shoe, B.legR + LAYER.shoe + 0.004)); // collar: socks go inside
   }
   return parts;
 }
 
-// ---- hair ------------------------------------------------------------------
-
 type Adder = (g: BufferGeometry, m: Material, name?: string) => Mesh;
-
-function buildHair(style: Item | undefined, color: string, add: Adder) {
-  const mat = plain(color);
-  const name = style ? `hairstyle:${style.id}` : 'hair';
-  const kind = hairKind(style);
-  const r = B.headR;
-  const put = (g: BufferGeometry) => add(g, mat, name);
-
-  put(headPatch(r + 0.03, 0, Math.PI * 2, 0, 0.98));
-  const backLen = kind === 'bob' ? 2.55 : kind === 'long' ? 2.6 : 2.45;
-  put(headPatch(r + 0.026, Math.PI / 2 + 0.95, Math.PI * 2 - 1.9, 0, backLen));
-  // fringe clumps over the forehead
-  for (let i = -3; i <= 3; i++) {
-    const phi = Math.PI / 2 + i * 0.16;
-    const root = headPoint(r + 0.028, phi, 0.88);
-    const tip = headPoint(r + 0.05, phi + i * 0.025, 1.3 - Math.abs(i) * 0.035);
-    put(tube(root, tip, 0.085, 0.006, false));
-  }
-  // side locks
-  const lockEnd = kind === 'bob' ? 2.15 : kind === 'long' ? 2.2 : 1.85;
-  for (const s of SIDES) {
-    const phi = Math.PI / 2 - s * 0.82;
-    put(tube(headPoint(r + 0.03, phi, 0.95), headPoint(r + 0.05, phi, lockEnd), kind === 'bob' ? 0.1 : 0.075, 0.015, false));
-  }
-  const n = style?.name.toLowerCase() ?? '';
-  if (kind === 'long') put(ellipsoid(new Vector3(0, 1.12, -0.2), new Vector3(0.38, 0.52, 0.14)));
-  if (kind === 'ponytail') {
-    put(ellipsoid(new Vector3(0, 1.66, -0.4), new Vector3(0.07, 0.07, 0.07)));
-    put(capsule(new Vector3(0, 1.6, -0.46), new Vector3(0, 1.08, -0.42), 0.1));
-  }
-  if (kind === 'pigtails') {
-    const braids = n.includes('braid');
-    for (const s of SIDES) {
-      const a = new Vector3(s * 0.43, 1.6, -0.08);
-      const b = new Vector3(s * (braids ? 0.4 : 0.56), braids ? 1.0 : 1.08, -0.06);
-      put(ellipsoid(a, new Vector3(0.075, 0.075, 0.075)));
-      put(capsule(a, b, braids ? 0.065 : 0.1));
-    }
-  }
-  if (kind === 'bun') {
-    if (/(double|twin|space)/.test(n)) for (const s of SIDES) put(ellipsoid(new Vector3(s * 0.3, 1.88, -0.05), new Vector3(0.14, 0.14, 0.14)));
-    else put(ellipsoid(new Vector3(0, 1.97, -0.14), new Vector3(0.17, 0.15, 0.17)));
-  }
-  if (kind === 'curly') {
-    for (let k = 0; k < 14; k++) {
-      const phi = Math.PI / 2 + 0.95 + (k / 13) * (Math.PI * 2 - 1.9);
-      put(ellipsoid(headPoint(r + 0.05, phi, 1.55 + (k % 2) * 0.35), new Vector3(0.1, 0.1, 0.1)));
-    }
-    for (let k = 0; k < 8; k++) put(ellipsoid(headPoint(r + 0.04, (k / 8) * Math.PI * 2, 0.55), new Vector3(0.11, 0.1, 0.11)));
-  }
-}
 
 // ---- headwear / glasses ----------------------------------------------------
 
 function buildHat(
   it: Item,
   garment: (it: Item, parts: BufferGeometry[], facing?: 1 | -1, print?: boolean) => MeshToonMaterial,
-  addBillboard: (at: Vector3, outward: number, mesh: Mesh, front?: number) => void,
+  addBillboard: (at: Vector3, outward: number, mesh: Mesh, front?: number, name?: string) => void,
   waits: Promise<unknown>[],
+  hair: HairSpec,
 ) {
   const kind = hatKind(it);
   const r = B.headR;
@@ -451,20 +431,24 @@ function buildHat(
       const H = Math.min(W / (it.aspect ?? 1.2), 0.72);
       waits.push(
         loadTexture(url).then((t) => {
-          if (t) addBillboard(B.head.clone(), 0, new Mesh(new PlaneGeometry(W, H).translate(0, 0.14 + H * 0.36, 0), cutout(t)), 0.46);
+          // in front of the hair, however full it is
+          if (t) addBillboard(B.head.clone(), 0, new Mesh(new PlaneGeometry(W, H).translate(0, 0.14 + H * 0.36, 0), cutout(t)), 0.46 + hair.volume, `headwear:${it.id}`);
         }),
       );
     }
   } else {
     // band: a thin arc over the head, plus the icon itself as the decoration
-    const band = new TorusGeometry(r + 0.045, 0.026, 10, 48, Math.PI)
+    // over the hair, however full it is; leaning forward, clear of pigtails and buns at the back
+    const phones = /headphones/i.test(it.name);
+    const cupX = hairSide(hair) + 0.05;
+    const band = new TorusGeometry(phones ? cupX : hairCrown(hair) + 0.015, 0.026, 10, 48, Math.PI)
       .applyMatrix4(new Matrix4().makeScale(1, B.headScale.y, 1))
-      .applyMatrix4(new Matrix4().makeRotationX(-0.25))
+      .applyMatrix4(new Matrix4().makeRotationX(0.15))
       .applyMatrix4(new Matrix4().makeTranslation(B.head.x, B.head.y, B.head.z - 0.02));
     const parts: BufferGeometry[] = [band];
-    if (/headphones/i.test(it.name)) {
+    if (phones) {
       for (const s of SIDES) {
-        parts.push(new CylinderGeometry(0.1, 0.1, 0.07, 24).applyMatrix4(new Matrix4().makeRotationZ(Math.PI / 2)).applyMatrix4(new Matrix4().makeTranslation(s * 0.46, 1.47, -0.02)));
+        parts.push(new CylinderGeometry(0.1, 0.1, 0.07, 24).applyMatrix4(new Matrix4().makeRotationZ(Math.PI / 2)).applyMatrix4(new Matrix4().makeTranslation(s * cupX, 1.47, 0.02)));
       }
       garment(it, parts, 1, false);
       return;
@@ -476,7 +460,8 @@ function buildHat(
       const H = Math.min(W / (it.aspect ?? 1.4), 0.6);
       waits.push(
         loadTexture(url).then((t) => {
-          if (t) addBillboard(new Vector3(0, 1.86, -0.02), 0, new Mesh(new PlaneGeometry(W, H).translate(0, H * 0.12, 0), cutout(t)));
+          // brought forward so buns, curls or spikes on the crown never hide it
+          if (t) addBillboard(new Vector3(0, 1.86, -0.02), 0, new Mesh(new PlaneGeometry(W, H).translate(0, H * 0.12, 0), cutout(t)), 0.45 + hair.volume, `headwear:${it.id}`);
         }),
       );
     }

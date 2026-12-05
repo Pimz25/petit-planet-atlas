@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { buildCatalog, type Item, type RawItem } from '../lib/data';
 import {
-  backKind, bottomKind, faceKind, hairKind, hatKind, onePieceKind, shoeKind, sockKind, topKind,
+  backKind, bottomKind, DEFAULT_HAIR, faceKind, hairKind, hairSpec, hatKind, onePieceKind, shoeKind, sockKind, topKind,
 } from './kinds';
 
 const item = (name: string, slot = 'Tops'): Item =>
@@ -65,6 +65,13 @@ describe('real catalogue', () => {
   it('every item with an image has a self-hosted copy for WebGL', () => {
     const missing = c.items.filter((i) => i.image && !i.thumb);
     expect(missing.map((i) => i.id)).toEqual([]);
+  });
+  it('every hairstyle gets its own look (fringe, locks, volume, extras)', () => {
+    const hair = c.items.filter((i) => i.equip === 'hairstyle');
+    const specs = hair.map((h) => JSON.stringify(hairSpec(h)));
+    const dupes = specs.flatMap((s, i) => specs.slice(i + 1).flatMap((t, j) => (s === t ? [`${hair[i].name} = ${hair[i + 1 + j].name}`] : [])));
+    expect(dupes).toEqual([]);
+    expect(specs).not.toContain(JSON.stringify(DEFAULT_HAIR));
   });
   it('every thumbnail has an aspect ratio and a palette', () => {
     for (const i of c.items.filter((x) => x.thumb)) {

@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "scrape": "python3 scripts/scrape.py"
+    "scrape": "python3 scripts/scrape.py",
+    "fitcheck": "node scripts/fitcheck.cjs"
   },
   "dependencies": {
     "@fontsource/nunito": "^5.3.0",

@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Dev-only page used by scripts/fitcheck.cjs (not part of the built site). -->
+<html>
+  <body>
+    <script type="module">
+      import { loadCatalog } from '/src/lib/data.ts';
+      import { runFitCheck } from '/src/three/fitcheck.ts';
+      window.fitcheck = async () => runFitCheck(await loadCatalog(), (s) => window.progress?.(s));
+      // debug: render outfits given by item names, e.g. shot([{ footwear: 'Classic Black Flip-Flops' }], [0, 90])
+      const { snapshot } = await import('/src/three/stage.ts');
+      window.shot = async (outfits, angles = [0, 90, 180, 270], w = 200, h = 360) => {
+        const cat = await loadCatalog();
+        const byName = new Map(cat.items.map((i) => [i.name, i.id]));
+        const out = [];
+        for (const o of outfits) {
+          const outfit = Object.fromEntries(Object.entries(o).map(([k, v]) => [k, byName.get(v) ?? v]));
+          for (const a of angles) out.push(await snapshot(outfit, cat, w, h, a));
+        }
+        return out;
+      };
+      const { debugMask } = await import('/src/three/fitcheck.ts');
+      window.maskshot = async (outfits, prefix, angles = [0, 90, 180, 270]) => {
+        const cat = await loadCatalog();
+        const byName = new Map(cat.items.map((i) => [i.name, i.id]));
+        const out = [];
+        for (const o of outfits) {
+          const outfit = Object.fromEntries(Object.entries(o).map(([k, v]) => [k, byName.get(v) ?? v]));
+          out.push(...(await debugMask(cat, outfit, prefix, angles)));
+        }
+        return out;
+      };
+      window.ready = true;
+    </script>
+  </body>
+</html>

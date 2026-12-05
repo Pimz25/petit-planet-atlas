@@ -82,3 +82,13 @@ Yêu cầu: vẽ lại nhân vật + đồ bằng 3D; kiểm tra kích thước 
 Kết quả kiểm tra kích thước: icon gốc khác nhau rất nhiều (canvas 48–512px, phần có hình chiếm 35–100%) ngay trong cùng tab → không dùng kích thước icon. Cách làm: cắt icon sát viền lúc scrape, còn kích thước món trên người lấy từ khuôn theo loại, dựng từ số đo cơ thể → mọi món cùng loại có cùng cỡ và vừa người. Đã render toàn bộ ~680 món thành bảng ảnh theo tab để soát và sửa (mũ lưỡi trai bị tóc che, khuyên tai bị tóc mai che, váy in hoạ tiết ra sau lưng, …).
 
 Quy trình: làm trên branch → chụp màn hình gửi người dùng → người dùng duyệt → mới merge vào `main` (tự deploy).
+
+## 5. Update 2 – Sửa lỗi đồ/tóc không vừa + nút reset (branch `feature/3d-doll`)
+Người dùng báo: đổi tóc không hiện (đầu tròn che mất), giày bị tất che khi thay đồ; yêu cầu kiểm tra lại từng phép thử trên toàn bộ items và thêm nút đưa đồ về mặc định.
+
+Cách làm: viết công cụ `npm run fitcheck` kiểm tra tự động mọi món và mọi cặp chồng lớp (xem README). Lần chạy đầu: 608 nhóm lỗi. Sửa:
+- Tóc: dựng lại toàn bộ, mọi phần nằm ngoài đầu; mỗi kiểu một công thức riêng (thêm afro, locs ngắn/dài, tóc dài gợn sóng, gai vuốt ngược); dưới mũ chân tóc mái/tóc mai bắt đầu dưới vành mũ.
+- Lớp đồ theo thứ tự cố định; tất trong giày bắt đầu từ cổ giày; dép xỏ ngón có đế rộng hơn bàn chân, quai vòng qua mu bàn chân; quần dừng trên giày; váy bắt đầu dưới gấu áo; áo khoác dài xoè ở gấu.
+- Băng đô và hình trang trí đặt trước tóc; tai nghe ôm ngoài tóc; khuyên tai treo ngoài tóc, tóc xoăn/locs chừa chỗ tai.
+- Mắt Dewy/Sunlit và lông mày mặc định vẽ khác nhau.
+Lần chạy cuối: 0 lỗi; 6 phần che nhỏ đúng vật lý được ghi kèm lý do trong báo cáo.

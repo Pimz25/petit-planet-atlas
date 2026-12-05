@@ -24,6 +24,20 @@ export const B = {
   handR: 0.062,
 };
 
+/**
+ * How far each layer sits outside the skin. Inner layers are always closer to
+ * the body than outer ones, so an outer garment can never be covered by an
+ * inner one: skin < tights < socks < bottoms < tops < shoes.
+ */
+export const LAYER = {
+  underwear: 0.01,
+  tights: 0.008,
+  socks: 0.012,
+  bottom: 0.02,
+  top: 0.032,
+  shoe: 0.03,
+};
+
 // Torso radius by height: [y, r]
 const TORSO: [number, number][] = [
   [0.54, 0.0], [0.555, 0.11], [0.59, 0.175], [0.64, 0.19], [0.72, 0.168],

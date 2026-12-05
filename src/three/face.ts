@@ -67,12 +67,15 @@ function drawnEye(ctx: CanvasRenderingContext2D, cx: number, cy: number, color: 
     ctx.restore();
     return;
   }
-  const ry = n.includes('square') ? 34 : 44;
+  const dewy = n.includes('dewy');
+  const sunlit = n.includes('sunlit');
+  const ry = n.includes('square') ? 34 : dewy ? 48 : 44;
   ctx.fillStyle = '#fffdf8';
   ctx.beginPath();
   ctx.ellipse(0, 0, 34, ry, 0, 0, Math.PI * 2);
   ctx.fill();
-  ctx.fillStyle = color;
+  // sunlit eyes: a warm golden iris whatever the eye colour
+  ctx.fillStyle = sunlit ? '#f0a531' : color;
   ctx.beginPath();
   ctx.ellipse(0, 6, 28, ry - 6, 0, 0, Math.PI * 2);
   ctx.fill();
@@ -80,10 +83,30 @@ function drawnEye(ctx: CanvasRenderingContext2D, cx: number, cy: number, color: 
   ctx.beginPath();
   ctx.ellipse(0, 12, 14, ry - 22, 0, 0, Math.PI * 2);
   ctx.fill();
+  if (sunlit) {
+    // sun-ray ring round the pupil
+    ctx.strokeStyle = '#fff1b8';
+    ctx.lineWidth = 4;
+    for (let k = 0; k < 8; k++) {
+      const a = (k / 8) * Math.PI * 2;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * 12, 12 + Math.sin(a) * 12);
+      ctx.lineTo(Math.cos(a) * 24, 12 + Math.sin(a) * 24);
+      ctx.stroke();
+    }
+  }
   ctx.fillStyle = '#fff';
   ctx.beginPath();
-  ctx.arc(-10, -10, 10, 0, Math.PI * 2);
+  ctx.arc(-10, -10, dewy ? 15 : 10, 0, Math.PI * 2);
   ctx.fill();
+  if (dewy) {
+    // watery shine along the lower lid
+    ctx.globalAlpha = 0.85;
+    ctx.beginPath();
+    ctx.ellipse(0, ry - 14, 24, 7, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.globalAlpha = 1;
+  }
   ctx.globalAlpha = 0.8;
   ctx.beginPath();
   ctx.arc(10, 20, 5, 0, Math.PI * 2);
@@ -132,9 +155,14 @@ function brow(ctx: CanvasRenderingContext2D, cx: number, cy: number, name: strin
     } else if (n.includes('short')) {
       ctx.moveTo(-18, 4);
       ctx.quadraticCurveTo(0, -12, 18, 4);
-    } else {
+    } else if (n) {
       ctx.moveTo(-28, 6);
       ctx.quadraticCurveTo(0, -14, 28, 6);
+    } else {
+      // default brows (none chosen): soft, thin and a little higher than "Standard Rounded"
+      ctx.lineWidth = 5;
+      ctx.moveTo(-26, -6);
+      ctx.quadraticCurveTo(0, -20, 26, -6);
     }
     ctx.stroke();
   }

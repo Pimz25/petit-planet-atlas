@@ -11,7 +11,7 @@ import { applyBillboards, type Built, buildCharacter } from './character';
 
 const OUTLINE = { defaultThickness: 0.0045, defaultColor: new Color('#5a3c2c').toArray() as [number, number, number], defaultAlpha: 0.9 };
 
-function makeScene() {
+export function makeScene() {
   const scene = new Scene();
   const camera = new PerspectiveCamera(28, 300 / 540, 0.1, 50);
   camera.position.set(0, 1.2, 5.8);

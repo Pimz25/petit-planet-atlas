@@ -86,3 +86,76 @@ export function hairKind(it: Item | undefined): HairKind {
   if (has(n, /(long|tresses|straight|flowing|cascade)/i)) return 'long';
   return 'short';
 }
+
+// ---- hairstyles -----------------------------------------------------------
+// Every hairstyle gets its own combination of fringe, volume, side locks and
+// extras, read from its name, so switching hairstyles always shows a change.
+// Names without a known keyword still get a stable variation (hash of the id).
+
+export type Fringe = 'clumps' | 'blunt' | 'parted' | 'swept' | 'spiky' | 'none';
+export type Locks = 'short' | 'bob' | 'flip' | 'long' | 'none';
+export type HairExtra =
+  | 'none' | 'pigtails-high' | 'pigtails-low' | 'braids' | 'ponytail' | 'bun' | 'double-bun'
+  | 'curly' | 'long' | 'side-curls' | 'puff' | 'locs-short' | 'locs-long' | 'waves' | 'quills';
+
+export interface HairSpec {
+  fringe: Fringe;
+  /** direction of a swept fringe: 1 towards the character's left */
+  sweep: 1 | -1;
+  /** extra radius for fuller hair */
+  volume: number;
+  locks: Locks;
+  extra: HairExtra;
+  ahoge: boolean;
+  spikes: boolean;
+}
+
+function hash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return h >>> 0;
+}
+
+export const DEFAULT_HAIR: HairSpec = { fringe: 'clumps', sweep: 1, volume: 0, locks: 'short', extra: 'none', ahoge: false, spikes: false };
+
+export function hairSpec(it: Item | undefined): HairSpec {
+  if (!it) return DEFAULT_HAIR;
+  const n = it.name.toLowerCase();
+  const h = hash(it.id);
+  const kind = hairKind(it);
+
+  let extra: HairExtra = 'none';
+  if (kind === 'bun') extra = /(double|twin|space)/.test(n) ? 'double-bun' : 'bun';
+  else if (kind === 'pigtails') extra = /braid/.test(n) ? 'braids' : /high/.test(n) || /waltz/.test(n) ? 'pigtails-high' : 'pigtails-low';
+  else if (kind === 'ponytail') extra = 'ponytail';
+  else if (kind === 'curly') extra = /princess|twin/.test(n) ? 'side-curls' : /puff|afro/.test(n) ? 'puff' : /locs/.test(n) ? (/short/.test(n) ? 'locs-short' : 'locs-long') : 'curly';
+  else if (kind === 'long') extra = /(tresses|wav)/.test(n) ? 'waves' : 'long';
+  if (/sonic/.test(n)) extra = 'quills';
+  if (/twin-tailed|princess curls/.test(n)) extra = 'side-curls';
+
+  let fringe: Fringe;
+  if (/slick/.test(n)) fringe = 'none';
+  else if (/(bowl|with fringe|bangs|blunt)/.test(n)) fringe = 'blunt';
+  else if (/(curtain|side-part|part|tresses|pleiades)/.test(n)) fringe = 'parted';
+  else if (/(spiky|rebel|choppy|passionate|solar|shaggy)/.test(n)) fringe = 'spiky';
+  else if (/(side|swept|flippy|silky|messy|bob|sonic)/.test(n)) fringe = 'swept';
+  else fringe = (['clumps', 'swept', 'parted', 'blunt'] as const)[h % 4];
+
+  let locks: Locks = 'short';
+  if (/flippy/.test(n)) locks = 'flip';
+  else if (kind === 'bob') locks = 'bob';
+  else if (/pleiades/.test(n)) locks = 'flip';
+  else if (extra === 'long' || extra === 'waves') locks = 'long';
+  else if (/(crop|slick|spiky)/.test(n)) locks = 'none';
+
+  const volume = extra === 'puff' ? 0.09 : /(puff|curl|locs|flare|shaggy|messy|cloud)/.test(n) ? 0.035 : ((h >> 3) % 3) * 0.008;
+  return {
+    fringe,
+    sweep: /left/.test(n) ? 1 : /right/.test(n) ? -1 : (h >> 5) % 2 ? 1 : -1,
+    volume,
+    locks,
+    extra,
+    ahoge: /(perky|ahoge|sprig|starry|choppy|pleiades)/.test(n),
+    spikes: /(rebel|solar|passionate)/.test(n), // 'spiky front' is spiky at the front only
+  };
+}

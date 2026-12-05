@@ -1,6 +1,6 @@
 // App-wide state (signals) persisted to localStorage.
 import { computed, effect, signal } from '@preact/signals';
-import type { Catalog, CategoryId, Item } from './lib/data';
+import { APPEARANCE_SLOTS, type Catalog, type CategoryId, type EquipSlot, type Item } from './lib/data';
 import type { Outfit, Ownership, Wishlist } from './lib/outfit';
 import { wear } from './lib/outfit';
 
@@ -76,6 +76,29 @@ export function tryOn(item: Item) {
   const before = outfit.value[item.equip];
   outfit.value = wear(outfit.value, item);
   focused.value = before === item.id ? null : item.id;
+}
+
+/** The outfit before the last reset, while its "Undo" is offered. */
+export const undoOutfit = signal<Outfit | null>(null);
+let undoTimer: ReturnType<typeof setTimeout> | undefined;
+
+/** Take off all clothes and accessories; appearance (hair, eyes, skin…) stays. */
+export function resetOutfit() {
+  const before = outfit.value;
+  const kept: Outfit = {};
+  for (const [slot, id] of Object.entries(before)) if (APPEARANCE_SLOTS.includes(slot as EquipSlot)) kept[slot as EquipSlot] = id;
+  if (Object.keys(kept).length === Object.keys(before).length) return; // nothing to take off
+  outfit.value = kept;
+  focused.value = null;
+  undoOutfit.value = before;
+  clearTimeout(undoTimer);
+  undoTimer = setTimeout(() => (undoOutfit.value = null), 6000);
+}
+
+export function undoReset() {
+  if (undoOutfit.value) outfit.value = undoOutfit.value;
+  undoOutfit.value = null;
+  clearTimeout(undoTimer);
 }
 
 export function setOwnership(id: string, state: Ownership | null) {

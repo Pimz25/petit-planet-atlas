@@ -119,6 +119,12 @@ export const Icons = {
       <path d="M8 7V6a4 4 0 0 1 8 0v1h3.2l1 14H3.8l1-14Zm2 0h4V6a2 2 0 0 0-4 0Z" />
     </S>
   ),
+  reset: (p: P) => (
+    <S {...p} fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" />
+      <path d="M4.2 3.6v4.6h4.6" />
+    </S>
+  ),
   eye: (p: P) => (
     <S {...p}>
       <path d="M12 5c5 0 8.6 3.6 10 7-1.4 3.4-5 7-10 7S3.4 15.4 2 12c1.4-3.4 5-7 10-7Zm0 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" />

@@ -13,6 +13,7 @@ Web "thử đồ" cho người chơi **Petit Planet**: phối thử clothing tr�
 | Ô tìm kiếm | Tìm trên toàn bộ ~680 món (theo tên, set, nguồn, style, màu) |
 | Nút phễu (dưới trái) | Lọc theo Style / Color / Quality / Source / Set / trạng thái Wishlist |
 | Nút nửa tròn (dưới trái) | So sánh 2 outfit cạnh nhau |
+| Nút mũi tên vòng (dưới trái) | Cởi hết đồ về mặc định (giữ tóc, mắt, lông mày, màu da). Có nút **Undo** trong 6 giây |
 | **Style Check** | Chọn style mục tiêu → điểm % khớp, gắn cờ món lệch style, biểu đồ style, bảng màu, tiến độ set, số món chưa có |
 | **Save** | Lưu outfit vào "My Outfits" và lấy link chia sẻ |
 | Nút mắt | Ẩn bảng để ngắm hình nhân |
@@ -53,6 +54,16 @@ Cấu trúc:
   - `character.ts`: dựng nhân vật + đồ; icon món đồ in ở mặt trước, mặt sau/bên dùng màu chủ đạo của icon.
   - `face.ts`: vẽ mặt (mắt, lông mày, miệng, hình dán) lên canvas.
   - `stage.ts`: renderer, ánh sáng, viền toon, xoay 0–360°, ảnh chụp nhỏ cho outfit đã lưu.
+  - `hair.ts`: tóc 3D dựng từ "công thức" của từng kiểu (mái, độ phồng, tóc mai, búi/đuôi/xoăn…) để 29 kiểu tóc đều khác nhau; dưới mũ thì phần đỉnh tóc được bỏ để không đâm xuyên mũ.
+  - Thứ tự lớp (`LAYER` trong `body.ts`): da < quần tất < tất < quần/váy < áo < giày. Lớp trong luôn sát người hơn lớp ngoài nên không bao giờ che lớp ngoài.
+  - `fitcheck.ts`: kiểm tra tự động độ vừa (xem dưới).
+
+Kiểm tra độ vừa tự động: `npm run fitcheck` (cần Playwright + Chromium) render nhân vật thật cho **mọi** món và mọi cặp món chồng lớp, từ 4 góc, rồi ghi `docs/fitcheck-report.md`:
+1. mỗi món đều nhìn thấy được khi mặc (không bị đầu, thân hay đồ mặc định che);
+2. lớp trong không che lớp ngoài: tất/giày, tất/quần, quần/áo, quần/giày, váy/giày, tóc/mũ, tóc/khuyên tai, tóc/kính;
+3. 29 kiểu tóc đều khác nhau.
+
+Đo bằng mặt nạ: món cần đo tô đỏ, mọi thứ khác tô đen, đếm điểm đỏ, nên màu đồ không ảnh hưởng. Món cùng hình dạng chỉ render một lần. Vài phần che nhỏ đúng vật lý được ghi riêng trong mục "Accepted" của báo cáo kèm lý do.
 - `src/components/Doll3D.tsx`: khung nhân vật 3D (kéo để xoay, thanh trượt độ, nút quay về chính diện); không có WebGL thì dùng hình nhân SVG cũ (`Doll.tsx`).
 - `public/items/`: ảnh icon đã cắt sát viền (tối đa 256px) do scraper tạo; cần tự host vì WebGL không đọc được ảnh từ CDN wiki (không có CORS).
 - `src/styles.css`: toàn bộ giao diện (desktop ngang + mobile dọc).
