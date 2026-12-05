@@ -1,0 +1,53 @@
+# Petit Planet Wardrobe
+
+Web "thử đồ" cho người chơi **Petit Planet**: phối thử clothing trên hình nhân chibi, chấm độ hợp với style mục tiêu, đánh dấu món định mua / đã có, lưu và chia sẻ outfit, trước khi bỏ tiền mua trong game.
+
+*A fan-made try-on tool for Petit Planet clothing. Not affiliated with HoYoverse. Item data and images come from [petitplanetwiki.net](https://petitplanetwiki.net/clothing/).*
+
+## Dùng thế nào
+
+| Vùng trên màn hình | Chức năng |
+|---|---|
+| Thanh tối bên trái | Chọn nhóm: Outfits (set + outfit đã lưu), One-Pieces, Tops, Bottoms, Socks, Footwear, Accessories, Appearance, Wishlist |
+| Lưới thẻ móc treo | Bấm để mặc / bấm lần nữa để cởi. Màu vòng móc = quality (vàng Gold, tím Purple, xanh Green, xám Gray). Nút **i** mở thông tin chi tiết |
+| Ô tìm kiếm | Tìm trên toàn bộ ~680 món (theo tên, set, nguồn, style, màu) |
+| Nút phễu (dưới trái) | Lọc theo Style / Color / Quality / Source / Set / trạng thái Wishlist |
+| Nút nửa tròn (dưới trái) | So sánh 2 outfit cạnh nhau |
+| **Style Check** | Chọn style mục tiêu → điểm % khớp, gắn cờ món lệch style, biểu đồ style, bảng màu, tiến độ set, số món chưa có |
+| **Save** | Lưu outfit vào "My Outfits" và lấy link chia sẻ |
+| Nút mắt | Ẩn bảng để ngắm hình nhân |
+
+Quy tắc slot giống game: mặc One-Piece/Costume sẽ cởi Top + Bottom, và ngược lại.
+
+Outfit, wishlist và outfit đã lưu nằm trong trình duyệt (localStorage). Không cần đăng nhập, không có server.
+
+### Giới hạn
+- Game không công bố sprite nhân vật, nên hình nhân là **bản phác "paper doll"**: icon từng món được ghim lên hình chibi tự vẽ. Đủ để xem phối màu và style, không phải hình 3D chính xác.
+- Wiki còn thiếu dữ liệu vì game mới ra (nhiều món chưa có style/set/màu). Món chưa có style được tính là "chưa rõ", **không** bị tính là lệch style.
+
+## Dữ liệu tự cập nhật
+Workflow `Refresh item data` chạy **mỗi thứ Hai lúc 9:43 sáng (giờ VN)**: đọc lại bảng wiki (1 request), nếu có thay đổi thì commit `public/data/clothing.json` và deploy lại web. Có thể chạy tay: tab **Actions** → *Refresh item data* → **Run workflow**.
+
+## Bật web lần đầu (GitHub Pages)
+1. Repo → **Settings** → **Pages** → *Build and deployment* → Source: **GitHub Actions**.
+2. Tab **Actions** → *Deploy* → **Run workflow** (hoặc push lên `main`).
+3. Link web: `https://<tên-user>.github.io/<tên-repo>/`.
+
+## Dành cho dev / agent
+```bash
+npm install          # cài thư viện
+npm run dev          # chạy local tại http://localhost:5173
+npm test             # unit test (quy tắc slot, chấm điểm, link chia sẻ, dữ liệu)
+npm run build        # build ra dist/
+python3 scripts/scrape.py   # lấy lại dữ liệu từ wiki (cần Pillow để tính màu tóc/mắt/da)
+```
+
+Cấu trúc:
+- `scripts/scrape.py`: parse bảng wiki thành `public/data/clothing.json`, in diff so với lần trước.
+- `src/lib/data.ts`: kiểu dữ liệu, map slot wiki → slot mặc, chia "Accessories" thành Headwear/Face/Ear/Hand/Handheld/Back.
+- `src/lib/outfit.ts`: quy tắc mặc đồ, phân tích outfit, mã hoá link chia sẻ.
+- `src/lib/i18n.ts`: chuỗi giao diện. Thêm ngôn ngữ = copy khối `en`, dịch, thêm vào `LANGS`.
+- `src/components/Doll.tsx`: hình nhân SVG + vị trí ghim icon từng slot.
+- `src/styles.css`: toàn bộ giao diện (desktop ngang + mobile dọc).
+
+Stack: Vite + Preact + TypeScript, không backend.

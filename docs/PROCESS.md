@@ -1,0 +1,75 @@
+# Process – Petit Planet Wardrobe (try-on web)
+
+## Trạng thái (05/12/2026)
+| Giai đoạn | Trạng thái |
+|---|---|
+| 1. Pipeline dữ liệu (`scripts/scrape.py`, 682 món, màu tóc/mắt/da) | ✅ Xong |
+| 2. Mockup thành spec UI (16 ảnh màn Dress Up trong game) | ✅ Xong, spec nằm trong CLAUDE.md |
+| 3. Khung app Vite + Preact + TS | ✅ Xong |
+| 4. Tính năng: catalog/lọc/tìm, thử đồ + quy tắc slot, Style Check, wishlist, lưu + chia sẻ link, so sánh | ✅ Xong |
+| 5. Test (unit + chụp màn hình desktop/mobile), workflow deploy + cập nhật dữ liệu hằng tuần | ✅ Xong, chờ bật GitHub Pages |
+| Mở rộng: tiếng Việt và các ngôn ngữ khác | ⏳ Đã có khung i18n (`src/lib/i18n.ts`) |
+
+Quyết định đã chốt: dùng link ảnh trực tiếp từ wiki (chỉ tải về tự host nếu ảnh wiki quá tệ); giao diện tiếng Anh trước; hình nhân chibi tự vẽ.
+
+## 0. Kết quả khảo sát nguồn dữ liệu (05/12/2026)
+
+| Nguồn | Trạng thái | Ghi chú |
+|---|---|---|
+| petitplanetwiki.net/clothing | ✅ Đọc được, HTML render sẵn từ server | robots.txt cho phép crawl (`Allow: /`) |
+| img.petitplanetwiki.net | ✅ Ảnh .webp tải được | |
+| meowdb.com | ❌ **Bỏ** | Site chặn tool tự động và yêu cầu xin phép trước khi tái sử dụng dữ liệu (meowdb.com/reuse). Không scrape. |
+
+Những điểm khác với CLAUDE.md:
+- Có **18 bảng, mỗi slot một bảng** (không phải 1 bảng), tổng **682 dòng**.
+- Mỗi `<tr>` có sẵn `data-style`, `data-quality`, `data-colors` (nhiều giá trị ngăn bằng `"; "`), nên **quality lấy thẳng từ attribute**, không phải đoán.
+- Lấy URL ảnh từ `<img src>`, **không cần tự tạo slug**. Có 16 món không có ảnh, nên vẫn cần fallback.
+- Kích thước thumbnail không đồng nhất (79×107 … 512×512), nên ô hiển thị phải dùng `object-fit: contain`.
+- Nhiều trường đang "Pending in-game": set 465, style 92, colors 75, source 27. 5 món thiếu quality.
+- Số món theo slot: Tops 133, Bottoms 103, Accessories 100, Footwear 72, Socks 58, Headwear 56, One-Pieces 42, Hairstyle 29, Eye Style 19, Hand Acc. 12, Face Acc. 11, Costumes 9, Brows 8, Eye Color 7, Skin Tone 7, Back Acc. 6, Eyes 5, Hair Color 5.
+
+## 1. Các giai đoạn
+
+### Giai đoạn 1 – Pipeline dữ liệu (làm được ngay, chưa cần mockup)
+1. `scripts/scrape.py` chỉ dùng stdlib: tải trang 1 lần, parse 18 bảng rồi ghi `data/clothing.json`.
+   - Schema: `id` (slug lấy từ tên file ảnh, hoặc tự sinh nếu không có ảnh), `name`, `slot`, `styles[]`, `set|null`, `colors[]`, `source|null`, `price|null`, `quality|null`, `image|null`.
+   - "Pending in-game" / "No price yet" chuyển thành `null` (không coi là giá trị thật).
+2. Ghi kèm `data/meta.json` (thời điểm scrape, số món, danh sách giá trị filter). Khi chạy lại, script in **diff** (món mới / món đổi / món mất), vì wiki còn thay đổi.
+3. Kiểm tra: đủ 682 dòng, không trùng id, mọi giá trị style/slot/quality nằm trong tập đã biết.
+
+### Giai đoạn 2 – Chuyển mockup thành spec UI (khi nhận được ảnh)
+1. Đọc mockup và rút ra layout, bảng màu, font, component, trạng thái (hover/selected/empty).
+2. Viết `docs/ui-spec.md` ngắn: map từng vùng mockup sang tính năng bên dưới, ghi những chỗ mockup chưa thể hiện.
+3. **Chốt với bạn** trước khi code.
+
+### Giai đoạn 3 – Khung app
+- Đề xuất: **Vite + Preact + TypeScript** (bundle nhỏ, đủ cho state filter/outfit/wishlist), CSS thuần theo token lấy từ mockup. Build ra static, không backend.
+- State: `outfit` (slot → id), `targetStyle`, `wishlist` (id → "want" | "owned"), `savedOutfits[]`, lưu bằng `localStorage`.
+
+### Giai đoạn 4 – Tính năng, theo thứ tự ưu tiên
+1. **Catalog + tìm kiếm + lọc** (Slot / Style / Color / Set / Source / Quality), filter đồng bộ lên URL.
+2. **Bảng thử đồ**: hình nhân chibi + các ô slot, click món để mặc/đổi.
+   - Quy tắc: One-Piece/Costume xoá Tops + Bottoms; chọn Top/Bottom xoá One-Piece/Costume.
+   - Tách nhóm "Trang phục" và nhóm "Ngoại hình" (Hairstyle, Eyes, Brows, Eye/Hair Color, Skin Tone).
+   - Fallback ảnh: ô màu theo `colors[0]` + tên món.
+3. **Phân tích outfit**: chọn style mục tiêu, tính % món khớp, gắn cờ món lệch, vẽ phân bố style, bảng màu, các set đang mặc (và set thiếu món nào).
+   - Món có style `null` tính là "chưa rõ", **không** tính là lệch.
+4. **Wishlist** "định mua" / "đã có" + lọc catalog theo trạng thái.
+5. **Chia sẻ outfit qua URL** (`?o=id1,id2,...&s=Romantic`) + lưu outfit đặt tên.
+6. **So sánh 2 outfit** cạnh nhau (điểm khớp, màu, giá trị cần mua thêm).
+
+### Giai đoạn 5 – Kiểm thử & bàn giao
+- Playwright: chụp màn hình desktop + mobile, đặt cạnh mockup để so; test quy tắc slot, URL share, localStorage.
+- Deploy static (GitHub Pages hoặc artifact claude.ai), có dòng credit nguồn dữ liệu là petitplanetwiki.net.
+
+## 2. Tiêu chí đánh giá thí nghiệm
+- UI bám mockup (so ảnh chụp cạnh nhau).
+- Từ lúc mở trang đến khi có một outfit hoàn chỉnh kèm điểm phù hợp: ≤ 1 phút, không cần hướng dẫn.
+- Cập nhật dữ liệu chỉ cần 1 lệnh (`python3 scripts/scrape.py`) rồi rebuild.
+- Không backend, không đăng nhập, dữ liệu người dùng chỉ nằm trong trình duyệt.
+
+## 3. Câu hỏi mở
+1. Code lưu ở đâu? Container này là tạm thời. Nên có GitHub repo để push, nếu không thì cuối mỗi bước mình gửi file zip.
+2. Ảnh: hotlink thẳng CDN của wiki (nhẹ, luôn mới) hay tải về self-host (ổn định hơn, nhưng là phân phối lại ảnh của game)? Đề xuất: **hotlink + fallback**.
+3. Ngôn ngữ giao diện: tiếng Việt, tiếng Anh, hay song ngữ? (Tên món giữ nguyên tiếng Anh.)
+4. Hình nhân chibi: tự vẽ SVG trung tính, hay mockup của bạn đã có sẵn?

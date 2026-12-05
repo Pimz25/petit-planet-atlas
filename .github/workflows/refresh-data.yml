@@ -1,0 +1,45 @@
+# Once a week: re-read the wiki's clothing table. If anything changed,
+# commit the new data and redeploy the site.
+name: Refresh item data
+
+on:
+  schedule:
+    - cron: '43 2 * * 1' # Mondays 02:43 UTC (09:43 Vietnam time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Scrape wiki
+        run: python3 scripts/scrape.py | tee scrape.log
+      - name: Commit changes
+        id: commit
+        run: |
+          if git diff --quiet -- public/data scripts/swatch-cache.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data scripts/swatch-cache.json
+          git commit -m "Update item data from wiki" -m "$(grep '^diff:' scrape.log || true)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: scrape
+    if: needs.scrape.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
