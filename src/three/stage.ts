@@ -9,13 +9,13 @@ import type { Catalog } from '../lib/data';
 import type { Outfit } from '../lib/outfit';
 import { applyBillboards, type Built, buildCharacter } from './character';
 
-const OUTLINE = { defaultThickness: 0.0045, defaultColor: new Color('#5a3c2c').toArray() as [number, number, number], defaultAlpha: 0.9 };
+const OUTLINE = { defaultThickness: 0.0068, defaultColor: new Color('#46291f').toArray() as [number, number, number], defaultAlpha: 0.9 };
 
 export function makeScene() {
   const scene = new Scene();
   const camera = new PerspectiveCamera(28, 300 / 540, 0.1, 50);
-  camera.position.set(0, 1.2, 5.8);
-  camera.lookAt(0, 1.08, 0);
+  camera.position.set(0, 1.95, 7.6);
+  camera.lookAt(0, 1.48, 0);
 
   scene.add(new HemisphereLight('#fff8ec', '#d9b98c', 1.35));
   const key = new DirectionalLight('#ffffff', 1.5);

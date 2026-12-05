@@ -6,7 +6,9 @@ import {
 } from 'three';
 import { COLOR_HEX, type Catalog, type EquipSlot, imageUrl, type Item } from '../lib/data';
 import type { Outfit } from '../lib/outfit';
-import { arm, B, capsule, ellipsoid, headPatch, headPoint, LAYER, latheShape, leg, torsoGeometry, torsoR, torsoShell, tube } from './body';
+import {
+  arm, armShell, B, ellipsoid, FLOOR_LIFT, handParts, headPatch, headPoint, jaw, LAYER, latheShape, legGeometry, legShell, torsoGeometry, torsoR, torsoShell, tube, Y,
+} from './body';
 import { FACE, paintFace } from './face';
 import {
   backKind, bottomKind, faceKind, type HairSpec, hairSpec, hatKind, onePieceKind, type ShoeKind, shoeKind, sockKind, topKind,
@@ -37,6 +39,7 @@ const SIDES = [-1, 1] as const;
 
 export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
   const group = new Group();
+  group.position.y = FLOOR_LIFT; // feet on the ground
   const waits: Promise<unknown>[] = [];
   const disposables: { geometry: BufferGeometry; material: Material | Material[] }[] = [];
 
@@ -80,17 +83,15 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
 
   // ---- body ------------------------------------------------------------
   add(torsoGeometry(), skinMat, 'body');
-  add(tube(new Vector3(0, 0.98, 0), new Vector3(0, 1.16, 0), 0.068, 0.068, false), skinMat, 'body');
+  add(tube(new Vector3(0, 0.98, 0), new Vector3(0, 1.17, 0), 0.054, 0.05, false), skinMat, 'body');
   for (const s of SIDES) {
-    const l = leg(s);
-    add(capsule(l.top, l.bottom.clone().setY(B.legBottom + B.legR), B.legR), skinMat, 'body');
-    const a = arm(s);
-    add(capsule(a.shoulder, a.at(B.armLen), B.armR), skinMat, 'body');
-    add(ellipsoid(a.shoulder, new Vector3(0.062, 0.062, 0.062)), skinMat, 'body');
-    if (!get('hand')) add(ellipsoid(a.hand, new Vector3(B.handR, B.handR * 1.1, B.handR * 0.85)), skinMat, 'body');
+    add(legGeometry(s), skinMat, 'body');
+    add(armShell(s, 0, B.armLen, 0), skinMat, 'body');
+    add(ellipsoid(arm(s).shoulder, new Vector3(0.06, 0.06, 0.06)), skinMat, 'body');
+    if (!get('hand')) for (const g of handParts(s)) add(g, skinMat, 'body');
     add(ellipsoid(new Vector3(s * 0.43, 1.47, 0), new Vector3(0.06, 0.08, 0.05)), skinMat, 'body');
   }
-  add(ellipsoid(B.head, B.headScale.clone().multiplyScalar(B.headR), 48, 32), skinMat, 'body');
+  add(jaw(ellipsoid(B.head, B.headScale.clone().multiplyScalar(B.headR), 48, 32)), skinMat, 'body');
 
   // ---- face ------------------------------------------------------------
   const face = paintFace({
@@ -106,7 +107,7 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
     polygonOffset: true, polygonOffsetFactor: -2,
   });
   faceMat.userData.outlineParameters = { visible: false };
-  add(headPatch(B.headR + 0.002, FACE.phiStart, FACE.phiLength, FACE.thetaStart, FACE.thetaLength), faceMat, 'face');
+  add(jaw(headPatch(B.headR + 0.002, FACE.phiStart, FACE.phiLength, FACE.thetaStart, FACE.thetaLength)), faceMat, 'face');
 
   // ---- hair ------------------------------------------------------------
   const hat = get('headwear');
@@ -126,11 +127,15 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
   const bottom = get('bottom');
 
   if (onepiece) garment(onepiece, onePieceParts(onepiece));
-  if (!onepiece && !top) add(torsoShell(0.62, 1.02, LAYER.underwear), plain(BASE_TOP), 'base');
+  if (!onepiece && !top) {
+    const mat = plain(BASE_TOP);
+    add(torsoShell(0.4, 1.02, LAYER.underwear), mat, 'base');
+    for (const s of SIDES) add(armShell(s, -0.02, 0.1, LAYER.underwear), mat, 'base');
+  }
   if (!onepiece && !bottom) {
     const mat = plain(BASE_BOTTOM);
-    add(torsoShell(0.545, 0.7, LAYER.underwear + 0.003), mat, 'base');
-    for (const s of SIDES) add(tube(new Vector3(s * B.legX, 0.5, 0), new Vector3(s * B.legX, 0.62, 0), B.legR + 0.018), mat, 'base');
+    add(torsoShell(0.19, 0.44, LAYER.underwear + 0.003), mat, 'base');
+    for (const s of SIDES) add(legShell(s, 0.04, 0.27, LAYER.underwear + 0.003), mat, 'base');
   }
 
   const socks = get('socks');
@@ -142,7 +147,7 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
   if (!shoes && !socks) {
     // barefoot: soft house slippers
     const mat = plain('#f8f1e4');
-    for (const s of SIDES) add(ellipsoid(new Vector3(s * B.legX, 0.05, 0.035), new Vector3(0.082, 0.054, 0.122)), mat, 'base');
+    for (const s of SIDES) add(ellipsoid(new Vector3(s * B.legX, Y.floor + 0.05, 0.035), new Vector3(0.082, 0.054, 0.122)), mat, 'base');
   }
   if (bottom) garment(bottom, bottomParts(bottom, shoeK));
   if (top) garment(top, topParts(top));
@@ -151,9 +156,8 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
   if (gloves) {
     const mat = plain(baseColor(gloves));
     for (const s of SIDES) {
-      const a = arm(s);
-      add(ellipsoid(a.hand, new Vector3(B.handR + 0.01, B.handR * 1.1 + 0.01, B.handR * 0.85 + 0.01)), mat, `hand:${gloves.id}`);
-      add(tube(a.at(B.armLen - 0.07), a.at(B.armLen + 0.01), B.armR + 0.018, B.armR + 0.022), mat, `hand:${gloves.id}`);
+      for (const g of handParts(s, 0.008)) add(g, mat, `hand:${gloves.id}`);
+      add(armShell(s, B.armLen - 0.08, B.armLen + 0.01, 0.014, (t) => (t - B.armLen + 0.08) * 0.1), mat, `hand:${gloves.id}`);
     }
   }
 
@@ -192,7 +196,7 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
     } else if (kind === 'cape') {
       const pts: Vector2[] = [];
       for (let i = 0; i <= 12; i++) {
-        const y = 0.41 + (i / 12) * 0.62;
+        const y = 0.12 + (i / 12) * 0.91;
         pts.push(new Vector2(Math.max(torsoR(y), 0.17) + 0.035 + (1.03 - y) * 0.3, y));
       }
       const cape = new LatheGeometry(pts, 32, Math.PI * 0.5, Math.PI).applyMatrix4(new Matrix4().makeScale(1, 1, 0.85));
@@ -237,51 +241,48 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
 
 // ---- garment templates ---------------------------------------------------
 
-const sleeve = (s: 1 | -1, t1: number, r0: number, r1: number) => {
-  const a = arm(s);
-  return tube(a.at(-0.01), a.at(t1), r0, r1);
-};
+/** Upper-arm cap where a sleeve meets the shoulder. */
 const shoulderBall = (s: 1 | -1, r: number) => ellipsoid(arm(s).shoulder, new Vector3(r, r, r));
-const legTube = (s: 1 | -1, y0: number, y1: number, r0: number, r1 = r0) =>
-  tube(new Vector3(s * B.legX, y0, 0), new Vector3(s * B.legX, y1, 0), r0, r1);
+/** Hem flare below the hips for tops (a top always ends over the bottoms' waistband). */
+const topFlare = (hem: number) => (y: number) => (y < hem + 0.1 ? (hem + 0.1 - y) * 0.35 : 0);
 
 function topParts(it: Item): BufferGeometry[] {
   const kind = topKind(it);
   const parts: BufferGeometry[] = [];
   if (kind === 'sleeveless') {
-    parts.push(torsoShell(0.6, 1.0, LAYER.top, (y) => (y < 0.66 ? (0.66 - y) * 0.4 : 0)));
+    parts.push(torsoShell(0.3, 1.0, LAYER.top, topFlare(0.3)));
     return parts;
   }
   if (kind === 'long') {
-    // the hem flares out like a coat (the torso itself closes up below the hips)
-    parts.push(torsoShell(0.52, 1.045, LAYER.top + 0.006, (y) => (y < 0.64 ? torsoR(0.64) - Math.max(torsoR(y), 0.05) + (0.64 - y) * 0.35 : 0)));
+    // jackets and coats reach the top of the thighs, the hem flaring like a coat
+    const hem = 0.08;
+    parts.push(torsoShell(hem, 1.045, LAYER.top + 0.006, (y) => (y < 0.36 ? torsoR(0.36) - Math.max(torsoR(y), 0.05) + (0.36 - y) * 0.3 : 0)));
     for (const s of SIDES) {
-      parts.push(sleeve(s, B.armLen - 0.02, B.armR + 0.03, B.armR + 0.038));
-      parts.push(shoulderBall(s, 0.088));
+      parts.push(armShell(s, -0.02, B.armLen - 0.03, LAYER.top + 0.004, (t) => 0.006 + t * 0.025));
+      parts.push(shoulderBall(s, 0.09));
     }
     return parts;
   }
-  parts.push(torsoShell(0.6, 1.045, LAYER.top, (y) => (y < 0.66 ? (0.66 - y) * 0.4 : 0)));
+  parts.push(torsoShell(0.28, 1.045, LAYER.top, topFlare(0.28)));
   for (const s of SIDES) {
-    parts.push(sleeve(s, 0.15, B.armR + 0.028, B.armR + 0.036));
-    parts.push(shoulderBall(s, 0.082));
+    parts.push(armShell(s, -0.02, 0.22, LAYER.top - 0.002, (t) => Math.max(t, 0) * 0.09));
+    parts.push(shoulderBall(s, 0.084));
   }
   return parts;
 }
 
-function skirtProfile(it: Item, waistY: number, offset: number): [number, number][] {
+function skirtProfile(it: Item, waistY: number, offset: number, hemOverride?: [number, number]): [number, number][] {
   const n = it.name.toLowerCase();
   const pencil = n.includes('pencil');
   const long = /(midi|long|maxi)/.test(n);
-  const hemY = long ? 0.28 : pencil ? 0.5 : 0.44;
-  const hemR = pencil ? 0.23 : long ? 0.36 : 0.32;
-  const steps = 10;
+  const [hemY, hemR] = hemOverride ?? (long ? [-0.5, 0.36] : pencil ? [-0.02, 0.23] : [-0.06, 0.31]);
+  const steps = 12;
   const pts: [number, number][] = [];
   // listed hem first (bottom to top) so the lathe's normals face outwards
   for (let i = 0; i <= steps; i++) {
     const t = i / steps; // 0 at hem, 1 at waist
     const y = hemY + (waistY - hemY) * t;
-    const body = Math.max(torsoR(Math.max(y, 0.6)), 0.19) + offset;
+    const body = Math.max(torsoR(Math.max(y, Y.hip)), 0.19) + offset;
     pts.push([hemR + (body - hemR) * Math.pow(t, 0.7), y]);
   }
   return pts;
@@ -290,13 +291,14 @@ function skirtProfile(it: Item, waistY: number, offset: number): [number, number
 /** Trousers end above the shoe's collar (or tuck into boots) so the hem never pokes out. */
 function bottomParts(it: Item, shoe: ShoeKind | null = null): BufferGeometry[] {
   const kind = bottomKind(it);
-  const hem = shoe === 'boots' ? 0.2 : shoe === 'sandals' ? 0.19 : shoe ? 0.13 : 0.07;
-  // the waistband sits under any top's hem (y 0.6), so a top always falls over the skirt
-  if (kind === 'skirt') return [latheShape(skirtProfile(it, 0.62, LAYER.bottom), B.torsoDepth)];
-  const parts = [torsoShell(0.53, 0.75, LAYER.bottom)];
+  const F = Y.floor;
+  const hem = shoe === 'boots' ? Y.calf + 0.02 : shoe === 'sandals' ? F + 0.2 : shoe ? F + 0.16 : F + 0.1;
+  // the waistband sits under any top's hem, so a top always falls over the skirt
+  if (kind === 'skirt') return [latheShape(skirtProfile(it, 0.36, LAYER.bottom), B.torsoDepth)];
+  const parts = [torsoShell(0.19, 0.44, LAYER.bottom)];
   for (const s of SIDES) {
-    if (kind === 'pants') parts.push(legTube(s, hem, 0.6, B.legR + 0.02, B.legR + 0.032));
-    else parts.push(legTube(s, 0.4, 0.6, B.legR + 0.035, B.legR + 0.038));
+    if (kind === 'pants') parts.push(legShell(s, hem, 0.27, LAYER.bottom + 0.002, (y) => 0.006 + (y < Y.knee ? (Y.knee - y) * 0.03 : 0)));
+    else parts.push(legShell(s, -0.12, 0.27, LAYER.bottom + 0.008, (y) => (y < 0.1 ? (0.1 - y) * 0.1 : 0)));
   }
   return parts;
 }
@@ -305,25 +307,22 @@ function onePieceParts(it: Item): BufferGeometry[] {
   const kind = onePieceKind(it);
   const parts: BufferGeometry[] = [];
   if (kind === 'dress' || kind === 'longdress') {
-    parts.push(torsoShell(0.7, 1.045, 0.022));
+    parts.push(torsoShell(0.5, 1.045, 0.022));
     const long = kind === 'longdress';
-    const prof = skirtProfile({ ...it, name: long ? 'long' : it.name }, 0.76, 0.026);
-    if (long) prof[0] = [0.4, 0.1]; // floor-length hem
-    parts.push(latheShape(prof, 0.88));
+    parts.push(latheShape(skirtProfile(it, 0.56, 0.026, long ? [Y.floor + 0.07, 0.42] : [-0.08, 0.32]), 0.88));
     for (const s of SIDES) {
-      if (long) {
-        parts.push(sleeve(s, B.armLen - 0.01, B.armR + 0.03, B.armR + 0.08));
-        parts.push(shoulderBall(s, 0.09));
-      } else parts.push(shoulderBall(s, 0.085));
+      if (long) parts.push(armShell(s, -0.02, B.armLen - 0.02, 0.03, (t) => Math.max(t, 0) * 0.08));
+      else parts.push(armShell(s, -0.02, 0.1, 0.028, (t) => Math.max(t, 0) * 0.15));
+      parts.push(shoulderBall(s, long ? 0.09 : 0.085));
     }
     return parts;
   }
   const onesie = kind === 'onesie';
   const off = onesie ? 0.04 : 0.024;
-  parts.push(torsoShell(0.53, 1.05, off));
+  parts.push(torsoShell(0.19, 1.05, off));
   for (const s of SIDES) {
-    parts.push(legTube(s, onesie ? 0.06 : 0.08, 0.6, B.legR + off, B.legR + off + 0.01));
-    parts.push(sleeve(s, onesie ? B.armLen : 0.15, B.armR + off, B.armR + off + 0.008));
+    parts.push(legShell(s, Y.floor + (onesie ? 0.06 : 0.08), 0.27, off, () => 0.006));
+    parts.push(armShell(s, -0.02, onesie ? B.armLen : 0.22, off, () => 0.004));
     parts.push(shoulderBall(s, 0.08 + off));
   }
   if (onesie) {
@@ -336,46 +335,46 @@ function onePieceParts(it: Item): BufferGeometry[] {
 
 /** The foot standing on a sandal's sole (skin or sock). */
 const sandalFoot = (s: 1 | -1, grow = 0) =>
-  ellipsoid(new Vector3(s * B.legX, 0.072, 0.04), new Vector3(0.08 + grow, 0.05 + grow, 0.12 + grow));
+  ellipsoid(new Vector3(s * B.legX, Y.floor + 0.072, 0.04), new Vector3(0.08 + grow, 0.05 + grow, 0.12 + grow));
 
 /** Socks/tights. Inside shoes the foot is left out and the leg starts in the shoe's collar; in sandals the foot stands on the sole. */
 function sockParts(it: Item, shoe: ShoeKind | null = null): BufferGeometry[] {
+  const F = Y.floor;
   const inShoes = shoe === 'shoes' || shoe === 'boots';
   const parts: BufferGeometry[] = [];
   const n = it.name.toLowerCase();
   const tights = sockKind(it) === 'tights';
-  const topY = tights ? 0.62 : n.includes('ankle') ? 0.15 : /(knee|long|over)/.test(n) ? 0.44 : 0.27;
-  const r0 = B.legR + (tights ? LAYER.tights : LAYER.socks);
+  const topY = tights ? 0.27 : n.includes('ankle') ? Y.ankle + 0.07 : /(knee|long|over)/.test(n) ? Y.knee - 0.03 : Y.calf - 0.02;
+  const off = tights ? LAYER.tights : LAYER.socks;
   for (const s of SIDES) {
-    parts.push(legTube(s, inShoes ? 0.12 : shoe === 'sandals' ? 0.1 : 0.06, topY, r0, r0 + 0.004));
+    parts.push(legShell(s, inShoes ? F + 0.12 : shoe === 'sandals' ? F + 0.1 : F + 0.06, topY, off, (y) => (tights || n.includes('ankle') ? 0 : y > topY - 0.04 ? 0.004 : 0)));
     if (shoe === 'sandals') {
       // rounded heel like the bare foot's, so the sole still shows behind it
       parts.push(sandalFoot(s, 0.003));
-      parts.push(ellipsoid(new Vector3(s * B.legX, 0.105, 0), new Vector3(B.legR + 0.005, 0.06, B.legR + 0.005)));
-    }
-    else if (!inShoes) parts.push(ellipsoid(new Vector3(s * B.legX, 0.05, 0.035), new Vector3(0.082, 0.056, 0.124)));
+      parts.push(ellipsoid(new Vector3(s * B.legX, F + 0.105, 0), new Vector3(B.legR + 0.005, 0.06, B.legR + 0.005)));
+    } else if (!inShoes) parts.push(ellipsoid(new Vector3(s * B.legX, F + 0.05, 0.035), new Vector3(0.082, 0.056, 0.124)));
   }
-  if (tights) parts.push(torsoShell(0.545, 0.68, LAYER.tights));
+  if (tights) parts.push(torsoShell(0.19, 0.44, LAYER.tights));
   return parts;
 }
 
 function shoeParts(it: Item): BufferGeometry[] {
+  const F = Y.floor;
   const kind = shoeKind(it);
   const parts: BufferGeometry[] = [];
   for (const s of SIDES) {
     const x = s * B.legX;
     if (kind === 'sandals') {
       // sole wider than the foot all round, so a sock never hides its edge
-      parts.push(new CylinderGeometry(0.1, 0.1, 0.024, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.012, 0.02), new Quaternion(), new Vector3(1, 1, 1.55))));
+      parts.push(new CylinderGeometry(0.1, 0.1, 0.024, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, F + 0.012, 0.02), new Quaternion(), new Vector3(1, 1, 1.55))));
       // strap: an arch over the foot, clear of it (and of a sock)
-      parts.push(new TorusGeometry(0.125, 0.016, 8, 24, Math.PI).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.02, 0.07), new Quaternion(), new Vector3(1, 1.1, 1))));
+      parts.push(new TorusGeometry(0.125, 0.016, 8, 24, Math.PI).applyMatrix4(new Matrix4().compose(new Vector3(x, F + 0.02, 0.07), new Quaternion(), new Vector3(1, 1.1, 1))));
       continue;
     }
-    parts.push(ellipsoid(new Vector3(x, 0.058, 0.045), new Vector3(0.094, 0.066, 0.14)));
-    parts.push(new CylinderGeometry(0.098, 0.098, 0.026, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, 0.013, 0.045), new Quaternion(), new Vector3(1, 1, 1.45))));
-    const side = x > 0 ? 1 : -1;
-    if (kind === 'boots') parts.push(legTube(side, 0.06, 0.32, B.legR + LAYER.shoe, B.legR + LAYER.shoe + 0.008));
-    else parts.push(legTube(side, 0.05, 0.125, B.legR + LAYER.shoe, B.legR + LAYER.shoe + 0.004)); // collar: socks go inside
+    parts.push(ellipsoid(new Vector3(x, F + 0.058, 0.045), new Vector3(0.094, 0.066, 0.14)));
+    parts.push(new CylinderGeometry(0.098, 0.098, 0.026, 24).applyMatrix4(new Matrix4().compose(new Vector3(x, F + 0.013, 0.045), new Quaternion(), new Vector3(1, 1, 1.45))));
+    if (kind === 'boots') parts.push(legShell(s, F + 0.06, Y.calf + 0.07, LAYER.shoe, (y) => 0.004 + (y - F) * 0.02));
+    else parts.push(legShell(s, F + 0.05, F + 0.125, LAYER.shoe, () => 0.004)); // collar: socks go inside
   }
   return parts;
 }
@@ -505,7 +504,7 @@ function buildHat(
       waits.push(
         loadTexture(url).then((t) => {
           // brought forward so buns, curls or spikes on the crown never hide it
-          if (t) addBillboard(new Vector3(0, 1.86, -0.02), 0, new Mesh(new PlaneGeometry(W, H).translate(0, H * 0.12, 0), cutout(t)), 0.45 + hair.volume, `headwear:${it.id}`);
+          if (t) addBillboard(new Vector3(0, 1.86, -0.02), 0, new Mesh(new PlaneGeometry(W, H).translate(0, H * 0.12, 0), cutout(t)), 0.45 + hair.volume + hairCrown(hair) - hairRadius(hair), `headwear:${it.id}`);
         }),
       );
     }
@@ -527,10 +526,10 @@ function buildGlasses(it: Item, add: Adder) {
     centers.push(c);
     const q = new Quaternion().setFromUnitVectors(new Vector3(0, 0, 1), c.clone().sub(B.head).setY(0).normalize());
     const m = new Matrix4().compose(c, q, new Vector3(1, 0.9, 1));
-    add(new TorusGeometry(0.105, 0.014, 8, 32).applyMatrix4(m), frame, `face:${it.id}`);
-    if (sun) add(new CircleGeometry(0.1, 32).applyMatrix4(m), lens, `face:${it.id}`);
+    add(new TorusGeometry(0.118, 0.013, 8, 32).applyMatrix4(m), frame, `face:${it.id}`);
+    if (sun) add(new CircleGeometry(0.113, 32).applyMatrix4(m), lens, `face:${it.id}`);
   }
-  if (centers.length === 2) add(tube(centers[0].clone().setX(-0.12), centers[1].clone().setX(0.12), 0.012), frame, `face:${it.id}`);
+  if (centers.length === 2) add(tube(centers[0].clone().setX(-0.09), centers[1].clone().setX(0.09), 0.012), frame, `face:${it.id}`);
 }
 
 /** Half of a W×H cut-out plane (side -1: left half of the image), hinged at x = 0 and turned by `turn`. */

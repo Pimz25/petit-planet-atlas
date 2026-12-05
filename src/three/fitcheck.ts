@@ -17,11 +17,11 @@ import {
 import type { Catalog, EquipSlot, Item } from '../lib/data';
 import type { Outfit } from '../lib/outfit';
 import { applyBillboards, buildCharacter } from './character';
-import { bottomKind, hairSpec, hatKind, shoeKind } from './kinds';
+import { bottomKind, faceKind, hairSpec, hatKind, shoeKind } from './kinds';
 import { makeScene } from './stage';
 
-const W = 120;
-const H = 224;
+const W = 156; // the figure fills the frame at the size it had before the taller body
+const H = 290;
 const ANGLES = [0, 90, 180, 270];
 
 interface Ctx {
@@ -157,7 +157,8 @@ export interface Report {
 
 const CLOTH_SLOTS: EquipSlot[] = ['onepiece', 'top', 'bottom', 'socks', 'footwear', 'headwear', 'face', 'ear', 'hand', 'handheld', 'back', 'hairstyle'];
 /** Known small losses that are physically right; each is still listed in the report. */
-const ACCEPT: { test: string; outer: (it: Item) => boolean; maxLoss: number; reason: string }[] = [
+const fullCurls = (it?: Item) => ['curly', 'puff'].includes(hairSpec(it).extra);
+const ACCEPT: { test: string; outer: (it: Item) => boolean; inner?: (it?: Item) => boolean; maxLoss: number; reason: string }[] = [
   {
     test: 'socks under footwear',
     outer: (it) => shoeKind(it) === 'sandals',
@@ -169,6 +170,20 @@ const ACCEPT: { test: string; outer: (it: Item) => boolean; maxLoss: number; rea
     outer: (it) => /headphones/i.test(it.name),
     maxLoss: 0.05,
     reason: 'spiky front strands cross the thin headphone band near the forehead',
+  },
+  {
+    test: 'hairstyle under face',
+    outer: (it) => faceKind(it) === 'glasses',
+    inner: fullCurls,
+    maxLoss: 0.15,
+    reason: 'seen from the side, big curls at the temple hide the outer edge of the glasses frame',
+  },
+  {
+    test: 'hairstyle under ear',
+    outer: () => true,
+    inner: fullCurls,
+    maxLoss: 0.1,
+    reason: 'a curl hangs over the earring stud; the drop below it stays visible',
   },
 ];
 
@@ -306,7 +321,7 @@ export async function runFitCheck(catalog: Catalog, log: (s: string) => void = (
             items: [o.name, ins[0]?.name ?? '(default hair)'],
             detail: `${(worst * 100).toFixed(0)}% of the ${outer} covered at ${angles[k]}° (${outs.length}×${Math.max(1, ins.length)} items with these shapes)`,
           };
-          const ok = ACCEPT.find((a) => a.test === test && a.outer(o) && worst <= a.maxLoss);
+          const ok = ACCEPT.find((a) => a.test === test && a.outer(o) && (!a.inner || a.inner(ins[0])) && worst <= a.maxLoss);
           if (ok) {
             accepted.push({ ...p, reason: ok.reason });
             passed += n;

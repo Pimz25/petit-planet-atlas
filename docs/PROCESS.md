@@ -98,3 +98,17 @@ Người dùng: phụ kiện đầu không fit với đầu. Từ đây `feature
 
 Soát toàn bộ 104 món headwear (3 góc). Lỗi: mũ thú bông là ảnh phẳng lơ lửng trước trán, nhìn nghiêng thì mất; mũ rộng vành/nón nhọn nhỏ, đặt trên đỉnh đầu; một số icon còn nền tròn đục.
 Sửa: mũ đội xuống đầu (miệng mũ ở trán, rộng hơn tóc); thêm khuôn mũ len, turban, bandana, mũ ngủ; beret to và thấp hơn; kẹp tóc/nơ không còn vòng băng đô thừa; sticker mũ thú bông vừa bề ngang đầu và luôn ở trước đầu; scraper xoá nền tròn (13 icon). Fit check: 0 lỗi.
+
+## 7. Update 4 – Vẽ lại cơ thể nhân vật (branch `feature/body`)
+Người dùng: vẽ lại nhân vật với đường nét rõ hơn, giống ảnh giao diện game. Branch `feature/body` chuyên sửa cơ thể. Branch này tách ra từ `feature/3d-doll`, nên phải merge `feature/3d-doll` trước.
+
+So với 16 ảnh game: nhân vật cao khoảng 3,3 đầu, có cổ, eo, hông, chân dài có đầu gối và bắp chân, tay có khuỷu và bàn tay có ngón; mắt to, viền mi trên đậm, tròng mắt chuyển màu, mũi nhỏ.
+Đã làm:
+- `body.ts` ghi lại các mốc chiều cao (`Y`: sàn, mắt cá, bắp chân, gối, đáy quần, hông, eo, ngực, vai) và bảng bán kính thân/chân/tay. Quần áo dựng theo hình chân/tay thật (`legShell`, `armShell`) thay cho ống trụ.
+- Bàn tay gồm lòng bàn tay, ngón cái và 4 ngón (găng tay dùng cùng hình, dày hơn).
+- Cằm thon lại, mặt dán theo cùng hình dạng.
+- Mắt vẽ lại to hơn 1,4 lần; thêm mũi.
+- Viền nhân vật dày và đậm hơn.
+- Đầu giữ nguyên toạ độ nên tóc và mũ không phải làm lại. Cả người được nâng lên để chân chạm đất; camera lùi xa để thấy trọn người.
+- Khuôn đồ đo lại theo mốc mới: áo thun tới hông, áo khoác tới đùi, váy ngắn trên gối, váy dài tới sàn, quần dài tới cổ giày, quần short giữa đùi, tất cổ thấp/thường/tới gối, bốt tới bắp chân.
+- Fit check render to hơn (156×290) để đầu vẫn đủ điểm ảnh. Kết quả: 0 lỗi. Có thêm 2 trường hợp che nhỏ được chấp nhận kèm lý do: tóc xoăn to che mép kính khi nhìn nghiêng, và che hạt khuyên tai.

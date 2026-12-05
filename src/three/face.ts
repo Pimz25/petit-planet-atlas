@@ -13,9 +13,11 @@ export const FACE = {
   phiLength: 1.9,
   thetaStart: 0.95,
   thetaLength: 1.05,
-  eyeX: 92,
-  eyeY: 178,
+  eyeX: 96,
+  eyeY: 176,
 };
+/** The game's eyes are big: drawn eyes are scaled up from a 76×90 design. */
+const EYE_SCALE = 1.4;
 
 const imgCache = new Map<string, Promise<HTMLImageElement | null>>();
 function loadImage(url: string): Promise<HTMLImageElement | null> {
@@ -56,6 +58,7 @@ function drawnEye(ctx: CanvasRenderingContext2D, cx: number, cy: number, color: 
   ctx.save();
   ctx.translate(cx, cy);
   if (mirror) ctx.scale(-1, 1);
+  ctx.scale(EYE_SCALE, EYE_SCALE);
   ctx.lineCap = 'round';
   if (n.includes('sleepy')) {
     ctx.strokeStyle = '#3a2a24';
@@ -69,19 +72,43 @@ function drawnEye(ctx: CanvasRenderingContext2D, cx: number, cy: number, color: 
   }
   const dewy = n.includes('dewy');
   const sunlit = n.includes('sunlit');
-  const ry = n.includes('square') ? 34 : dewy ? 48 : 44;
+  const ry = n.includes('square') ? 36 : dewy ? 48 : 45;
+  const rx = 38;
+  // eye white, clipped to the eye shape (flatter top lid, round bottom)
+  const shape = () => {
+    ctx.beginPath();
+    ctx.moveTo(-rx, -ry * 0.35);
+    ctx.quadraticCurveTo(-rx * 0.6, -ry * 1.05, rx * 0.2, -ry * 0.98);
+    ctx.quadraticCurveTo(rx * 0.9, -ry * 0.9, rx, -ry * 0.4);
+    ctx.bezierCurveTo(rx * 1.05, ry * 0.75, -rx * 1.05, ry * 0.75, -rx, -ry * 0.35);
+    ctx.closePath();
+  };
+  ctx.save();
+  shape();
   ctx.fillStyle = '#fffdf8';
-  ctx.beginPath();
-  ctx.ellipse(0, 0, 34, ry, 0, 0, Math.PI * 2);
   ctx.fill();
-  // sunlit eyes: a warm golden iris whatever the eye colour
-  ctx.fillStyle = sunlit ? '#f0a531' : color;
+  ctx.clip();
+  // iris: dark at the top, the eye colour, lighter towards the bottom (like the game's eyes)
+  const base = sunlit ? '#f0a531' : color;
+  const g = ctx.createLinearGradient(0, -ry, 0, ry);
+  g.addColorStop(0, '#1d1420');
+  g.addColorStop(0.28, base);
+  g.addColorStop(0.72, base);
+  g.addColorStop(1, '#fff3c8');
+  ctx.fillStyle = g;
   ctx.beginPath();
-  ctx.ellipse(0, 6, 28, ry - 6, 0, 0, Math.PI * 2);
+  ctx.ellipse(1, 4, rx * 0.8, ry * 0.86, 0, 0, Math.PI * 2);
   ctx.fill();
-  ctx.fillStyle = 'rgba(30,20,18,.75)';
+  // soft glow in the lower half of the iris
+  ctx.globalAlpha = 0.35;
+  ctx.fillStyle = '#ffffff';
   ctx.beginPath();
-  ctx.ellipse(0, 12, 14, ry - 22, 0, 0, Math.PI * 2);
+  ctx.ellipse(1, ry * 0.42, rx * 0.5, ry * 0.26, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.globalAlpha = 1;
+  ctx.fillStyle = 'rgba(25,16,20,.8)';
+  ctx.beginPath();
+  ctx.ellipse(1, 2, rx * 0.36, ry * 0.46, 0, 0, Math.PI * 2);
   ctx.fill();
   if (sunlit) {
     // sun-ray ring round the pupil
@@ -90,39 +117,60 @@ function drawnEye(ctx: CanvasRenderingContext2D, cx: number, cy: number, color: 
     for (let k = 0; k < 8; k++) {
       const a = (k / 8) * Math.PI * 2;
       ctx.beginPath();
-      ctx.moveTo(Math.cos(a) * 12, 12 + Math.sin(a) * 12);
-      ctx.lineTo(Math.cos(a) * 24, 12 + Math.sin(a) * 24);
+      ctx.moveTo(Math.cos(a) * 13, 4 + Math.sin(a) * 13);
+      ctx.lineTo(Math.cos(a) * 25, 4 + Math.sin(a) * 25);
       ctx.stroke();
     }
   }
+  // shadow of the upper lid on the eye
+  ctx.fillStyle = 'rgba(60,30,40,.25)';
+  ctx.fillRect(-rx * 1.2, -ry * 1.1, rx * 2.4, ry * 0.35);
+  ctx.restore();
+  // highlights
   ctx.fillStyle = '#fff';
   ctx.beginPath();
-  ctx.arc(-10, -10, dewy ? 15 : 10, 0, Math.PI * 2);
+  ctx.ellipse(-12, -12, dewy ? 15 : 12, dewy ? 17 : 14, -0.3, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.arc(14, 20, 6, 0, Math.PI * 2);
   ctx.fill();
   if (dewy) {
     // watery shine along the lower lid
     ctx.globalAlpha = 0.85;
     ctx.beginPath();
-    ctx.ellipse(0, ry - 14, 24, 7, 0, 0, Math.PI * 2);
+    ctx.ellipse(0, ry * 0.5, 22, 6, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.globalAlpha = 1;
   }
-  ctx.globalAlpha = 0.8;
+  // thick upper lash line with a flick at the outer corner, thin lower lash
+  ctx.strokeStyle = '#2e1d1a';
+  ctx.fillStyle = '#2e1d1a';
+  ctx.lineWidth = 11;
   ctx.beginPath();
-  ctx.arc(10, 20, 5, 0, Math.PI * 2);
+  ctx.moveTo(-rx - 2, -ry * 0.3);
+  ctx.quadraticCurveTo(-rx * 0.6, -ry * 1.08, rx * 0.2, -ry * 1.0);
+  ctx.quadraticCurveTo(rx * 0.95, -ry * 0.92, rx + 4, -ry * 0.42);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(rx - 6, -ry * 0.78);
+  ctx.lineTo(rx + 16, -ry * 0.86);
+  ctx.lineTo(rx + 6, -ry * 0.3);
+  ctx.closePath();
   ctx.fill();
+  ctx.lineWidth = 3.5;
+  ctx.globalAlpha = 0.7;
+  ctx.beginPath();
+  ctx.moveTo(-rx * 0.55, ry * 0.5);
+  ctx.quadraticCurveTo(0, ry * 0.68, rx * 0.65, ry * 0.42);
+  ctx.stroke();
+  // eyelid fold
+  ctx.globalAlpha = 0.45;
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(-rx * 0.6, -ry * 1.18);
+  ctx.quadraticCurveTo(0, -ry * 1.32, rx * 0.7, -ry * 1.12);
+  ctx.stroke();
   ctx.globalAlpha = 1;
-  ctx.strokeStyle = '#3a2a24';
-  ctx.lineWidth = 9;
-  ctx.beginPath();
-  ctx.moveTo(-38, -ry + 12);
-  ctx.quadraticCurveTo(0, -ry - 12, 38, -ry + 12);
-  ctx.stroke();
-  ctx.lineWidth = 7;
-  ctx.beginPath();
-  ctx.moveTo(38, -ry + 12);
-  ctx.lineTo(48, -ry + 2);
-  ctx.stroke();
   ctx.restore();
 }
 
@@ -190,7 +238,7 @@ export function paintFace(spec: FaceSpec): { texture: CanvasTexture; ready: Prom
     ctx.fillStyle = 'rgba(242,150,140,.42)';
     for (const s of [-1, 1]) {
       ctx.beginPath();
-      ctx.ellipse(cx + s * 128, 228, 30, 15, 0, 0, Math.PI * 2);
+      ctx.ellipse(cx + s * 134, 236, 30, 15, 0, 0, Math.PI * 2);
       ctx.fill();
     }
     // eyes
@@ -198,39 +246,44 @@ export function paintFace(spec: FaceSpec): { texture: CanvasTexture; ready: Prom
       const x = cx + s * eyeX;
       if (eyeImg) {
         // icons show the character's right eye (screen left): mirror for the other one
-        drawImage(ctx, eyeImg, x, eyeY, 92, 92, s === 1);
+        drawImage(ctx, eyeImg, x, eyeY, 126, 126, s === 1);
         if (spec.eyeTint) {
           ctx.save();
           ctx.globalCompositeOperation = 'color';
           ctx.globalAlpha = 0.55;
           ctx.fillStyle = spec.eyeColor;
           ctx.beginPath();
-          ctx.arc(x, eyeY + 4, 24, 0, Math.PI * 2);
+          ctx.arc(x, eyeY + 6, 33, 0, Math.PI * 2);
           ctx.fill();
           ctx.restore();
         }
       } else {
         drawnEye(ctx, x, eyeY, spec.eyeColor, spec.eyes?.name ?? '', s === -1);
       }
-      brow(ctx, x, eyeY - 66, spec.brows?.name, s === -1);
+      brow(ctx, x, eyeY - 84, spec.brows?.name, s === -1);
     }
+    // nose: a small soft dot
+    ctx.fillStyle = 'rgba(214,130,112,.55)';
+    ctx.beginPath();
+    ctx.ellipse(cx, 238, 5, 3.5, 0, 0, Math.PI * 2);
+    ctx.fill();
     // mouth
     ctx.strokeStyle = '#8a4b3c';
     ctx.lineWidth = 6;
     ctx.lineCap = 'round';
     ctx.beginPath();
-    ctx.moveTo(cx - 14, 246);
-    ctx.quadraticCurveTo(cx, 258, cx + 14, 246);
+    ctx.moveTo(cx - 13, 256);
+    ctx.quadraticCurveTo(cx, 266, cx + 13, 256);
     ctx.stroke();
     // decals
     if (decalImg && spec.decal) {
       const kind = faceKind(spec.decal);
-      if (kind === 'decal-eyes') drawImage(ctx, decalImg, cx, eyeY - 4, 330, 120);
-      else if (kind === 'decal-mouth') drawImage(ctx, decalImg, cx, 250, 170, 90);
+      if (kind === 'decal-eyes') drawImage(ctx, decalImg, cx, eyeY - 2, 400, 150);
+      else if (kind === 'decal-mouth') drawImage(ctx, decalImg, cx, 256, 170, 64);
       else {
         const both = /(freckle|paint)/i.test(spec.decal.name);
-        drawImage(ctx, decalImg, cx + 128, 222, 92, 92);
-        if (both) drawImage(ctx, decalImg, cx - 128, 222, 92, 92, true);
+        drawImage(ctx, decalImg, cx + 134, 236, 92, 92);
+        if (both) drawImage(ctx, decalImg, cx - 134, 236, 92, 92, true);
       }
     }
     texture.needsUpdate = true;
