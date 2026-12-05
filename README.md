@@ -39,7 +39,7 @@ npm install          # cài thư viện
 npm run dev          # chạy local tại http://localhost:5173
 npm test             # unit test (quy tắc slot, chấm điểm, link chia sẻ, dữ liệu)
 npm run build        # build ra dist/
-python3 scripts/scrape.py   # lấy lại dữ liệu từ wiki (cần Pillow để tính màu tóc/mắt/da)
+python3 scripts/scrape.py   # lấy lại dữ liệu + ảnh từ wiki (cần Pillow: cắt ảnh, tính màu chủ đạo, màu tóc/mắt/da)
 ```
 
 Cấu trúc:
@@ -47,7 +47,14 @@ Cấu trúc:
 - `src/lib/data.ts`: kiểu dữ liệu, map slot wiki → slot mặc, chia "Accessories" thành Headwear/Face/Ear/Hand/Handheld/Back.
 - `src/lib/outfit.ts`: quy tắc mặc đồ, phân tích outfit, mã hoá link chia sẻ.
 - `src/lib/i18n.ts`: chuỗi giao diện. Thêm ngôn ngữ = copy khối `en`, dịch, thêm vào `LANGS`.
-- `src/components/Doll.tsx`: hình nhân SVG + vị trí ghim icon từng slot.
+- `src/three/`: nhân vật 3D (Three.js, tải lười khi mở trang):
+  - `body.ts`: số đo cơ thể chibi + hàm dựng hình; mọi món đồ dựng từ số đo này nên luôn vừa người.
+  - `kinds.ts`: chọn khuôn 3D cho từng món theo tên (áo cộc/dài/sát nách, quần/váy, mũ rộng vành/nón/beret…).
+  - `character.ts`: dựng nhân vật + đồ; icon món đồ in ở mặt trước, mặt sau/bên dùng màu chủ đạo của icon.
+  - `face.ts`: vẽ mặt (mắt, lông mày, miệng, hình dán) lên canvas.
+  - `stage.ts`: renderer, ánh sáng, viền toon, xoay 0–360°, ảnh chụp nhỏ cho outfit đã lưu.
+- `src/components/Doll3D.tsx`: khung nhân vật 3D (kéo để xoay, thanh trượt độ, nút quay về chính diện); không có WebGL thì dùng hình nhân SVG cũ (`Doll.tsx`).
+- `public/items/`: ảnh icon đã cắt sát viền (tối đa 256px) do scraper tạo; cần tự host vì WebGL không đọc được ảnh từ CDN wiki (không có CORS).
 - `src/styles.css`: toàn bộ giao diện (desktop ngang + mobile dọc).
 
 Stack: Vite + Preact + TypeScript, không backend.

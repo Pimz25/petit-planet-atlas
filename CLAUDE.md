@@ -28,7 +28,7 @@ Dòng mẫu:
 | Black Tights | Socks | Romantic | – | Brown | Glenn's Goods |
 
 ## Giới hạn đã biết
-1. Không có sprite trong suốt của nhân vật mặc đồ, chỉ có icon từng món → "thử đồ" = bảng phối đồ: hình nhân chibi + các slot gắn icon, kèm phân tích outfit (phân bố style, bảng màu, món thuộc set nào, món lệch style mục tiêu).
+1. Không có sprite/model của nhân vật mặc đồ, chỉ có icon từng món → "thử đồ" = nhân vật 3D tự dựng với khuôn đồ theo loại + icon in mặt trước, kèm phân tích outfit (phân bố style, bảng màu, món thuộc set nào, món lệch style mục tiêu). Hình dáng đồ là gần đúng, không phải model trong game.
 2. Quy tắc slot: chọn One-Piece/Costume thì xoá Tops + Bottoms (và ngược lại).
 3. Dữ liệu wiki còn thay đổi vì game mới ra.
 
@@ -36,7 +36,12 @@ Dòng mẫu:
 - Vite + Preact + TypeScript, static, deploy GitHub Pages bằng Actions (`.github/workflows/deploy.yml`).
 - `scripts/scrape.py` → `public/data/clothing.json` (id, name, slot, styles[], set, colors[], source, price, quality, image, swatch?). Workflow `refresh-data.yml` chạy hằng tuần, commit nếu có thay đổi rồi deploy lại.
 - Slot wiki "Accessories" được tách bằng từ khoá tên thành Headwear/Face/Ear/Hand/Handheld/Back cho khớp tab game (`src/lib/data.ts`).
-- Hình nhân: SVG tự vẽ, icon món đồ ghim theo vị trí slot; icon kiểu tóc đặt sau đầu, mái tóc vẽ bằng SVG; màu tóc dùng filter SVG; lông mày vẽ theo tên (wiki không có ảnh).
+- Nhân vật 3D (Three.js, `src/three/`, tải lười): chibi toon + viền; mỗi món dùng một khuôn 3D theo loại (chọn bằng tên trong `kinds.ts`) dựng từ số đo cơ thể (`body.ts`) nên luôn vừa người, cỡ đồng đều trong từng tab. Icon in lên mặt trước khuôn (mặt sau với balo/áo choàng), phần còn lại tô màu chủ đạo `palette[0]`. Mũ không có hình chung, đồ cầm tay, nơ/tai trên băng đô: hiện icon dạng "sticker" luôn quay về phía người xem; cánh: 2 nửa icon gấp chữ V. Mặt vẽ trên canvas.
+- Xoay 0–360°: kéo nhân vật, thanh trượt độ, phím ←/→, nút quay về chính diện. Outfit đã lưu/so sánh dùng ảnh chụp nhỏ từ một renderer chung. Không có WebGL → hình nhân SVG cũ (`Doll.tsx`).
+- Ảnh tự host: scraper cắt icon sát viền, thu về ≤256px WEBP vào `public/items/` (~7 MB), lưu `thumb`, `aspect`, `palette` (median-cut, bỏ viền đen) vào JSON; cache theo URL ở `scripts/image-cache.json`. Lý do: CDN wiki không có CORS nên WebGL không dùng được ảnh gốc; icon gốc lại khác cỡ canvas (48–512px) và lề trống khác nhau.
+- Kiểm tra độ vừa: render từng món lên nhân vật (chính diện + 150°) thành bảng ảnh theo tab bằng Playwright, xem và sửa khuôn lệch.
+- Favicon: quả cầu xanh lá 80% trên nền navy chấm sao (`public/favicon.svg`, `apple-touch-icon.png`).
+- Quy trình làm việc: mọi thay đổi làm trên branch riêng (không làm trực tiếp trên `main`), chọn branch cùng người dùng; chỉ merge vào `main` sau khi người dùng duyệt ảnh chụp.
 - Lưu outfit đã phối + wishlist "đang cân nhắc mua" bằng localStorage; chia sẻ outfit qua URL query (danh sách slug).
 - Fallback ảnh: nếu ảnh lỗi thì hiện ô màu theo `colors` + tên món.
 

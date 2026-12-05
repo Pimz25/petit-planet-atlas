@@ -73,3 +73,12 @@ Những điểm khác với CLAUDE.md:
 2. Ảnh: hotlink thẳng CDN của wiki (nhẹ, luôn mới) hay tải về self-host (ổn định hơn, nhưng là phân phối lại ảnh của game)? Đề xuất: **hotlink + fallback**.
 3. Ngôn ngữ giao diện: tiếng Việt, tiếng Anh, hay song ngữ? (Tên món giữ nguyên tiếng Anh.)
 4. Hình nhân chibi: tự vẽ SVG trung tính, hay mockup của bạn đã có sẵn?
+
+## 4. Update 1 – Nhân vật 3D (branch `feature/3d-doll`)
+Yêu cầu: vẽ lại nhân vật + đồ bằng 3D; kiểm tra kích thước icon và bảo đảm đồ luôn vừa người; xoay nhân vật 0–360°; favicon quả cầu xanh lá trên nền navy có sao.
+
+Đã quyết định cùng người dùng: branch `feature/3d-doll`; khuôn 3D theo loại món + in icon; tự host ảnh cho WebGL.
+
+Kết quả kiểm tra kích thước: icon gốc khác nhau rất nhiều (canvas 48–512px, phần có hình chiếm 35–100%) ngay trong cùng tab → không dùng kích thước icon. Cách làm: cắt icon sát viền lúc scrape, còn kích thước món trên người lấy từ khuôn theo loại, dựng từ số đo cơ thể → mọi món cùng loại có cùng cỡ và vừa người. Đã render toàn bộ ~680 món thành bảng ảnh theo tab để soát và sửa (mũ lưỡi trai bị tóc che, khuyên tai bị tóc mai che, váy in hoạ tiết ra sau lưng, …).
+
+Quy trình: làm trên branch → chụp màn hình gửi người dùng → người dùng duyệt → mới merge vào `main` (tự deploy).
