@@ -8,7 +8,7 @@ import {
   outfit, query, saved, subTab, target, tryOn, wishlist,
 } from '../state';
 import { BlobCard, HangerCard, SetCard } from './Cards';
-import { Doll } from './Doll';
+import { DollSnapshot } from './Doll3D';
 import { Icon, Icons } from './icons';
 
 const SUB_ICON: Record<string, string> = {
@@ -102,7 +102,7 @@ export function Wardrobe({ catalog }: { catalog: Catalog }) {
               }}
               title={t('v.wear')}
             >
-              <Doll outfit={s.outfit} catalog={catalog} class="doll mini" />
+              <DollSnapshot outfit={s.outfit} catalog={catalog} class="doll mini" />
               <span class="saved-name">{s.name}</span>
             </button>
             <button

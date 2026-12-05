@@ -7,7 +7,7 @@ import {
   activeFilterCount, catalog, category, focusMode, focused, openInfo, outfit, panel,
   query, target, wishlist,
 } from './state';
-import { Doll } from './components/Doll';
+import { Doll3D } from './components/Doll3D';
 import { Icon, Icons } from './components/icons';
 import { ComparePanel, FilterPanel, InfoPanel, MenuPanel, SavePanel, StylePanel } from './components/Panels';
 import { currentSub, SwatchPanel, Wardrobe } from './components/Wardrobe';
@@ -103,7 +103,7 @@ function DressUp({ catalog: c }: { catalog: Catalog }) {
       <Wardrobe catalog={c} />
 
       <main class="stage">
-        <Doll outfit={outfit.value} catalog={c} />
+        <Doll3D outfit={outfit.value} catalog={c} />
       </main>
 
       <div class="top-right">

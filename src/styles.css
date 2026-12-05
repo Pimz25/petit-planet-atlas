@@ -200,6 +200,20 @@ svg { display: block; }
 }
 .dress-up:has(.swatch-panel) .stage { right: calc(300px + var(--right-pad)); }
 .doll { height: 100%; max-height: 640px; width: auto; max-width: 100%; aspect-ratio: 300 / 540; overflow: visible; filter: drop-shadow(0 10px 18px rgba(110, 70, 30, 0.12)); }
+.doll3d { position: relative; height: 100%; max-height: 680px; aspect-ratio: 420 / 560; max-width: 100%; display: flex; flex-direction: column; }
+.doll3d-canvas { flex: 1; min-height: 0; width: 100%; touch-action: pan-y; cursor: grab; outline: none; transition: opacity 0.3s; filter: drop-shadow(0 10px 18px rgba(110, 70, 30, 0.1)); }
+.doll3d-canvas:active { cursor: grabbing; }
+.doll3d-canvas:focus-visible { box-shadow: 0 0 0 3px rgba(59, 55, 51, 0.35); border-radius: 24px; }
+.doll3d-canvas.loading { opacity: 0.25; }
+.rotate-bar {
+  align-self: center; display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 6px 0 16px; margin-top: 4px;
+  background: rgba(59, 55, 51, 0.82); color: #fff6e4; border-radius: 20px; box-shadow: var(--shadow); font-weight: 800; font-size: 14px;
+}
+.rotate-bar input[type='range'] { width: 150px; accent-color: #ffd27a; cursor: pointer; }
+.rotate-deg { min-width: 38px; text-align: right; font-variant-numeric: tabular-nums; }
+.rotate-reset { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 17px; color: inherit; background: rgba(255, 246, 228, 0.14); }
+.rotate-reset:disabled { opacity: 0.35; cursor: default; }
+.doll-snap { object-fit: contain; filter: none; }
 .doll-item { filter: drop-shadow(0 2px 2px rgba(60, 35, 10, 0.18)); }
 
 /* ---- top right -------------------------------------------------------- */
@@ -405,6 +419,10 @@ a { color: #a0672b; font-weight: 800; }
   .stage { top: var(--top); height: calc(var(--stage-h) - 54px); bottom: auto; left: 0; right: 0; padding-top: 4px; }
   .dress-up:has(.swatch-panel) .stage { right: 0; }
   .doll { max-height: none; }
+  .doll3d { max-height: none; }
+  .rotate-bar { height: 32px; gap: 6px; padding: 0 4px 0 10px; font-size: 12px; margin-top: 2px; }
+  .rotate-bar input[type='range'] { width: 96px; }
+  .rotate-reset { width: 24px; height: 24px; font-size: 14px; }
 
   .bottom-left, .bottom-right { top: calc(var(--top) + var(--stage-h) - 48px); bottom: auto; }
   .bottom-left { left: 12px; gap: 8px; }

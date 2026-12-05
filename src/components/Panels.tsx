@@ -9,7 +9,7 @@ import {
   setOwnership, target, tryOn, wishlist,
 } from '../state';
 import { colorFill, ItemImage } from './Cards';
-import { Doll } from './Doll';
+import { DollSnapshot } from './Doll3D';
 import { Icons } from './icons';
 
 function Sheet(props: { title: string; children: ComponentChildren; class?: string; dark?: boolean }) {
@@ -414,7 +414,7 @@ export function ComparePanel({ catalog }: { catalog: Catalog }) {
             </option>
           ))}
         </select>
-        <Doll outfit={o.outfit} catalog={catalog} class="doll compare-doll" />
+        <DollSnapshot outfit={o.outfit} catalog={catalog} class="doll compare-doll" />
         {target.value ? (
           <div class="compare-score">
             <ScoreRing score={a.score} size={64} />

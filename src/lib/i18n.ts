@@ -51,6 +51,9 @@ const en = {
   compare: 'Compare',
   menu: 'Menu',
   focusView: 'Hide panels',
+  rotate: 'Rotate',
+  resetView: 'Face front',
+  rotateHint: 'Drag the character to turn it',
   info: 'Item details',
   // filters
   'f.title': 'Filter',

@@ -5,5 +5,7 @@ import preact from '@preact/preset-vite';
 export default defineConfig({
   base: './',
   plugins: [preact()],
+  // three.js (~145 kB gzip) is its own lazily loaded chunk
+  build: { chunkSizeWarningLimit: 700 },
   test: { environment: 'node' },
 });
