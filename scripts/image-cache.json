@@ -1,0 +1,5764 @@
+{
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/abundant-harvest-bff-outfit.webp": {
+  "aspect": 0.736,
+  "file": "items/abundant-harvest-bff-outfit.webp",
+  "palette": [
+   "#7bc499",
+   "#f2e7be",
+   "#809463"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/abyssal-mourning-eyes.webp": {
+  "aspect": 1.096,
+  "file": "items/abyssal-mourning-eyes.webp",
+  "palette": [
+   "#5e4938",
+   "#eae5da",
+   "#826e49"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/airy-spring-flared-skirt.webp": {
+  "aspect": 1.036,
+  "file": "items/airy-spring-flared-skirt.webp",
+  "palette": [
+   "#e5cfcd",
+   "#d3aaab",
+   "#8b7275"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/amber-dinosaur-onesie.webp": {
+  "aspect": 0.612,
+  "file": "items/amber-dinosaur-onesie.webp",
+  "palette": [
+   "#f8c23c",
+   "#fdefc2",
+   "#b40a06"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/amethyst-loomix-top.webp": {
+  "aspect": 1.061,
+  "file": "items/amethyst-loomix-top.webp",
+  "palette": [
+   "#f9eee1",
+   "#d7b7bd",
+   "#9b8385"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/aqua-star-earrings.webp": {
+  "aspect": 0.727,
+  "file": "items/aqua-star-earrings.webp",
+  "palette": [
+   "#a5d6e9",
+   "#322f24",
+   "#dcece0"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/aqua-star-face-paint.webp": {
+  "aspect": 1.61,
+  "file": "items/aqua-star-face-paint.webp",
+  "palette": [
+   "#d6eff9",
+   "#7d8da2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-boots.webp": {
+  "aspect": 1.008,
+  "file": "items/astral-dreamseekers-boots.webp",
+  "palette": [
+   "#fce9cb",
+   "#452d5e",
+   "#b58b60"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-cape.webp": {
+  "aspect": 0.559,
+  "file": "items/astral-dreamseekers-cape.webp",
+  "palette": [
+   "#423647",
+   "#ddae54",
+   "#fdf7e7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-earring.webp": {
+  "aspect": 0.41,
+  "file": "items/astral-dreamseekers-earring.webp",
+  "palette": [
+   "#e4a328",
+   "#423937",
+   "#747960"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-gloves.webp": {
+  "aspect": 0.895,
+  "file": "items/astral-dreamseekers-gloves.webp",
+  "palette": [
+   "#f9deba",
+   "#fcf6ea",
+   "#66565c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-hat.webp": {
+  "aspect": 1.058,
+  "file": "items/astral-dreamseekers-hat.webp",
+  "palette": [
+   "#5c455b",
+   "#fff8eb",
+   "#deb972"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-shorts.webp": {
+  "aspect": 0.965,
+  "file": "items/astral-dreamseekers-shorts.webp",
+  "palette": [
+   "#fef9ef",
+   "#462e54",
+   "#f5ddbd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/astral-dreamseekers-top.webp": {
+  "aspect": 0.934,
+  "file": "items/astral-dreamseekers-top.webp",
+  "palette": [
+   "#fff8e9",
+   "#27223c",
+   "#455d91"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/aviator-mki-boots.webp": {
+  "aspect": 1.06,
+  "file": "items/aviator-mki-boots.webp",
+  "palette": [
+   "#a19266",
+   "#534126",
+   "#f5dfbd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/aviator-mki-cap.webp": {
+  "aspect": 1.021,
+  "file": "items/aviator-mki-cap.webp",
+  "palette": [
+   "#704b32",
+   "#fdedd6",
+   "#95704f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/aviator-mki-jacket.webp": {
+  "aspect": 1.213,
+  "file": "items/aviator-mki-jacket.webp",
+  "palette": [
+   "#fbebcf",
+   "#9a6434",
+   "#c38a54"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/aviator-mki-shorts.webp": {
+  "aspect": 1.5,
+  "file": "items/aviator-mki-shorts.webp",
+  "palette": [
+   "#5b473c",
+   "#fff1e4",
+   "#38271f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/azure-grace-dinosaur-onesie.webp": {
+  "aspect": 0.612,
+  "file": "items/azure-grace-dinosaur-onesie.webp",
+  "palette": [
+   "#96d6d4",
+   "#6ba2aa",
+   "#f0f1e5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bamboo-breeze.webp": {
+  "aspect": 0.902,
+  "file": "items/bamboo-breeze.webp",
+  "palette": [
+   "#cac6b9",
+   "#77b569",
+   "#333130"
+  ],
+  "swatch": "#72ba66"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/basic-facial-mask.webp": {
+  "aspect": 1.165,
+  "file": "items/basic-facial-mask.webp",
+  "palette": [
+   "#f5ede7",
+   "#8d8680"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/basic-shirt.webp": {
+  "aspect": 1.011,
+  "file": "items/basic-shirt.webp",
+  "palette": [
+   "#f1e8da",
+   "#4e453b",
+   "#ae9f70"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bazaar-balloon-skirt.webp": {
+  "aspect": 1.154,
+  "file": "items/bazaar-balloon-skirt.webp",
+  "palette": [
+   "#fdec61",
+   "#fef399",
+   "#a88f34"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bazaar-boots.webp": {
+  "aspect": 1.11,
+  "file": "items/bazaar-boots.webp",
+  "palette": [
+   "#a16dbf",
+   "#e9c0d6",
+   "#c797cd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bazaar-pointed-hat.webp": {
+  "aspect": 0.99,
+  "file": "items/bazaar-pointed-hat.webp",
+  "palette": [
+   "#ede2d4",
+   "#c3add8",
+   "#504631"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bazaar-shorts.webp": {
+  "aspect": 0.898,
+  "file": "items/bazaar-shorts.webp",
+  "palette": [
+   "#fded6c",
+   "#ab7f1e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bazaar-socks.webp": {
+  "aspect": 0.879,
+  "file": "items/bazaar-socks.webp",
+  "palette": [
+   "#fceedc",
+   "#615945",
+   "#d9cfbe"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bazaar-top.webp": {
+  "aspect": 1.132,
+  "file": "items/bazaar-top.webp",
+  "palette": [
+   "#dbbbc4",
+   "#fbeddf",
+   "#e8d67f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/beat-headband.webp": {
+  "aspect": 0.989,
+  "file": "items/beat-headband.webp",
+  "palette": [
+   "#fa7acb",
+   "#a85fb8",
+   "#cbeff7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/beige-loomix-top.webp": {
+  "aspect": 1.061,
+  "file": "items/beige-loomix-top.webp",
+  "palette": [
+   "#e5d3b5",
+   "#f6bf4a",
+   "#9d7d44"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/beige-winter-gloves.webp": {
+  "aspect": 0.898,
+  "file": "items/beige-winter-gloves.webp",
+  "palette": [
+   "#f8e6cc",
+   "#d1ad93",
+   "#624d3d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-gold-triangle-earrings.webp": {
+  "aspect": 0.711,
+  "file": "items/black-and-gold-triangle-earrings.webp",
+  "palette": [
+   "#5c4b37",
+   "#9f7457",
+   "#d5ad85"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-grey-polka-dot-socks.webp": {
+  "aspect": 0.894,
+  "file": "items/black-and-grey-polka-dot-socks.webp",
+  "palette": [
+   "#433e40"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-purple-polka-dot-cami.webp": {
+  "aspect": 0.871,
+  "file": "items/black-and-purple-polka-dot-cami.webp",
+  "palette": [
+   "#514439",
+   "#e6b9d7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-white-bow-headband.webp": {
+  "aspect": 1.662,
+  "file": "items/black-and-white-bow-headband.webp",
+  "palette": [
+   "#fdf9eb",
+   "#cec3b4",
+   "#3a2f1f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-white-fleece-pajama-top.webp": {
+  "aspect": 1.133,
+  "file": "items/black-and-white-fleece-pajama-top.webp",
+  "palette": [
+   "#f5efdd",
+   "#463922",
+   "#d3c0ac"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-white-striped-ankle-socks.webp": {
+  "aspect": 1.731,
+  "file": "items/black-and-white-striped-ankle-socks.webp",
+  "palette": [
+   "#3a3326",
+   "#fbf5e7",
+   "#afa899"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-white-striped-socks.webp": {
+  "aspect": 0.574,
+  "file": "items/black-and-white-striped-socks.webp",
+  "palette": [
+   "#4a4330",
+   "#f6f2e1",
+   "#c3b9aa"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-and-white-track-jacket.webp": {
+  "aspect": 1.208,
+  "file": "items/black-and-white-track-jacket.webp",
+  "palette": [
+   "#f4efdc",
+   "#4e4531"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-baseball-jacket.webp": {
+  "aspect": 1.089,
+  "file": "items/black-baseball-jacket.webp",
+  "palette": [
+   "#484443",
+   "#f2eddc",
+   "#747069"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-beret.webp": {
+  "aspect": 1.455,
+  "file": "items/black-beret.webp",
+  "palette": [
+   "#403126"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-cargo-shorts.webp": {
+  "aspect": 0.895,
+  "file": "items/black-cargo-shorts.webp",
+  "palette": [
+   "#1b1c15",
+   "#464038"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-combat-boots.webp": {
+  "aspect": 1.08,
+  "file": "items/black-combat-boots.webp",
+  "palette": [
+   "#4f5264",
+   "#74707a",
+   "#332d32"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-denim-shorts.webp": {
+  "aspect": 1.48,
+  "file": "items/black-denim-shorts.webp",
+  "palette": [
+   "#6a5b4b",
+   "#464033"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-diamond-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/black-diamond-tights.webp",
+  "palette": [
+   "#584636",
+   "#332519"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-fleece-pajama-pants.webp": {
+  "aspect": 0.676,
+  "file": "items/black-fleece-pajama-pants.webp",
+  "palette": [
+   "#453c2a",
+   "#867d66"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-joggers.webp": {
+  "aspect": 0.543,
+  "file": "items/black-joggers.webp",
+  "palette": [
+   "#454032"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-layered-top.webp": {
+  "aspect": 1.299,
+  "file": "items/black-layered-top.webp",
+  "palette": [
+   "#3c372a",
+   "#af9a8b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-mini-pencil-skirt.webp": {
+  "aspect": 1.32,
+  "file": "items/black-mini-pencil-skirt.webp",
+  "palette": [
+   "#454033"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-platform-canvas-shoes.webp": {
+  "aspect": 1.036,
+  "file": "items/black-platform-canvas-shoes.webp",
+  "palette": [
+   "#584630",
+   "#fdfaeb",
+   "#90846e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-puffer-coat.webp": {
+  "aspect": 0.77,
+  "file": "items/black-puffer-coat.webp",
+  "palette": [
+   "#403c2f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-puffer-jacket.webp": {
+  "aspect": 1.202,
+  "file": "items/black-puffer-jacket.webp",
+  "palette": [
+   "#514c3e",
+   "#2e2a23"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-skinny-jeans.webp": {
+  "aspect": 0.496,
+  "file": "items/black-skinny-jeans.webp",
+  "palette": [
+   "#474548"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-snow-boots.webp": {
+  "aspect": 1.0,
+  "file": "items/black-snow-boots.webp",
+  "palette": [
+   "#494335",
+   "#7c7562"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-striped-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/black-striped-tights.webp",
+  "palette": [
+   "#533f2e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-suit-jacket.webp": {
+  "aspect": 1.185,
+  "file": "items/black-suit-jacket.webp",
+  "palette": [
+   "#615b4b",
+   "#3b3527"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-suit-pants.webp": {
+  "aspect": 0.516,
+  "file": "items/black-suit-pants.webp",
+  "palette": [
+   "#655e4d",
+   "#383428"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-suit-vest.webp": {
+  "aspect": 1.169,
+  "file": "items/black-suit-vest.webp",
+  "palette": [
+   "#3e3d33",
+   "#e9e6d9",
+   "#716f60"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/black-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/black-tights.webp",
+  "palette": [
+   "#794730",
+   "#b06f4c",
+   "#4e2e19"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blooming-peach.webp": {
+  "aspect": 0.909,
+  "file": "items/blooming-peach.webp",
+  "palette": [
+   "#d1c6c1",
+   "#d566b4",
+   "#353632"
+  ],
+  "swatch": "#d266ba"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blossoming-gardenia-cloth-shoes.webp": {
+  "aspect": 0.935,
+  "file": "items/blossoming-gardenia-cloth-shoes.webp",
+  "palette": [
+   "#335b63",
+   "#6eafb3",
+   "#99e0df"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blossoming-gardenia-hair-bow.webp": {
+  "aspect": 0.935,
+  "file": "items/blossoming-gardenia-hair-bow.webp",
+  "palette": [
+   "#3d6579",
+   "#6296a2",
+   "#e0e1dc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blossoming-gardenia-hanfu.webp": {
+  "aspect": 0.83,
+  "file": "items/blossoming-gardenia-hanfu.webp",
+  "palette": [
+   "#f7f3de",
+   "#8eac93",
+   "#c3e1c3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blossoming-gardenia-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/blossoming-gardenia-tights.webp",
+  "palette": [
+   "#fdf1dd",
+   "#d1c2a5",
+   "#61543d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-adhesive-bandage.webp": {
+  "aspect": 2.535,
+  "file": "items/blue-adhesive-bandage.webp",
+  "palette": [
+   "#c9dfeb",
+   "#fcf8ec",
+   "#484b4c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-gold-triangle-earrings.webp": {
+  "aspect": 0.711,
+  "file": "items/blue-and-gold-triangle-earrings.webp",
+  "palette": [
+   "#bda670",
+   "#dbc78f",
+   "#362a1b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-purple-sports-crop-top.webp": {
+  "aspect": 1.213,
+  "file": "items/blue-and-purple-sports-crop-top.webp",
+  "palette": [
+   "#63637b",
+   "#8284af"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-bow-headband.webp": {
+  "aspect": 1.662,
+  "file": "items/blue-and-white-bow-headband.webp",
+  "palette": [
+   "#3b3f6e",
+   "#222342",
+   "#959496"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-fleece-pajama-top.webp": {
+  "aspect": 1.133,
+  "file": "items/blue-and-white-fleece-pajama-top.webp",
+  "palette": [
+   "#f5efdd",
+   "#ddcbb6",
+   "#b8aca0"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-polka-dot-cami.webp": {
+  "aspect": 0.871,
+  "file": "items/blue-and-white-polka-dot-cami.webp",
+  "palette": [
+   "#fef4de",
+   "#c8d5d9",
+   "#7f7b6e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-striped-ankle-socks.webp": {
+  "aspect": 1.515,
+  "file": "items/blue-and-white-striped-ankle-socks.webp",
+  "palette": [
+   "#bee9e3",
+   "#80adae",
+   "#f5f4e7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-striped-knee-socks.webp": {
+  "aspect": 0.574,
+  "file": "items/blue-and-white-striped-knee-socks.webp",
+  "palette": [
+   "#b7cfdb",
+   "#f4f0e0",
+   "#8795a2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-track-jacket.webp": {
+  "aspect": 1.208,
+  "file": "items/blue-and-white-track-jacket.webp",
+  "palette": [
+   "#bcd4df",
+   "#f3eedd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-and-white-visor.webp": {
+  "aspect": 1.488,
+  "file": "items/blue-and-white-visor.webp",
+  "palette": [
+   "#a5d0e3",
+   "#88a0b4",
+   "#f5f3e8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-baseball-jacket.webp": {
+  "aspect": 1.089,
+  "file": "items/blue-baseball-jacket.webp",
+  "palette": [
+   "#5a5a7c",
+   "#f2eddc",
+   "#413f50"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-cargo-shorts.webp": {
+  "aspect": 0.895,
+  "file": "items/blue-cargo-shorts.webp",
+  "palette": [
+   "#668099"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-casual-midi-skirt.webp": {
+  "aspect": 0.684,
+  "file": "items/blue-casual-midi-skirt.webp",
+  "palette": [
+   "#b9c9cf"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-collared-sweatshirt.webp": {
+  "aspect": 1.202,
+  "file": "items/blue-collared-sweatshirt.webp",
+  "palette": [
+   "#bcb8be",
+   "#5e6086",
+   "#403e50"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-craftsman-top.webp": {
+  "aspect": 0.804,
+  "file": "items/blue-craftsman-top.webp",
+  "palette": [
+   "#664a37",
+   "#6d91aa",
+   "#3d2a1f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-feather-straw-hat.webp": {
+  "aspect": 1.488,
+  "file": "items/blue-feather-straw-hat.webp",
+  "palette": [
+   "#c7ead7",
+   "#6b909f",
+   "#a2baad"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-fleece-pajama-pants.webp": {
+  "aspect": 0.676,
+  "file": "items/blue-fleece-pajama-pants.webp",
+  "palette": [
+   "#b6ceda",
+   "#676f6f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-layered-top.webp": {
+  "aspect": 1.299,
+  "file": "items/blue-layered-top.webp",
+  "palette": [
+   "#99c5d7",
+   "#f2f5d5",
+   "#63787c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-mini-pencil-skirt.webp": {
+  "aspect": 1.32,
+  "file": "items/blue-mini-pencil-skirt.webp",
+  "palette": [
+   "#404260"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-palm-print-shirt.webp": {
+  "aspect": 0.781,
+  "file": "items/blue-palm-print-shirt.webp",
+  "palette": [
+   "#7dbcd9",
+   "#e4a3be",
+   "#f2eede"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-puffer-coat.webp": {
+  "aspect": 0.77,
+  "file": "items/blue-puffer-coat.webp",
+  "palette": [
+   "#c0dae6",
+   "#79868c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-ruffle-midi-skirt.webp": {
+  "aspect": 1.012,
+  "file": "items/blue-ruffle-midi-skirt.webp",
+  "palette": [
+   "#a1cee2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-shell-jacket.webp": {
+  "aspect": 1.249,
+  "file": "items/blue-shell-jacket.webp",
+  "palette": [
+   "#d1dfe5",
+   "#757b7c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-snow-boots.webp": {
+  "aspect": 1.0,
+  "file": "items/blue-snow-boots.webp",
+  "palette": [
+   "#c2ced2",
+   "#aaacad",
+   "#706f6b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-sports-shorts.webp": {
+  "aspect": 1.085,
+  "file": "items/blue-sports-shorts.webp",
+  "palette": [
+   "#94c0de",
+   "#536879"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-utility-jumpsuit.webp": {
+  "aspect": 0.621,
+  "file": "items/blue-utility-jumpsuit.webp",
+  "palette": [
+   "#607886",
+   "#3a4244"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blue-winter-gloves.webp": {
+  "aspect": 0.898,
+  "file": "items/blue-winter-gloves.webp",
+  "palette": [
+   "#93abb8",
+   "#f1e1ca",
+   "#69727e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/blues-umbrella.webp": {
+  "aspect": 1.012,
+  "file": "items/blues-umbrella.webp",
+  "palette": [
+   "#8fe8e4",
+   "#739bd7",
+   "#5175ce"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/boundless-deliverance-bff-outfit.webp": {
+  "aspect": 0.758,
+  "file": "items/boundless-deliverance-bff-outfit.webp",
+  "palette": [
+   "#fcf8e9",
+   "#7f674f",
+   "#3c3528"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brainy-puppy-hat.webp": {
+  "aspect": 1.969,
+  "file": "items/brainy-puppy-hat.webp",
+  "palette": [
+   "#53402d",
+   "#ddd4bb",
+   "#bbb096"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/breezy-spring-flared-skirt.webp": {
+  "aspect": 1.036,
+  "file": "items/breezy-spring-flared-skirt.webp",
+  "palette": [
+   "#90a070",
+   "#e6e5d5",
+   "#c1c9a3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/bright-round-eyes.webp": {
+  "aspect": 1.141,
+  "file": "items/bright-round-eyes.webp",
+  "palette": [
+   "#856b44",
+   "#cfc2b3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brilliant-red-pleated-skirt.webp": {
+  "aspect": 0.824,
+  "file": "items/brilliant-red-pleated-skirt.webp",
+  "palette": [
+   "#92253c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-argyle-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/brown-argyle-tights.webp",
+  "palette": [
+   "#4f3422",
+   "#fdf1e2",
+   "#956850"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-backpack.webp": {
+  "aspect": 1.098,
+  "file": "items/brown-backpack.webp",
+  "palette": [
+   "#c87c3c",
+   "#9a521e",
+   "#69320c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-beret.webp": {
+  "aspect": 1.54,
+  "file": "items/brown-beret.webp",
+  "palette": [
+   "#5f4936"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-craftsman-boots.webp": {
+  "aspect": 1.048,
+  "file": "items/brown-craftsman-boots.webp",
+  "palette": [
+   "#a98b69",
+   "#524135",
+   "#876851"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-denim-shorts.webp": {
+  "aspect": 1.48,
+  "file": "items/brown-denim-shorts.webp",
+  "palette": [
+   "#bcaa8d",
+   "#e8dab3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-plaid-pants.webp": {
+  "aspect": 0.745,
+  "file": "items/brown-plaid-pants.webp",
+  "palette": [
+   "#856240",
+   "#604229"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-star-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/brown-star-socks.webp",
+  "palette": [
+   "#f3c187",
+   "#94643b",
+   "#5f3c19"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/brown-winter-gloves.webp": {
+  "aspect": 0.898,
+  "file": "items/brown-winter-gloves.webp",
+  "palette": [
+   "#5d4a3c",
+   "#382c22"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/camel-pinstripe-suit-jacket.webp": {
+  "aspect": 1.185,
+  "file": "items/camel-pinstripe-suit-jacket.webp",
+  "palette": [
+   "#d3bfa3",
+   "#b49b7e",
+   "#816e58"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/camel-pinstripe-suit-pants.webp": {
+  "aspect": 0.516,
+  "file": "items/camel-pinstripe-suit-pants.webp",
+  "palette": [
+   "#dccca3",
+   "#998761",
+   "#5f533a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/camel-suit-vest.webp": {
+  "aspect": 1.169,
+  "file": "items/camel-suit-vest.webp",
+  "palette": [
+   "#b79b79",
+   "#f0ead8",
+   "#dbc3a2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-boots.webp": {
+  "aspect": 1.083,
+  "file": "items/candyland-boots.webp",
+  "palette": [
+   "#f2e0e5",
+   "#725864",
+   "#caa1bb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-bubble.webp": {
+  "aspect": 1.0,
+  "file": "items/candyland-bubble.webp",
+  "palette": [
+   "#fdc8e4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-gloves.webp": {
+  "aspect": 0.796,
+  "file": "items/candyland-gloves.webp",
+  "palette": [
+   "#f1d5b8",
+   "#8f6c68",
+   "#d3a4a3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-headband.webp": {
+  "aspect": 1.25,
+  "file": "items/candyland-headband.webp",
+  "palette": [
+   "#f5eae7",
+   "#efa8d7",
+   "#c680ab"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-puffy-dress.webp": {
+  "aspect": 0.824,
+  "file": "items/candyland-puffy-dress.webp",
+  "palette": [
+   "#f5c4e6",
+   "#ceafc8",
+   "#937a86"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-staff.webp": {
+  "aspect": 0.946,
+  "file": "items/candyland-staff.webp",
+  "palette": [
+   "#f7e4e5",
+   "#4a3134",
+   "#e6b1d0"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/candyland-tights.webp": {
+  "aspect": 0.44,
+  "file": "items/candyland-tights.webp",
+  "palette": [
+   "#efe8e6",
+   "#a59b9a",
+   "#665e54"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cape-jasmine-headband.webp": {
+  "aspect": 1.219,
+  "file": "items/cape-jasmine-headband.webp",
+  "palette": [
+   "#fef1e0",
+   "#cddd7d",
+   "#876144"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cape-jasmine-ji.webp": {
+  "aspect": 0.915,
+  "file": "items/cape-jasmine-ji.webp",
+  "palette": [
+   "#b98d5d",
+   "#9d673a",
+   "#754a1f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cape-jasmine-shorts.webp": {
+  "aspect": 1.424,
+  "file": "items/cape-jasmine-shorts.webp",
+  "palette": [
+   "#7f6948",
+   "#422e1a",
+   "#e5cda7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cape-jasmine-top.webp": {
+  "aspect": 0.853,
+  "file": "items/cape-jasmine-top.webp",
+  "palette": [
+   "#fdefd3",
+   "#c1af7b",
+   "#644e30"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/carefree-puppy-hat.webp": {
+  "aspect": 1.969,
+  "file": "items/carefree-puppy-hat.webp",
+  "palette": [
+   "#c57620",
+   "#f0e8d1",
+   "#d3c6a8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/casual-cargo-shorts.webp": {
+  "aspect": 0.901,
+  "file": "items/casual-cargo-shorts.webp",
+  "palette": [
+   "#b4987b",
+   "#d0b69a",
+   "#523c28"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/casual-round-eyes.webp": {
+  "aspect": 1.097,
+  "file": "items/casual-round-eyes.webp",
+  "palette": [
+   "#816a42",
+   "#5a4838",
+   "#eee3d4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cerulean-loomix-top.webp": {
+  "aspect": 1.061,
+  "file": "items/cerulean-loomix-top.webp",
+  "palette": [
+   "#95c0ae",
+   "#fbf1e3",
+   "#c2d4c4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-blossom-biker-jacket.webp": {
+  "aspect": 1.163,
+  "file": "items/cherry-blossom-biker-jacket.webp",
+  "palette": [
+   "#fdf0cd",
+   "#f9c2a3",
+   "#b69873"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-blossom-biker-shorts.webp": {
+  "aspect": 0.611,
+  "file": "items/cherry-blossom-biker-shorts.webp",
+  "palette": [
+   "#8a7a79",
+   "#5f5856",
+   "#3f3530"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-blossom-helmet.webp": {
+  "aspect": 1.011,
+  "file": "items/cherry-blossom-helmet.webp",
+  "palette": [
+   "#feeee8",
+   "#f4becd",
+   "#584737"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-blossom-sneakers.webp": {
+  "aspect": 1.25,
+  "file": "items/cherry-blossom-sneakers.webp",
+  "palette": [
+   "#feece6",
+   "#ebb4c0",
+   "#ae8e8d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-tomato-doll-shoes.webp": {
+  "aspect": 1.48,
+  "file": "items/cherry-tomato-doll-shoes.webp",
+  "palette": [
+   "#f24a13",
+   "#bc7a4f",
+   "#be220b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-tomato-hat.webp": {
+  "aspect": 1.533,
+  "file": "items/cherry-tomato-hat.webp",
+  "palette": [
+   "#d73a18",
+   "#e9bf96",
+   "#a72614"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-tomato-shorts.webp": {
+  "aspect": 1.61,
+  "file": "items/cherry-tomato-shorts.webp",
+  "palette": [
+   "#f9e9d4",
+   "#e2ce9b",
+   "#a28d6b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-tomato-socks.webp": {
+  "aspect": 1.133,
+  "file": "items/cherry-tomato-socks.webp",
+  "palette": [
+   "#fff3df",
+   "#8f7358"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cherry-tomato-top.webp": {
+  "aspect": 1.049,
+  "file": "items/cherry-tomato-top.webp",
+  "palette": [
+   "#ed240e",
+   "#fdeec8",
+   "#eace79"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-black-cat-eye-sunglasses.webp": {
+  "aspect": 2.419,
+  "file": "items/chic-black-cat-eye-sunglasses.webp",
+  "palette": [
+   "#110910",
+   "#332d26"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-green-cat-eye-sunglasses.webp": {
+  "aspect": 2.37,
+  "file": "items/chic-green-cat-eye-sunglasses.webp",
+  "palette": [
+   "#7ed1b4",
+   "#559882",
+   "#2d3225"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-pink-cat-eye-sunglasses.webp": {
+  "aspect": 1.0,
+  "file": "items/chic-pink-cat-eye-sunglasses.webp",
+  "palette": [
+   "#83b4bb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-purple-cat-eye-sunglasses.webp": {
+  "aspect": 2.37,
+  "file": "items/chic-purple-cat-eye-sunglasses.webp",
+  "palette": [
+   "#b3a0cb",
+   "#7e6d94",
+   "#352a2a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-yellow-cat-eye-sunglasses.webp": {
+  "aspect": 2.37,
+  "file": "items/chic-yellow-cat-eye-sunglasses.webp",
+  "palette": [
+   "#e4c757",
+   "#ad8d41",
+   "#392a1b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/choppy-crop.webp": {
+  "aspect": 1.01,
+  "file": "items/choppy-crop.webp",
+  "palette": [
+   "#846c62",
+   "#53443a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/citrus-balcony.webp": {
+  "aspect": 0.902,
+  "file": "items/citrus-balcony.webp",
+  "palette": [
+   "#d1c4ba",
+   "#e27e39",
+   "#343631"
+  ],
+  "swatch": "#de7e36"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-adhesive-bandage.webp": {
+  "aspect": 2.535,
+  "file": "items/classic-adhesive-bandage.webp",
+  "palette": [
+   "#ecc08c",
+   "#5d4433"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-black-and-white-basketball-jersey.webp": {
+  "aspect": 0.836,
+  "file": "items/classic-black-and-white-basketball-jersey.webp",
+  "palette": [
+   "#f0ead8",
+   "#7a533c",
+   "#b37456"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-black-and-white-basketball-shorts.webp": {
+  "aspect": 1.202,
+  "file": "items/classic-black-and-white-basketball-shorts.webp",
+  "palette": [
+   "#605947",
+   "#e9e3d4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-black-flip-flops.webp": {
+  "aspect": 1.59,
+  "file": "items/classic-black-flip-flops.webp",
+  "palette": [
+   "#29221c",
+   "#4b453a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-black-pleated-skirt.webp": {
+  "aspect": 0.824,
+  "file": "items/classic-black-pleated-skirt.webp",
+  "palette": [
+   "#403726"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-blue-basketball-jersey.webp": {
+  "aspect": 0.836,
+  "file": "items/classic-blue-basketball-jersey.webp",
+  "palette": [
+   "#60a8c9",
+   "#f6f2e2",
+   "#dccca1"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-blue-basketball-shorts.webp": {
+  "aspect": 1.202,
+  "file": "items/classic-blue-basketball-shorts.webp",
+  "palette": [
+   "#5396b8",
+   "#d4c6a7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-green-basketball-jersey.webp": {
+  "aspect": 0.836,
+  "file": "items/classic-green-basketball-jersey.webp",
+  "palette": [
+   "#3f8b50",
+   "#f7f2e2",
+   "#725a3f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-green-basketball-shorts.webp": {
+  "aspect": 1.202,
+  "file": "items/classic-green-basketball-shorts.webp",
+  "palette": [
+   "#417659"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-lantern.webp": {
+  "aspect": 0.59,
+  "file": "items/classic-lantern.webp",
+  "palette": [
+   "#a2978e",
+   "#776d68",
+   "#ffffd7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-snow-boots.webp": {
+  "aspect": 1.0,
+  "file": "items/classic-snow-boots.webp",
+  "palette": [
+   "#ddad79",
+   "#f3dfc3",
+   "#825d42"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-tan-trench-coat.webp": {
+  "aspect": 0.773,
+  "file": "items/classic-tan-trench-coat.webp",
+  "palette": [
+   "#eac89f",
+   "#846449",
+   "#c39d78"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/classic-yellow-umbrella.webp": {
+  "aspect": 1.012,
+  "file": "items/classic-yellow-umbrella.webp",
+  "palette": [
+   "#fed422",
+   "#fef575",
+   "#a08738"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-dress.webp": {
+  "aspect": 1.08,
+  "file": "items/cloud-waltz-dress.webp",
+  "palette": [
+   "#fbf7f0",
+   "#a2b7c9",
+   "#7a8494"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-eyes.webp": {
+  "aspect": 1.058,
+  "file": "items/cloud-waltz-eyes.webp",
+  "palette": [
+   "#856b44",
+   "#5d493a",
+   "#c5b6a7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-hairband.webp": {
+  "aspect": 1.455,
+  "file": "items/cloud-waltz-hairband.webp",
+  "palette": [
+   "#61a2e5",
+   "#e5f3f7",
+   "#93caed"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-pigtails.webp": {
+  "aspect": 0.992,
+  "file": "items/cloud-waltz-pigtails.webp",
+  "palette": [
+   "#947f73",
+   "#5a4b41"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-shoes.webp": {
+  "aspect": 1.326,
+  "file": "items/cloud-waltz-shoes.webp",
+  "palette": [
+   "#fdfdfc",
+   "#b4cfe4",
+   "#7fb0d7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-socks.webp": {
+  "aspect": 0.953,
+  "file": "items/cloud-waltz-socks.webp",
+  "palette": [
+   "#fffffd",
+   "#97bfe1",
+   "#d2e0e7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-umbrella.webp": {
+  "aspect": 0.973,
+  "file": "items/cloud-waltz-umbrella.webp",
+  "palette": [
+   "#fffffb",
+   "#a8d4f5",
+   "#808988"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloud-waltz-wings.webp": {
+  "aspect": 3.325,
+  "file": "items/cloud-waltz-wings.webp",
+  "palette": [
+   "#dedfe1",
+   "#7e7b6f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-crane-bathrobe.webp": {
+  "aspect": 0.695,
+  "file": "items/cloudborne-crane-bathrobe.webp",
+  "palette": [
+   "#efebdc",
+   "#bab1a0",
+   "#332f24"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-crane-feather-fan.webp": {
+  "aspect": 0.75,
+  "file": "items/cloudborne-crane-feather-fan.webp",
+  "palette": [
+   "#fcf8e9",
+   "#ac9e84",
+   "#6a3e2b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-crane-towel-turban.webp": {
+  "aspect": 1.016,
+  "file": "items/cloudborne-crane-towel-turban.webp",
+  "palette": [
+   "#f7f2e4",
+   "#46402f",
+   "#9a9992"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-petals-daxiushan.webp": {
+  "aspect": 1.156,
+  "file": "items/cloudborne-petals-daxiushan.webp",
+  "palette": [
+   "#f9daa9",
+   "#e0b574",
+   "#ab8746"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-petals-hair-clips.webp": {
+  "aspect": 0.622,
+  "file": "items/cloudborne-petals-hair-clips.webp",
+  "palette": [
+   "#faefe2",
+   "#d27656",
+   "#ead0a4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-petals-mamianqun.webp": {
+  "aspect": 0.802,
+  "file": "items/cloudborne-petals-mamianqun.webp",
+  "palette": [
+   "#e5c792",
+   "#fdefe0",
+   "#98775b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cloudborne-petals-silken-shoes.webp": {
+  "aspect": 1.15,
+  "file": "items/cloudborne-petals-silken-shoes.webp",
+  "palette": [
+   "#faeddf",
+   "#f1d490",
+   "#ccb07f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/coffee-cup-headpiece.webp": {
+  "aspect": 1.492,
+  "file": "items/coffee-cup-headpiece.webp",
+  "palette": [
+   "#f9ece2",
+   "#cc944e",
+   "#f1dcae"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/color-block-cuff-t-shirt.webp": {
+  "aspect": 0.911,
+  "file": "items/color-block-cuff-t-shirt.webp",
+  "palette": [
+   "#fbeacf",
+   "#e4bc47",
+   "#f4da80"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cool-black-clogs.webp": {
+  "aspect": 1.43,
+  "file": "items/cool-black-clogs.webp",
+  "palette": [
+   "#403c30"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cosmic-traveler-helmet.webp": {
+  "aspect": 0.94,
+  "file": "items/cosmic-traveler-helmet.webp",
+  "palette": [
+   "#301e43",
+   "#88797e",
+   "#dfd3cc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cosmic-traveler-spacesuit.webp": {
+  "aspect": 0.562,
+  "file": "items/cosmic-traveler-spacesuit.webp",
+  "palette": [
+   "#dfccb7",
+   "#604b38",
+   "#93806c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cotton-clouds-bff-outfit.webp": {
+  "aspect": 1.02,
+  "file": "items/cotton-clouds-bff-outfit.webp",
+  "palette": [
+   "#f0edd4",
+   "#b6d0d5",
+   "#918970"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/crimson-tasseled-master-bff-outfit.webp": {
+  "aspect": 0.949,
+  "file": "items/crimson-tasseled-master-bff-outfit.webp",
+  "palette": [
+   "#a29887",
+   "#3e3120",
+   "#fcf7e8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/crystal-cat-eyes.webp": {
+  "aspect": 1.271,
+  "file": "items/crystal-cat-eyes.webp",
+  "palette": [
+   "#826a44",
+   "#5d4836",
+   "#e9dfd2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cuffed-denim-shorts.webp": {
+  "aspect": 1.4,
+  "file": "items/cuffed-denim-shorts.webp",
+  "palette": [
+   "#75a4a6",
+   "#93c6c5",
+   "#e1ead7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/curtains.webp": {
+  "aspect": 1.063,
+  "file": "items/curtains.webp",
+  "palette": [
+   "#846c62",
+   "#594b41"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/cute-crab-hat.webp": {
+  "aspect": 1.012,
+  "file": "items/cute-crab-hat.webp",
+  "palette": [
+   "#fda389",
+   "#d95247",
+   "#e47f6a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dark-blue-joggers.webp": {
+  "aspect": 0.543,
+  "file": "items/dark-blue-joggers.webp",
+  "palette": [
+   "#494b6a",
+   "#35323c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dark-blue-track-jacket.webp": {
+  "aspect": 1.208,
+  "file": "items/dark-blue-track-jacket.webp",
+  "palette": [
+   "#4e4d69",
+   "#e2dfd0"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dark-green-palm-print-shirt.webp": {
+  "aspect": 0.781,
+  "file": "items/dark-green-palm-print-shirt.webp",
+  "palette": [
+   "#375a55",
+   "#d7d2be",
+   "#a83930"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dark-latte-school-shoes.webp": {
+  "aspect": 1.111,
+  "file": "items/dark-latte-school-shoes.webp",
+  "palette": [
+   "#4b4240",
+   "#2a2220",
+   "#7f7572"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dark-pink-visor.webp": {
+  "aspect": 1.488,
+  "file": "items/dark-pink-visor.webp",
+  "palette": [
+   "#ea7495",
+   "#792939",
+   "#f8f1e6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dark-roast-canvas-shoes.webp": {
+  "aspect": 1.343,
+  "file": "items/dark-roast-canvas-shoes.webp",
+  "palette": [
+   "#fef4e6",
+   "#31251c",
+   "#c9af8e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/deckgraff-beanie.webp": {
+  "aspect": 1.264,
+  "file": "items/deckgraff-beanie.webp",
+  "palette": [
+   "#3e3e3d",
+   "#e6f0b4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/deckgraff-jacket.webp": {
+  "aspect": 0.981,
+  "file": "items/deckgraff-jacket.webp",
+  "palette": [
+   "#f6e9d2",
+   "#817767",
+   "#c0b39d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/deckgraff-pants.webp": {
+  "aspect": 0.646,
+  "file": "items/deckgraff-pants.webp",
+  "palette": [
+   "#4b525c",
+   "#2d3039",
+   "#747aab"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/deckgraff-sneakers.webp": {
+  "aspect": 1.22,
+  "file": "items/deckgraff-sneakers.webp",
+  "palette": [
+   "#e3dfd9",
+   "#676a6a",
+   "#8d8f92"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dewy-grass-farming-boots.webp": {
+  "aspect": 1.026,
+  "file": "items/dewy-grass-farming-boots.webp",
+  "palette": [
+   "#fef2da",
+   "#dea964",
+   "#f3d6a3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dewy-grass-farming-garb.webp": {
+  "aspect": 1.766,
+  "file": "items/dewy-grass-farming-garb.webp",
+  "palette": [
+   "#efde87",
+   "#bbb16a",
+   "#ab6f3d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dewy-grass-farming-hat.webp": {
+  "aspect": 1.465,
+  "file": "items/dewy-grass-farming-hat.webp",
+  "palette": [
+   "#f8dca2",
+   "#c19860",
+   "#9a7148"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dewy-grass-farming-shorts.webp": {
+  "aspect": 1.211,
+  "file": "items/dewy-grass-farming-shorts.webp",
+  "palette": [
+   "#4e372c",
+   "#735e52"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/diamond-cardigan.webp": {
+  "aspect": 2.049,
+  "file": "items/diamond-cardigan.webp",
+  "palette": [
+   "#32679b",
+   "#3b4960",
+   "#dcdfe6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/doesnt-equal-headband.webp": {
+  "aspect": 0.989,
+  "file": "items/doesnt-equal-headband.webp",
+  "palette": [
+   "#82512e",
+   "#af7c51",
+   "#fee3ac"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dot-eyes.webp": {
+  "aspect": 0.634,
+  "file": "items/dot-eyes.webp",
+  "palette": [
+   "#624c3a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dreamseekers-lantern.webp": {
+  "aspect": 0.406,
+  "file": "items/dreamseekers-lantern.webp",
+  "palette": [
+   "#c4ddd6",
+   "#f9fdf3",
+   "#8ea2b7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dreamseekers-pleiades-short-hair.webp": {
+  "aspect": 1.128,
+  "file": "items/dreamseekers-pleiades-short-hair.webp",
+  "palette": [
+   "#826d62",
+   "#594a41",
+   "#a09082"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dreamseekers-staff.webp": {
+  "aspect": 0.938,
+  "file": "items/dreamseekers-staff.webp",
+  "palette": [
+   "#c17a26",
+   "#523c1c",
+   "#dcb04d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dreamseekers-star-cluster-tresses.webp": {
+  "aspect": 0.84,
+  "file": "items/dreamseekers-star-cluster-tresses.webp",
+  "palette": [
+   "#846c62",
+   "#51433a",
+   "#9f8e80"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/dreamspark-eyes.webp": {
+  "aspect": 1.153,
+  "file": "items/dreamspark-eyes.webp",
+  "palette": [
+   "#5e4d3b",
+   "#ede3d8",
+   "#836e4a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/earthy-crab-hat.webp": {
+  "aspect": 1.012,
+  "file": "items/earthy-crab-hat.webp",
+  "palette": [
+   "#47c97d",
+   "#1d5328",
+   "#2fa75b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/edgy-denim-overalls.webp": {
+  "aspect": 0.652,
+  "file": "items/edgy-denim-overalls.webp",
+  "palette": [
+   "#c6bbb0",
+   "#423a2e",
+   "#a1968a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/eggplant-purple-clogs.webp": {
+  "aspect": 1.43,
+  "file": "items/eggplant-purple-clogs.webp",
+  "palette": [
+   "#ccbcd8",
+   "#8f78a2",
+   "#614f64"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-blue-trench-coat.webp": {
+  "aspect": 0.773,
+  "file": "items/elegant-blue-trench-coat.webp",
+  "palette": [
+   "#abbabf",
+   "#535959",
+   "#889094"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-gray-knit-top.webp": {
+  "aspect": 1.067,
+  "file": "items/elegant-gray-knit-top.webp",
+  "palette": [
+   "#a39c85",
+   "#d6d0be"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-light-eyes.webp": {
+  "aspect": 1.206,
+  "file": "items/elegant-light-eyes.webp",
+  "palette": [
+   "#806a43",
+   "#ebe3d8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-purple-dress.webp": {
+  "aspect": 0.68,
+  "file": "items/elegant-purple-dress.webp",
+  "palette": [
+   "#c4b0d5",
+   "#51484f",
+   "#9d8aad"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-purple-flip-flops.webp": {
+  "aspect": 1.59,
+  "file": "items/elegant-purple-flip-flops.webp",
+  "palette": [
+   "#7574bb",
+   "#959ad5",
+   "#42425b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-purple-pleated-skirt.webp": {
+  "aspect": 0.824,
+  "file": "items/elegant-purple-pleated-skirt.webp",
+  "palette": [
+   "#9f8eac",
+   "#c0afcd",
+   "#726573"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/elegant-spring-flared-skirt.webp": {
+  "aspect": 1.036,
+  "file": "items/elegant-spring-flared-skirt.webp",
+  "palette": [
+   "#d9ccde",
+   "#a290b8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/explorers-hat.webp": {
+  "aspect": 1.636,
+  "file": "items/explorers-hat.webp",
+  "palette": [
+   "#a3a387",
+   "#f8ece4",
+   "#cacab1"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/explorers-shorts.webp": {
+  "aspect": 1.014,
+  "file": "items/explorers-shorts.webp",
+  "palette": [
+   "#fff0e7",
+   "#bfb1a5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/explorers-skirt.webp": {
+  "aspect": 1.084,
+  "file": "items/explorers-skirt.webp",
+  "palette": [
+   "#fff0e7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/explorers-sneakers.webp": {
+  "aspect": 1.25,
+  "file": "items/explorers-sneakers.webp",
+  "palette": [
+   "#ddc8b9",
+   "#fef0e4",
+   "#8f6a4e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/explorers-top.webp": {
+  "aspect": 1.094,
+  "file": "items/explorers-top.webp",
+  "palette": [
+   "#fce5c6",
+   "#d4c0a4",
+   "#8e7e60"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/feline-eyes.webp": {
+  "aspect": 1.317,
+  "file": "items/feline-eyes.webp",
+  "palette": [
+   "#e7e1dc",
+   "#826a47",
+   "#5d493b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fernograff-beanie.webp": {
+  "aspect": 1.264,
+  "file": "items/fernograff-beanie.webp",
+  "palette": [
+   "#ce3745",
+   "#771117",
+   "#c3888c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fernograff-jacket.webp": {
+  "aspect": 0.99,
+  "file": "items/fernograff-jacket.webp",
+  "palette": [
+   "#493e2d",
+   "#958973",
+   "#ccbeaa"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fernograff-pants.webp": {
+  "aspect": 0.646,
+  "file": "items/fernograff-pants.webp",
+  "palette": [
+   "#4d4f5d",
+   "#31343c",
+   "#a52a32"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fernograff-sneakers.webp": {
+  "aspect": 1.22,
+  "file": "items/fernograff-sneakers.webp",
+  "palette": [
+   "#929099",
+   "#2f2d32",
+   "#6c5e65"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fire-bringer-dinosaur-onesie.webp": {
+  "aspect": 0.612,
+  "file": "items/fire-bringer-dinosaur-onesie.webp",
+  "palette": [
+   "#e13c13",
+   "#d9b190",
+   "#fbdfbe"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/flippy-bob.webp": {
+  "aspect": 1.126,
+  "file": "items/flippy-bob.webp",
+  "palette": [
+   "#937f73",
+   "#56483e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/foxtail-straw-hat.webp": {
+  "aspect": 1.471,
+  "file": "items/foxtail-straw-hat.webp",
+  "palette": [
+   "#c3ba62",
+   "#e2de79",
+   "#98bb3f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fresh-green-flip-flops.webp": {
+  "aspect": 1.59,
+  "file": "items/fresh-green-flip-flops.webp",
+  "palette": [
+   "#829649",
+   "#aabe67",
+   "#494f2d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/fresh-mint-dress.webp": {
+  "aspect": 0.68,
+  "file": "items/fresh-mint-dress.webp",
+  "palette": [
+   "#a7bfd5",
+   "#494c4c",
+   "#869bb0"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/frostwaltz-wand.webp": {
+  "aspect": 0.914,
+  "file": "items/frostwaltz-wand.webp",
+  "palette": [
+   "#fdfbf2",
+   "#b7d1da",
+   "#5f5f55"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-boots.webp": {
+  "aspect": 1.089,
+  "file": "items/galactic-dreamseekers-boots.webp",
+  "palette": [
+   "#e7cca0",
+   "#4e3d66",
+   "#fdf6e7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-cape.webp": {
+  "aspect": 1.024,
+  "file": "items/galactic-dreamseekers-cape.webp",
+  "palette": [
+   "#3b3648",
+   "#a07a49",
+   "#f7edd4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-dress.webp": {
+  "aspect": 0.82,
+  "file": "items/galactic-dreamseekers-dress.webp",
+  "palette": [
+   "#202a63",
+   "#3a5ca6",
+   "#6da0c5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-earring.webp": {
+  "aspect": 0.477,
+  "file": "items/galactic-dreamseekers-earring.webp",
+  "palette": [
+   "#fceed1",
+   "#333552",
+   "#6280a5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-frilled-beret.webp": {
+  "aspect": 1.506,
+  "file": "items/galactic-dreamseekers-frilled-beret.webp",
+  "palette": [
+   "#847d75",
+   "#47415f",
+   "#f0df93"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-gloves.webp": {
+  "aspect": 0.832,
+  "file": "items/galactic-dreamseekers-gloves.webp",
+  "palette": [
+   "#eccdad",
+   "#f3eadd",
+   "#a48d79"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/galactic-dreamseekers-socks.webp": {
+  "aspect": 0.762,
+  "file": "items/galactic-dreamseekers-socks.webp",
+  "palette": [
+   "#fff7e7",
+   "#e2c38e",
+   "#796344"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gentle-round-eyes.webp": {
+  "aspect": 1.109,
+  "file": "items/gentle-round-eyes.webp",
+  "palette": [
+   "#866d46",
+   "#5f4c3c",
+   "#ede3d7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/ginkgo-leaf-straw-hat.webp": {
+  "aspect": 1.471,
+  "file": "items/ginkgo-leaf-straw-hat.webp",
+  "palette": [
+   "#b28a4a",
+   "#edd488",
+   "#f4e8c7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gloomy-crab-hat.webp": {
+  "aspect": 1.012,
+  "file": "items/gloomy-crab-hat.webp",
+  "palette": [
+   "#7edae6",
+   "#3e8da8",
+   "#3dbbd2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/golden-star-earrings.webp": {
+  "aspect": 0.727,
+  "file": "items/golden-star-earrings.webp",
+  "palette": [
+   "#f8da90",
+   "#352e21",
+   "#92a8c6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/golden-star-face-paint.webp": {
+  "aspect": 0.98,
+  "file": "items/golden-star-face-paint.webp",
+  "palette": [
+   "#ffe8b8",
+   "#b59979"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/goodie-headband.webp": {
+  "aspect": 0.989,
+  "file": "items/goodie-headband.webp",
+  "palette": [
+   "#fefef4",
+   "#e7d081",
+   "#89d11d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/graff-black-mask.webp": {
+  "aspect": 1.88,
+  "file": "items/graff-black-mask.webp",
+  "palette": [
+   "#1b1b1d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/graff-white-mask.webp": {
+  "aspect": 1.88,
+  "file": "items/graff-white-mask.webp",
+  "palette": [
+   "#f5eee8",
+   "#d5cfc8",
+   "#454035"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-and-white-argyle-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/gray-and-white-argyle-tights.webp",
+  "palette": [
+   "#fef0e4",
+   "#c1b0a3",
+   "#5d4e3e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-and-white-bow-headband.webp": {
+  "aspect": 1.662,
+  "file": "items/gray-and-white-bow-headband.webp",
+  "palette": [
+   "#c2baa6",
+   "#897c6e",
+   "#463f32"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-and-white-fleece-pajama-top.webp": {
+  "aspect": 1.133,
+  "file": "items/gray-and-white-fleece-pajama-top.webp",
+  "palette": [
+   "#e8e1cf",
+   "#ac9c8b",
+   "#827d72"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-and-white-polka-dot-socks.webp": {
+  "aspect": 0.91,
+  "file": "items/gray-and-white-polka-dot-socks.webp",
+  "palette": [
+   "#8a826d",
+   "#3d3628",
+   "#6b6051"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-and-white-striped-ankle-socks.webp": {
+  "aspect": 1.515,
+  "file": "items/gray-and-white-striped-ankle-socks.webp",
+  "palette": [
+   "#dcd6c1",
+   "#a19789",
+   "#5d5649"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-fleece-pajama-pants.webp": {
+  "aspect": 0.676,
+  "file": "items/gray-fleece-pajama-pants.webp",
+  "palette": [
+   "#696e6a",
+   "#c6beaa",
+   "#414037"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-layered-top.webp": {
+  "aspect": 1.299,
+  "file": "items/gray-layered-top.webp",
+  "palette": [
+   "#aeb49a",
+   "#8c957d",
+   "#51533b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-mini-pencil-skirt.webp": {
+  "aspect": 1.32,
+  "file": "items/gray-mini-pencil-skirt.webp",
+  "palette": [
+   "#a9a18b",
+   "#645d4b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-puffer-coat.webp": {
+  "aspect": 0.77,
+  "file": "items/gray-puffer-coat.webp",
+  "palette": [
+   "#c8bfab",
+   "#897f6d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-snow-boots.webp": {
+  "aspect": 1.0,
+  "file": "items/gray-snow-boots.webp",
+  "palette": [
+   "#928874",
+   "#b4ac97",
+   "#514639"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-sports-crop-top.webp": {
+  "aspect": 1.213,
+  "file": "items/gray-sports-crop-top.webp",
+  "palette": [
+   "#afa791",
+   "#6a6452"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-sports-shorts.webp": {
+  "aspect": 1.085,
+  "file": "items/gray-sports-shorts.webp",
+  "palette": [
+   "#c9c1b8",
+   "#5e564c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-striped-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/gray-striped-tights.webp",
+  "palette": [
+   "#e0c8b8",
+   "#836f5e",
+   "#594635"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-suit-jacket.webp": {
+  "aspect": 1.185,
+  "file": "items/gray-suit-jacket.webp",
+  "palette": [
+   "#b0b0a5",
+   "#8d8c80",
+   "#656154"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-suit-pants.webp": {
+  "aspect": 0.516,
+  "file": "items/gray-suit-pants.webp",
+  "palette": [
+   "#c3bda7",
+   "#837b68",
+   "#554e3c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-suit-vest.webp": {
+  "aspect": 1.174,
+  "file": "items/gray-suit-vest.webp",
+  "palette": [
+   "#948d7e",
+   "#f0eada",
+   "#bdb8a6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-turtleneck-sweater.webp": {
+  "aspect": 1.185,
+  "file": "items/gray-turtleneck-sweater.webp",
+  "palette": [
+   "#d7d1bc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-winter-gloves.webp": {
+  "aspect": 0.898,
+  "file": "items/gray-winter-gloves.webp",
+  "palette": [
+   "#bdab8f",
+   "#876d59",
+   "#463a2e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/gray-with-black-toe-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/gray-with-black-toe-socks.webp",
+  "palette": [
+   "#a37e68",
+   "#5f4130",
+   "#cfbda5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-armor.webp": {
+  "aspect": 0.938,
+  "file": "items/grayowl-witchknights-armor.webp",
+  "palette": [
+   "#9e785b",
+   "#64442b",
+   "#f7ddbe"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-boots.webp": {
+  "aspect": 0.921,
+  "file": "items/grayowl-witchknights-boots.webp",
+  "palette": [
+   "#978988",
+   "#392b29",
+   "#6c5d5c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-cape.webp": {
+  "aspect": 0.837,
+  "file": "items/grayowl-witchknights-cape.webp",
+  "palette": [
+   "#543622",
+   "#c5b7a2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-gloves.webp": {
+  "aspect": 1.08,
+  "file": "items/grayowl-witchknights-gloves.webp",
+  "palette": [
+   "#3e2e2d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-greaves.webp": {
+  "aspect": 1.068,
+  "file": "items/grayowl-witchknights-greaves.webp",
+  "palette": [
+   "#78656a",
+   "#554547",
+   "#342525"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-hat.webp": {
+  "aspect": 0.899,
+  "file": "items/grayowl-witchknights-hat.webp",
+  "palette": [
+   "#3d3331",
+   "#e9dfdb",
+   "#c7bcb8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/grayowl-witchknights-long-socks.webp": {
+  "aspect": 0.431,
+  "file": "items/grayowl-witchknights-long-socks.webp",
+  "palette": [
+   "#2d2523",
+   "#100705"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-and-silver-triangle-earrings.webp": {
+  "aspect": 0.711,
+  "file": "items/green-and-silver-triangle-earrings.webp",
+  "palette": [
+   "#958e84",
+   "#55b38f",
+   "#322c20"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-and-white-polka-dot-socks.webp": {
+  "aspect": 0.91,
+  "file": "items/green-and-white-polka-dot-socks.webp",
+  "palette": [
+   "#d7cb43",
+   "#554b28"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-baseball-jacket.webp": {
+  "aspect": 1.089,
+  "file": "items/green-baseball-jacket.webp",
+  "palette": [
+   "#2d8d68",
+   "#f2ecdc",
+   "#59a17f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-checkered-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/green-checkered-socks.webp",
+  "palette": [
+   "#cfad5a",
+   "#f4e180",
+   "#6a5923"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-collared-sweatshirt.webp": {
+  "aspect": 1.202,
+  "file": "items/green-collared-sweatshirt.webp",
+  "palette": [
+   "#4a4b5d",
+   "#9a9c76"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-palm-print-shirt.webp": {
+  "aspect": 0.781,
+  "file": "items/green-palm-print-shirt.webp",
+  "palette": [
+   "#c1ce54",
+   "#f8f5e3",
+   "#8bcd93"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-platform-canvas-shoes.webp": {
+  "aspect": 1.036,
+  "file": "items/green-platform-canvas-shoes.webp",
+  "palette": [
+   "#797a4c",
+   "#fdf9eb",
+   "#433f28"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-shell-jacket.webp": {
+  "aspect": 1.249,
+  "file": "items/green-shell-jacket.webp",
+  "palette": [
+   "#d4f563"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-striped-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/green-striped-tights.webp",
+  "palette": [
+   "#cbcc61",
+   "#95934d",
+   "#504a1a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-suit-vest.webp": {
+  "aspect": 1.169,
+  "file": "items/green-suit-vest.webp",
+  "palette": [
+   "#4c4839",
+   "#689366"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-turtleneck-sweater.webp": {
+  "aspect": 1.185,
+  "file": "items/green-turtleneck-sweater.webp",
+  "palette": [
+   "#a49646",
+   "#70632f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/green-utility-jumpsuit.webp": {
+  "aspect": 0.621,
+  "file": "items/green-utility-jumpsuit.webp",
+  "palette": [
+   "#939d76",
+   "#747c59",
+   "#4f5037"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-cactus-hat.webp": {
+  "aspect": 1.603,
+  "file": "items/handcrafted-cactus-hat.webp",
+  "palette": [
+   "#fef0e4",
+   "#795a44",
+   "#e3d6b2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-fishtastic-hat.webp": {
+  "aspect": 1.603,
+  "file": "items/handcrafted-fishtastic-hat.webp",
+  "palette": [
+   "#fdf2e4",
+   "#d8c4a4",
+   "#4a4978"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-lucky-clover-hat.webp": {
+  "aspect": 1.377,
+  "file": "items/handcrafted-lucky-clover-hat.webp",
+  "palette": [
+   "#fef5c3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-navigator-hat.webp": {
+  "aspect": 1.288,
+  "file": "items/handcrafted-navigator-hat.webp",
+  "palette": [
+   "#f6ece5",
+   "#30367b",
+   "#585887"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-rugged-contour-hat.webp": {
+  "aspect": 1.391,
+  "file": "items/handcrafted-rugged-contour-hat.webp",
+  "palette": [
+   "#d5ca90",
+   "#fff0e4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-tree-sapling-hat.webp": {
+  "aspect": 1.0,
+  "file": "items/handcrafted-tree-sapling-hat.webp",
+  "palette": [
+   "#c7c1ac",
+   "#7b5e47"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-waving-hand-hat.webp": {
+  "aspect": 1.377,
+  "file": "items/handcrafted-waving-hand-hat.webp",
+  "palette": [
+   "#d32917",
+   "#885c3f",
+   "#e7c7af"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handstitched-peachy-pink-hat.webp": {
+  "aspect": 1.321,
+  "file": "items/handstitched-peachy-pink-hat.webp",
+  "palette": [
+   "#f8ddc0",
+   "#b79c76"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handstitched-pleated-hat.webp": {
+  "aspect": 1.275,
+  "file": "items/handstitched-pleated-hat.webp",
+  "palette": [
+   "#fbc662",
+   "#fdf2d9",
+   "#714f31"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handstitched-sunbeam-hat.webp": {
+  "aspect": 1.304,
+  "file": "items/handstitched-sunbeam-hat.webp",
+  "palette": [
+   "#fff1db",
+   "#fbe0a4",
+   "#a27e55"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handy-newspaper.webp": {
+  "aspect": 1.43,
+  "file": "items/handy-newspaper.webp",
+  "palette": [
+   "#bdbcbb",
+   "#979695",
+   "#76746d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hardy-craftsman-boots.webp": {
+  "aspect": 1.011,
+  "file": "items/hardy-craftsman-boots.webp",
+  "palette": [
+   "#c18036",
+   "#ddac64",
+   "#f7e5c7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hardy-craftsman-gloves.webp": {
+  "aspect": 1.1,
+  "file": "items/hardy-craftsman-gloves.webp",
+  "palette": [
+   "#644630",
+   "#fac966",
+   "#faeacc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hardy-craftsman-top.webp": {
+  "aspect": 0.768,
+  "file": "items/hardy-craftsman-top.webp",
+  "palette": [
+   "#fad93f",
+   "#d0b25d",
+   "#fceedd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hardy-utility-pants.webp": {
+  "aspect": 0.792,
+  "file": "items/hardy-utility-pants.webp",
+  "palette": [
+   "#5e4840",
+   "#3a2822"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hardy-work-bandana.webp": {
+  "aspect": 1.403,
+  "file": "items/hardy-work-bandana.webp",
+  "palette": [
+   "#6a5346",
+   "#443022",
+   "#bba78c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/harvest-gloves.webp": {
+  "aspect": 1.012,
+  "file": "items/harvest-gloves.webp",
+  "palette": [
+   "#fbeece",
+   "#ac8144"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hat-trick-headband.webp": {
+  "aspect": 0.978,
+  "file": "items/hat-trick-headband.webp",
+  "palette": [
+   "#fdfffc",
+   "#bdeaf0",
+   "#6d5883"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/heartbeat-theory.webp": {
+  "aspect": 0.901,
+  "file": "items/heartbeat-theory.webp",
+  "palette": [
+   "#d3c5bd",
+   "#e5695f",
+   "#363532"
+  ],
+  "swatch": "#ea665a"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/high-pigtails.webp": {
+  "aspect": 1.094,
+  "file": "items/high-pigtails.webp",
+  "palette": [
+   "#877267",
+   "#514339",
+   "#ac9d93"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hollow-bamboo-boots.webp": {
+  "aspect": 1.067,
+  "file": "items/hollow-bamboo-boots.webp",
+  "palette": [
+   "#d5e641",
+   "#7fbd1b",
+   "#5e481a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hollow-bamboo-gloves.webp": {
+  "aspect": 1.05,
+  "file": "items/hollow-bamboo-gloves.webp",
+  "palette": [
+   "#d4f136",
+   "#a9c42b",
+   "#68790d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hollow-bamboo-long-socks.webp": {
+  "aspect": 0.521,
+  "file": "items/hollow-bamboo-long-socks.webp",
+  "palette": [
+   "#697d28",
+   "#bfd55f",
+   "#354013"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hollow-bamboo-mustache.webp": {
+  "aspect": 2.333,
+  "file": "items/hollow-bamboo-mustache.webp",
+  "palette": [
+   "#498015",
+   "#6fb11e",
+   "#a8d72e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/hollow-bamboo-suit.webp": {
+  "aspect": 0.512,
+  "file": "items/hollow-bamboo-suit.webp",
+  "palette": [
+   "#b0dd30",
+   "#334d11",
+   "#48a217"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/honeybear-canvas-shoes.webp": {
+  "aspect": 1.189,
+  "file": "items/honeybear-canvas-shoes.webp",
+  "palette": [
+   "#ffb726",
+   "#dd8e23",
+   "#f8d594"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/honeybear-headband.webp": {
+  "aspect": 1.714,
+  "file": "items/honeybear-headband.webp",
+  "palette": [
+   "#f9b94e",
+   "#feed6e",
+   "#915512"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/honeybear-hoodie.webp": {
+  "aspect": 1.286,
+  "file": "items/honeybear-hoodie.webp",
+  "palette": [
+   "#fee638",
+   "#efa41d",
+   "#b37314"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/ink-black-casual-midi-skirt.webp": {
+  "aspect": 0.684,
+  "file": "items/ink-black-casual-midi-skirt.webp",
+  "palette": [
+   "#5a5f5c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/iris-purple-cuffed-t-shirt.webp": {
+  "aspect": 0.914,
+  "file": "items/iris-purple-cuffed-t-shirt.webp",
+  "palette": [
+   "#fcf8ea",
+   "#b086a9",
+   "#765366"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/iris-purple-knit-top.webp": {
+  "aspect": 1.067,
+  "file": "items/iris-purple-knit-top.webp",
+  "palette": [
+   "#cebdd9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/keen-almond-eyes.webp": {
+  "aspect": 1.596,
+  "file": "items/keen-almond-eyes.webp",
+  "palette": [
+   "#826b48",
+   "#e9dfd8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-concert-jacket.webp": {
+  "aspect": 1.049,
+  "file": "items/legato-concert-jacket.webp",
+  "palette": [
+   "#fbebd6",
+   "#674a35",
+   "#b59a85"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-concert-pants.webp": {
+  "aspect": 0.624,
+  "file": "items/legato-concert-pants.webp",
+  "palette": [
+   "#6a5f67",
+   "#463c42",
+   "#827594"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-gloves.webp": {
+  "aspect": 1.098,
+  "file": "items/legato-gloves.webp",
+  "palette": [
+   "#f1eae6",
+   "#4a3e3a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-gold-rimmed-glasses.webp": {
+  "aspect": 2.525,
+  "file": "items/legato-gold-rimmed-glasses.webp",
+  "palette": [
+   "#d4bfab",
+   "#453223",
+   "#ac978c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-hairpin.webp": {
+  "aspect": 0.831,
+  "file": "items/legato-hairpin.webp",
+  "palette": [
+   "#fce7d0",
+   "#765c4a",
+   "#dec5ab"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-long-socks.webp": {
+  "aspect": 0.731,
+  "file": "items/legato-long-socks.webp",
+  "palette": [
+   "#ebe1db",
+   "#a3968f",
+   "#41362f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-shoes.webp": {
+  "aspect": 1.133,
+  "file": "items/legato-shoes.webp",
+  "palette": [
+   "#e3dcda",
+   "#54484c",
+   "#736669"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/legato-tailcoat.webp": {
+  "aspect": 0.91,
+  "file": "items/legato-tailcoat.webp",
+  "palette": [
+   "#d8b9aa",
+   "#625152",
+   "#ad94a9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lemon-pop-clogs.webp": {
+  "aspect": 1.43,
+  "file": "items/lemon-pop-clogs.webp",
+  "palette": [
+   "#f5dc80",
+   "#cdae65",
+   "#62442d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/light-blue-joggers.webp": {
+  "aspect": 0.543,
+  "file": "items/light-blue-joggers.webp",
+  "palette": [
+   "#c2dce8",
+   "#6e7371"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/light-blue-puffer-jacket.webp": {
+  "aspect": 1.202,
+  "file": "items/light-blue-puffer-jacket.webp",
+  "palette": [
+   "#abb5b5",
+   "#cedbe0",
+   "#7c7e78"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/light-blue-skinny-jeans.webp": {
+  "aspect": 0.496,
+  "file": "items/light-blue-skinny-jeans.webp",
+  "palette": [
+   "#a6c1d0",
+   "#50544f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/light-blue-sports-crop-top.webp": {
+  "aspect": 1.213,
+  "file": "items/light-blue-sports-crop-top.webp",
+  "palette": [
+   "#a3cde0",
+   "#fffdf0",
+   "#727e7e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/light-pink-trench-coat.webp": {
+  "aspect": 0.773,
+  "file": "items/light-pink-trench-coat.webp",
+  "palette": [
+   "#f6c6c1",
+   "#95645f",
+   "#d5a09b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/light-roast-flat-cap.webp": {
+  "aspect": 1.722,
+  "file": "items/light-roast-flat-cap.webp",
+  "palette": [
+   "#feedce",
+   "#947656",
+   "#6f5436"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/little-black-dress.webp": {
+  "aspect": 0.721,
+  "file": "items/little-black-dress.webp",
+  "palette": [
+   "#2c2727",
+   "#af948a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lively-spring-flared-skirt.webp": {
+  "aspect": 1.036,
+  "file": "items/lively-spring-flared-skirt.webp",
+  "palette": [
+   "#85b4b9",
+   "#ece8d7",
+   "#afd6d7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/long-blue-lace-skirt.webp": {
+  "aspect": 0.978,
+  "file": "items/long-blue-lace-skirt.webp",
+  "palette": [
+   "#c0e5e9",
+   "#97c1df",
+   "#658296"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/long-silky-hair.webp": {
+  "aspect": 0.777,
+  "file": "items/long-silky-hair.webp",
+  "palette": [
+   "#846c62",
+   "#504239",
+   "#a19283"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-capris.webp": {
+  "aspect": 0.613,
+  "file": "items/loomix-nova-capris.webp",
+  "palette": [
+   "#55412e",
+   "#f6e8d6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-high-tops.webp": {
+  "aspect": 1.133,
+  "file": "items/loomix-nova-high-tops.webp",
+  "palette": [
+   "#fce1af",
+   "#d1b999",
+   "#927658"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-patch-socks.webp": {
+  "aspect": 1.0,
+  "file": "items/loomix-nova-patch-socks.webp",
+  "palette": [
+   "#83b4bb",
+   "#5a5d54"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-skirt.webp": {
+  "aspect": 1.0,
+  "file": "items/loomix-nova-skirt.webp",
+  "palette": [
+   "#83b4bb",
+   "#4d534f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-sneakers.webp": {
+  "aspect": 1.234,
+  "file": "items/loomix-nova-sneakers.webp",
+  "palette": [
+   "#fff1dd",
+   "#e6cb9d",
+   "#a28c6e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-socks.webp": {
+  "aspect": 1.036,
+  "file": "items/loomix-nova-socks.webp",
+  "palette": [
+   "#fef2e0",
+   "#8b7b68"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-cloth-shoes.webp": {
+  "aspect": 1.257,
+  "file": "items/lotus-leaf-cloth-shoes.webp",
+  "palette": [
+   "#7e9155",
+   "#2a2e23",
+   "#515e32"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-headpiece.webp": {
+  "aspect": 1.0,
+  "file": "items/lotus-leaf-headpiece.webp",
+  "palette": [
+   "#c7c1ac",
+   "#8da657",
+   "#b3c67d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-shorts.webp": {
+  "aspect": 1.0,
+  "file": "items/lotus-leaf-shorts.webp",
+  "palette": [
+   "#c7c1ac",
+   "#394531"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-top.webp": {
+  "aspect": 0.859,
+  "file": "items/lotus-leaf-top.webp",
+  "palette": [
+   "#f9edd3",
+   "#d2d884",
+   "#8a8e4f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lucent-eyes.webp": {
+  "aspect": 1.387,
+  "file": "items/lucent-eyes.webp",
+  "palette": [
+   "#5f4e3d",
+   "#ebe4da"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lucid-dream.webp": {
+  "aspect": 0.901,
+  "file": "items/lucid-dream.webp",
+  "palette": [
+   "#c6bab7",
+   "#7b448b",
+   "#353531"
+  ],
+  "swatch": "#7e428a"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lumenite-gloves.webp": {
+  "aspect": 0.961,
+  "file": "items/lumenite-gloves.webp",
+  "palette": [
+   "#625e56",
+   "#3c3833",
+   "#ecebd9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lumenite-miners-hat.webp": {
+  "aspect": 1.58,
+  "file": "items/lumenite-miners-hat.webp",
+  "palette": [
+   "#3b3a3e",
+   "#8ba57f",
+   "#687262"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/meadow-green.webp": {
+  "aspect": 0.909,
+  "file": "items/meadow-green.webp",
+  "palette": [
+   "#d1c7bc",
+   "#a6944e",
+   "#373330"
+  ],
+  "swatch": "#a2964e"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/meep-meep-megaphone.webp": {
+  "aspect": 0.93,
+  "file": "items/meep-meep-megaphone.webp",
+  "palette": [
+   "#ffa82a",
+   "#fdea50",
+   "#af6226"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/melanosaur-onesie.webp": {
+  "aspect": 0.612,
+  "file": "items/melanosaur-onesie.webp",
+  "palette": [
+   "#473622",
+   "#f9e7c9",
+   "#b20d0c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/messy-bun.webp": {
+  "aspect": 1.13,
+  "file": "items/messy-bun.webp",
+  "palette": [
+   "#856d63",
+   "#56483e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/messy-short-hair.webp": {
+  "aspect": 1.118,
+  "file": "items/messy-short-hair.webp",
+  "palette": [
+   "#846c62",
+   "#534339",
+   "#a29184"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/midsummer-night.webp": {
+  "aspect": 0.909,
+  "file": "items/midsummer-night.webp",
+  "palette": [
+   "#af8ebe",
+   "#cfc4be",
+   "#353330"
+  ],
+  "swatch": "#ae8aba"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mint-choco-plaid-pants.webp": {
+  "aspect": 0.77,
+  "file": "items/mint-choco-plaid-pants.webp",
+  "palette": [
+   "#5158a1",
+   "#3b4077"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mint-headphones.webp": {
+  "aspect": 1.185,
+  "file": "items/mint-headphones.webp",
+  "palette": [
+   "#58c0bf",
+   "#eae4d3",
+   "#4f6b66"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mocha-beret.webp": {
+  "aspect": 1.722,
+  "file": "items/mocha-beret.webp",
+  "palette": [
+   "#f5e7d7",
+   "#9d8e7d",
+   "#5b4e3d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mocha-brown-pinafore-dress.webp": {
+  "aspect": 0.953,
+  "file": "items/mocha-brown-pinafore-dress.webp",
+  "palette": [
+   "#65382c",
+   "#efd678",
+   "#a17f54"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mocha-canvas-shoes.webp": {
+  "aspect": 1.273,
+  "file": "items/mocha-canvas-shoes.webp",
+  "palette": [
+   "#f9ede6",
+   "#e0cdbe",
+   "#736358"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mocha-casual-midi-skirt.webp": {
+  "aspect": 0.684,
+  "file": "items/mocha-casual-midi-skirt.webp",
+  "palette": [
+   "#a9976f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mocha-pinafore-dress.webp": {
+  "aspect": 0.616,
+  "file": "items/mocha-pinafore-dress.webp",
+  "palette": [
+   "#e9ba7b",
+   "#47311e",
+   "#937147"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/monstera-umbrella.webp": {
+  "aspect": 1.261,
+  "file": "items/monstera-umbrella.webp",
+  "palette": [
+   "#597c2c",
+   "#86a53f",
+   "#c9e164"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mummy-of-the-great-sun-outfit.webp": {
+  "aspect": 0.424,
+  "file": "items/mummy-of-the-great-sun-outfit.webp",
+  "palette": [
+   "#f7e2b9",
+   "#e8b157",
+   "#866c3f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mystery-bear-canvas-shoes.webp": {
+  "aspect": 1.28,
+  "file": "items/mystery-bear-canvas-shoes.webp",
+  "palette": [
+   "#dbb1df",
+   "#ae7daf",
+   "#f0e9db"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mystery-bear-headband.webp": {
+  "aspect": 1.766,
+  "file": "items/mystery-bear-headband.webp",
+  "palette": [
+   "#d4a9da",
+   "#7e5a86",
+   "#47373a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/mystery-bear-hoodie.webp": {
+  "aspect": 1.274,
+  "file": "items/mystery-bear-hoodie.webp",
+  "palette": [
+   "#d9afdd",
+   "#91758d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/navy-cafe-apron.webp": {
+  "aspect": 0.617,
+  "file": "items/navy-cafe-apron.webp",
+  "palette": [
+   "#535e73",
+   "#f9edd3",
+   "#d9c5a3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/navy-cargo-shorts.webp": {
+  "aspect": 0.895,
+  "file": "items/navy-cargo-shorts.webp",
+  "palette": [
+   "#232330"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/navy-pinafore-dress.webp": {
+  "aspect": 0.953,
+  "file": "items/navy-pinafore-dress.webp",
+  "palette": [
+   "#3f4462",
+   "#e0dac8",
+   "#a7a190"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/navy-pinstripe-suit-jacket.webp": {
+  "aspect": 1.185,
+  "file": "items/navy-pinstripe-suit-jacket.webp",
+  "palette": [
+   "#393f6b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/navy-pinstripe-suit-pants.webp": {
+  "aspect": 0.516,
+  "file": "items/navy-pinstripe-suit-pants.webp",
+  "palette": [
+   "#505170",
+   "#303040"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/navy-skinny-jeans.webp": {
+  "aspect": 0.496,
+  "file": "items/navy-skinny-jeans.webp",
+  "palette": [
+   "#5c7787",
+   "#3a3f3c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-gloves.webp": {
+  "aspect": 1.0,
+  "file": "items/new-rain-gloves.webp",
+  "palette": [
+   "#83b4bb",
+   "#fbf0de"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-shan.webp": {
+  "aspect": 1.06,
+  "file": "items/new-rain-shan.webp",
+  "palette": [
+   "#fcf0d3",
+   "#bba062",
+   "#9b8147"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-short-boots.webp": {
+  "aspect": 1.025,
+  "file": "items/new-rain-short-boots.webp",
+  "palette": [
+   "#745838",
+   "#dbc278",
+   "#fcedd8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-shorts.webp": {
+  "aspect": 1.27,
+  "file": "items/new-rain-shorts.webp",
+  "palette": [
+   "#ded58f",
+   "#f4e7be",
+   "#7a6337"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-sun-hat.webp": {
+  "aspect": 1.864,
+  "file": "items/new-rain-sun-hat.webp",
+  "palette": [
+   "#f5d9a6",
+   "#bfa372",
+   "#9e7e51"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/ocean-sky.webp": {
+  "aspect": 0.901,
+  "file": "items/ocean-sky.webp",
+  "palette": [
+   "#cac0b8",
+   "#46aaad",
+   "#353330"
+  ],
+  "swatch": "#42aeae"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/off-white-pinafore-dress.webp": {
+  "aspect": 0.953,
+  "file": "items/off-white-pinafore-dress.webp",
+  "palette": [
+   "#fbefcc",
+   "#e0d580",
+   "#9e915c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/olive-loomix-top.webp": {
+  "aspect": 1.0,
+  "file": "items/olive-loomix-top.webp",
+  "palette": [
+   "#83b4bb",
+   "#f2dda5",
+   "#979868"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-and-yellow-argyle-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/orange-and-yellow-argyle-socks.webp",
+  "palette": [
+   "#ec900c",
+   "#fde9ab",
+   "#9a622d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-and-yellow-checkered-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/orange-and-yellow-checkered-tights.webp",
+  "palette": [
+   "#fde179",
+   "#f2b340",
+   "#b37f2e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-craftsman-beret.webp": {
+  "aspect": 1.444,
+  "file": "items/orange-craftsman-beret.webp",
+  "palette": [
+   "#fee979",
+   "#eac658",
+   "#765f2b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-craftsman-gloves.webp": {
+  "aspect": 1.114,
+  "file": "items/orange-craftsman-gloves.webp",
+  "palette": [
+   "#342d2d",
+   "#9d7645",
+   "#bc9b62"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-striped-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/orange-striped-socks.webp",
+  "palette": [
+   "#fb9536",
+   "#634c3c",
+   "#edc78f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-utility-jumpsuit.webp": {
+  "aspect": 0.621,
+  "file": "items/orange-utility-jumpsuit.webp",
+  "palette": [
+   "#e7a753",
+   "#c48441",
+   "#7c532d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/passionate-short-hair.webp": {
+  "aspect": 1.074,
+  "file": "items/passionate-short-hair.webp",
+  "palette": [
+   "#806a62",
+   "#514239"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pastel-pink-backpack.webp": {
+  "aspect": 0.824,
+  "file": "items/pastel-pink-backpack.webp",
+  "palette": [
+   "#f7b5ba",
+   "#d0888e",
+   "#7a4f4c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pastel-pink-flip-flops.webp": {
+  "aspect": 1.59,
+  "file": "items/pastel-pink-flip-flops.webp",
+  "palette": [
+   "#d35d98",
+   "#e582b7",
+   "#6c3b4c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pastel-pink-knit-top.webp": {
+  "aspect": 1.067,
+  "file": "items/pastel-pink-knit-top.webp",
+  "palette": [
+   "#e7b0ae",
+   "#ecdcce"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pea-green-casual-midi-skirt.webp": {
+  "aspect": 0.684,
+  "file": "items/pea-green-casual-midi-skirt.webp",
+  "palette": [
+   "#aaa27c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pea-green-cuffed-t-shirt.webp": {
+  "aspect": 0.914,
+  "file": "items/pea-green-cuffed-t-shirt.webp",
+  "palette": [
+   "#fcf8ea",
+   "#b5a77a",
+   "#776845"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pea-green-sweater.webp": {
+  "aspect": 1.064,
+  "file": "items/pea-green-sweater.webp",
+  "palette": [
+   "#b9c949",
+   "#e3e49b",
+   "#7f8733"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/peach-blossom-double-buns.webp": {
+  "aspect": 1.17,
+  "file": "items/peach-blossom-double-buns.webp",
+  "palette": [
+   "#836b61",
+   "#56483e",
+   "#9e8d80"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/peach-pink-cuffed-t-shirt.webp": {
+  "aspect": 0.914,
+  "file": "items/peach-pink-cuffed-t-shirt.webp",
+  "palette": [
+   "#fcf8e9",
+   "#edd0c0",
+   "#a26b66"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/peach-pop-clogs.webp": {
+  "aspect": 1.43,
+  "file": "items/peach-pop-clogs.webp",
+  "palette": [
+   "#e1dbc8",
+   "#b6ad9a",
+   "#c0799b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/peel-good-bucket-hat.webp": {
+  "aspect": 1.561,
+  "file": "items/peel-good-bucket-hat.webp",
+  "palette": [
+   "#feef3f",
+   "#7ecb6f",
+   "#5c712d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/peppy-denim-overalls.webp": {
+  "aspect": 0.652,
+  "file": "items/peppy-denim-overalls.webp",
+  "palette": [
+   "#9cb6ce",
+   "#eeda8c",
+   "#8b99a5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/peppy-puppy-hat.webp": {
+  "aspect": 1.969,
+  "file": "items/peppy-puppy-hat.webp",
+  "palette": [
+   "#dda218",
+   "#ece0b7",
+   "#7c5922"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/perky-ponytail.webp": {
+  "aspect": 1.051,
+  "file": "items/perky-ponytail.webp",
+  "palette": [
+   "#927e73",
+   "#54453b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pigtails-with-bangs.webp": {
+  "aspect": 1.321,
+  "file": "items/pigtails-with-bangs.webp",
+  "palette": [
+   "#846c62",
+   "#514239"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pilates-ring.webp": {
+  "aspect": 1.036,
+  "file": "items/pilates-ring.webp",
+  "palette": [
+   "#fa8441",
+   "#896956",
+   "#744c30"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-adhesive-bandage.webp": {
+  "aspect": 2.535,
+  "file": "items/pink-adhesive-bandage.webp",
+  "palette": [
+   "#fdd3df",
+   "#4f2922"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-black-argyle-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/pink-and-black-argyle-socks.webp",
+  "palette": [
+   "#6a4c40",
+   "#432f22",
+   "#db9e9b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-purple-collared-sweatshirt.webp": {
+  "aspect": 1.202,
+  "file": "items/pink-and-purple-collared-sweatshirt.webp",
+  "palette": [
+   "#e7b5c4",
+   "#7e81c0",
+   "#645b78"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-white-fleece-pajama-top.webp": {
+  "aspect": 1.133,
+  "file": "items/pink-and-white-fleece-pajama-top.webp",
+  "palette": [
+   "#fbeed7",
+   "#cfaa94"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-white-polka-dot-cami.webp": {
+  "aspect": 0.812,
+  "file": "items/pink-and-white-polka-dot-cami.webp",
+  "palette": [
+   "#fceeda",
+   "#e7a09b",
+   "#8d5752"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-white-striped-ankle-socks.webp": {
+  "aspect": 1.515,
+  "file": "items/pink-and-white-striped-ankle-socks.webp",
+  "palette": [
+   "#f8b7d3",
+   "#c5769a",
+   "#fbf0e6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-white-striped-socks.webp": {
+  "aspect": 0.574,
+  "file": "items/pink-and-white-striped-socks.webp",
+  "palette": [
+   "#f0abc9",
+   "#f6efe0",
+   "#c07b94"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-white-track-jacket.webp": {
+  "aspect": 1.208,
+  "file": "items/pink-and-white-track-jacket.webp",
+  "palette": [
+   "#f7c9b3",
+   "#f4eddb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-and-white-visor.webp": {
+  "aspect": 1.684,
+  "file": "items/pink-and-white-visor.webp",
+  "palette": [
+   "#febd97",
+   "#803931",
+   "#fde6c8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-baseball-jacket.webp": {
+  "aspect": 1.089,
+  "file": "items/pink-baseball-jacket.webp",
+  "palette": [
+   "#ebb6c4",
+   "#f3ecd9",
+   "#997775"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-casual-midi-skirt.webp": {
+  "aspect": 0.684,
+  "file": "items/pink-casual-midi-skirt.webp",
+  "palette": [
+   "#f4c1be"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-denim-shorts.webp": {
+  "aspect": 1.48,
+  "file": "items/pink-denim-shorts.webp",
+  "palette": [
+   "#f9b6bc",
+   "#90645f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-fleece-pajama-pants.webp": {
+  "aspect": 0.676,
+  "file": "items/pink-fleece-pajama-pants.webp",
+  "palette": [
+   "#f8c9b5",
+   "#966e5d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-headphones.webp": {
+  "aspect": 1.185,
+  "file": "items/pink-headphones.webp",
+  "palette": [
+   "#efbcba",
+   "#493b2e",
+   "#b28e87"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-joggers.webp": {
+  "aspect": 0.543,
+  "file": "items/pink-joggers.webp",
+  "palette": [
+   "#fbcfbb",
+   "#896a58"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-layered-top.webp": {
+  "aspect": 1.299,
+  "file": "items/pink-layered-top.webp",
+  "palette": [
+   "#f9ccc8",
+   "#9d766c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-palm-print-shirt.webp": {
+  "aspect": 0.781,
+  "file": "items/pink-palm-print-shirt.webp",
+  "palette": [
+   "#f2c1cf",
+   "#78ccca",
+   "#d78db5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-plaid-pants.webp": {
+  "aspect": 0.77,
+  "file": "items/pink-plaid-pants.webp",
+  "palette": [
+   "#d9b0b1",
+   "#f3d3d3",
+   "#9a7b76"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-platform-canvas-shoes.webp": {
+  "aspect": 1.036,
+  "file": "items/pink-platform-canvas-shoes.webp",
+  "palette": [
+   "#e8bdc5",
+   "#fcf8eb",
+   "#c7989f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-puffer-coat.webp": {
+  "aspect": 0.77,
+  "file": "items/pink-puffer-coat.webp",
+  "palette": [
+   "#f5d8cc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-puffer-jacket.webp": {
+  "aspect": 1.208,
+  "file": "items/pink-puffer-jacket.webp",
+  "palette": [
+   "#dba6a3",
+   "#f9ccc8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-ruffle-midi-skirt.webp": {
+  "aspect": 1.012,
+  "file": "items/pink-ruffle-midi-skirt.webp",
+  "palette": [
+   "#fdd3cf"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-shell-jacket.webp": {
+  "aspect": 1.25,
+  "file": "items/pink-shell-jacket.webp",
+  "palette": [
+   "#f4aca5",
+   "#a46e64"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-skinny-jeans.webp": {
+  "aspect": 0.496,
+  "file": "items/pink-skinny-jeans.webp",
+  "palette": [
+   "#e9c8c8",
+   "#69574d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-snooze-dinosaur-onesie.webp": {
+  "aspect": 0.612,
+  "file": "items/pink-snooze-dinosaur-onesie.webp",
+  "palette": [
+   "#fbae9f",
+   "#fcead9",
+   "#b10c13"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-snow-boots.webp": {
+  "aspect": 1.0,
+  "file": "items/pink-snow-boots.webp",
+  "palette": [
+   "#edcdb7",
+   "#d4ab97",
+   "#896f5f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-sports-crop-top.webp": {
+  "aspect": 1.213,
+  "file": "items/pink-sports-crop-top.webp",
+  "palette": [
+   "#f1becc",
+   "#fffdef",
+   "#967674"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-sports-shorts.webp": {
+  "aspect": 1.085,
+  "file": "items/pink-sports-shorts.webp",
+  "palette": [
+   "#f8b9c9",
+   "#99636a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-towel-turban.webp": {
+  "aspect": 1.869,
+  "file": "items/pink-towel-turban.webp",
+  "palette": [
+   "#fcd0cd",
+   "#8f5c59",
+   "#d09795"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-utility-jumpsuit.webp": {
+  "aspect": 0.621,
+  "file": "items/pink-utility-jumpsuit.webp",
+  "palette": [
+   "#fcbea8",
+   "#d8937f",
+   "#885545"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pink-winter-gloves.webp": {
+  "aspect": 0.898,
+  "file": "items/pink-winter-gloves.webp",
+  "palette": [
+   "#f4ac96",
+   "#c47262",
+   "#f1d1bd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pitter-patter-palm-fan.webp": {
+  "aspect": 0.84,
+  "file": "items/pitter-patter-palm-fan.webp",
+  "palette": [
+   "#eec67f",
+   "#5d8134",
+   "#81a343"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polka-dot-red-toe-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/polka-dot-red-toe-socks.webp",
+  "palette": [
+   "#d4110e",
+   "#890b09",
+   "#e9bba6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-bed-socks.webp": {
+  "aspect": 1.184,
+  "file": "items/polystar-bed-socks.webp",
+  "palette": [
+   "#fef09f",
+   "#e7d47b",
+   "#897936"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-nightcap.webp": {
+  "aspect": 1.0,
+  "file": "items/polystar-nightcap.webp",
+  "palette": [
+   "#83b4bb",
+   "#f4db71"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-nightgown.webp": {
+  "aspect": 0.853,
+  "file": "items/polystar-nightgown.webp",
+  "palette": [
+   "#fac432",
+   "#fdf17a",
+   "#a77915"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-slippers.webp": {
+  "aspect": 1.764,
+  "file": "items/polystar-slippers.webp",
+  "palette": [
+   "#fae458",
+   "#8e7f26"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/pomegranate-red-pinafore-dress.webp": {
+  "aspect": 0.953,
+  "file": "items/pomegranate-red-pinafore-dress.webp",
+  "palette": [
+   "#df5e7f",
+   "#fffcef",
+   "#e1c4b7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-black-loafers.webp": {
+  "aspect": 1.118,
+  "file": "items/preppy-black-loafers.webp",
+  "palette": [
+   "#604938",
+   "#3b2a21",
+   "#7f6a56"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-black-ribbed-socks.webp": {
+  "aspect": 0.91,
+  "file": "items/preppy-black-ribbed-socks.webp",
+  "palette": [
+   "#423937",
+   "#7d6a68"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-black-shirt.webp": {
+  "aspect": 0.832,
+  "file": "items/preppy-black-shirt.webp",
+  "palette": [
+   "#665c4b",
+   "#3b3126",
+   "#9e7e76"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-blue-ribbed-socks.webp": {
+  "aspect": 0.852,
+  "file": "items/preppy-blue-ribbed-socks.webp",
+  "palette": [
+   "#4c83a1",
+   "#326383",
+   "#29363c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-blue-shirt.webp": {
+  "aspect": 0.832,
+  "file": "items/preppy-blue-shirt.webp",
+  "palette": [
+   "#b2cdda",
+   "#8999a6",
+   "#42474d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-chic-shirt.webp": {
+  "aspect": 0.832,
+  "file": "items/preppy-chic-shirt.webp",
+  "palette": [
+   "#be976e",
+   "#8d664a",
+   "#573c2c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-dark-brown-loafers.webp": {
+  "aspect": 1.32,
+  "file": "items/preppy-dark-brown-loafers.webp",
+  "palette": [
+   "#6a4033",
+   "#896957",
+   "#39231b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-green-plaid-skirt.webp": {
+  "aspect": 1.34,
+  "file": "items/preppy-green-plaid-skirt.webp",
+  "palette": [
+   "#39472f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-green-shirt.webp": {
+  "aspect": 0.832,
+  "file": "items/preppy-green-shirt.webp",
+  "palette": [
+   "#baca80",
+   "#3d433b",
+   "#8d955f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-light-blue-plaid-skirt.webp": {
+  "aspect": 1.34,
+  "file": "items/preppy-light-blue-plaid-skirt.webp",
+  "palette": [
+   "#6592b4",
+   "#456d8f",
+   "#374c5c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-light-brown-loafers.webp": {
+  "aspect": 1.32,
+  "file": "items/preppy-light-brown-loafers.webp",
+  "palette": [
+   "#b19377",
+   "#6c5646"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-navy-plaid-skirt.webp": {
+  "aspect": 1.34,
+  "file": "items/preppy-navy-plaid-skirt.webp",
+  "palette": [
+   "#16304d",
+   "#324774"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-pink-plaid-skirt.webp": {
+  "aspect": 1.34,
+  "file": "items/preppy-pink-plaid-skirt.webp",
+  "palette": [
+   "#c47989",
+   "#a6536b",
+   "#703f46"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-pink-ribbed-socks.webp": {
+  "aspect": 0.852,
+  "file": "items/preppy-pink-ribbed-socks.webp",
+  "palette": [
+   "#e09299",
+   "#f6b6ba",
+   "#c0777b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-red-loafers.webp": {
+  "aspect": 1.32,
+  "file": "items/preppy-red-loafers.webp",
+  "palette": [
+   "#813127",
+   "#3f1f18"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-red-plaid-skirt.webp": {
+  "aspect": 1.326,
+  "file": "items/preppy-red-plaid-skirt.webp",
+  "palette": [
+   "#b50912",
+   "#77060b",
+   "#d5675c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-red-ribbed-socks.webp": {
+  "aspect": 0.852,
+  "file": "items/preppy-red-ribbed-socks.webp",
+  "palette": [
+   "#8a2136",
+   "#591a22",
+   "#c0b3a5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-round-glasses.webp": {
+  "aspect": 2.169,
+  "file": "items/preppy-round-glasses.webp",
+  "palette": [
+   "#625f56",
+   "#353128"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-white-loafers.webp": {
+  "aspect": 1.32,
+  "file": "items/preppy-white-loafers.webp",
+  "palette": [
+   "#fef9e2",
+   "#e1d4b9",
+   "#a58b64"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-white-shirt.webp": {
+  "aspect": 0.832,
+  "file": "items/preppy-white-shirt.webp",
+  "palette": [
+   "#faecdc",
+   "#4b3a2d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/preppy-yellow-ribbed-socks.webp": {
+  "aspect": 0.852,
+  "file": "items/preppy-yellow-ribbed-socks.webp",
+  "palette": [
+   "#e9c850",
+   "#c5a04b",
+   "#665437"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/proverb-headband.webp": {
+  "aspect": 0.989,
+  "file": "items/proverb-headband.webp",
+  "palette": [
+   "#fffefa",
+   "#d65c38",
+   "#68361f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/puffy-mushroom-freckles.webp": {
+  "aspect": 1.969,
+  "file": "items/puffy-mushroom-freckles.webp",
+  "palette": [
+   "#ac8874"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/puffy-mushroom-shoes.webp": {
+  "aspect": 1.024,
+  "file": "items/puffy-mushroom-shoes.webp",
+  "palette": [
+   "#ad7d4b",
+   "#dfd1b8",
+   "#cfb186"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/puffy-mushroom-suit.webp": {
+  "aspect": 0.812,
+  "file": "items/puffy-mushroom-suit.webp",
+  "palette": [
+   "#dcbf8d",
+   "#a47b49",
+   "#fdf7df"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/purple-adhesive-bandage.webp": {
+  "aspect": 2.535,
+  "file": "items/purple-adhesive-bandage.webp",
+  "palette": [
+   "#efd4eb",
+   "#493639"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/purple-and-silver-triangle-earrings.webp": {
+  "aspect": 0.711,
+  "file": "items/purple-and-silver-triangle-earrings.webp",
+  "palette": [
+   "#aaa29b",
+   "#322d22",
+   "#a278d9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/purple-and-white-visor.webp": {
+  "aspect": 1.488,
+  "file": "items/purple-and-white-visor.webp",
+  "palette": [
+   "#bca7d1",
+   "#6b5a81",
+   "#f8f1e7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/purple-polka-dot-socks.webp": {
+  "aspect": 0.91,
+  "file": "items/purple-polka-dot-socks.webp",
+  "palette": [
+   "#d6cfbb",
+   "#4c4437",
+   "#af9d9b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/purple-shell-jacket.webp": {
+  "aspect": 1.249,
+  "file": "items/purple-shell-jacket.webp",
+  "palette": [
+   "#dac5f1",
+   "#a495b9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/purple-towel-turban.webp": {
+  "aspect": 1.869,
+  "file": "items/purple-towel-turban.webp",
+  "palette": [
+   "#e9cee7",
+   "#755b72",
+   "#b896b1"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/radiant-round-eyes.webp": {
+  "aspect": 1.39,
+  "file": "items/radiant-round-eyes.webp",
+  "palette": [
+   "#604d3b",
+   "#ebe0d7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/realm-of-stars-ballgown.webp": {
+  "aspect": 0.935,
+  "file": "items/realm-of-stars-ballgown.webp",
+  "palette": [
+   "#54538e",
+   "#312c62",
+   "#f8f0ee"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/realm-of-stars-dress-shoes.webp": {
+  "aspect": 1.28,
+  "file": "items/realm-of-stars-dress-shoes.webp",
+  "palette": [
+   "#221f24",
+   "#403c56"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/realm-of-stars-gloves.webp": {
+  "aspect": 1.075,
+  "file": "items/realm-of-stars-gloves.webp",
+  "palette": [
+   "#333034",
+   "#565484"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/realm-of-stars-mini-top-hat.webp": {
+  "aspect": 0.802,
+  "file": "items/realm-of-stars-mini-top-hat.webp",
+  "palette": [
+   "#262222",
+   "#444074",
+   "#d7cac2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/realm-of-stars-tights.webp": {
+  "aspect": 0.435,
+  "file": "items/realm-of-stars-tights.webp",
+  "palette": [
+   "#595256",
+   "#3d3036"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-and-black-bow-headband.webp": {
+  "aspect": 1.662,
+  "file": "items/red-and-black-bow-headband.webp",
+  "palette": [
+   "#474b47",
+   "#bd5b4f",
+   "#272423"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-and-blue-collared-sweatshirt.webp": {
+  "aspect": 1.202,
+  "file": "items/red-and-blue-collared-sweatshirt.webp",
+  "palette": [
+   "#bd3c30",
+   "#30355d",
+   "#c1a093"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-and-silver-triangle-earrings.webp": {
+  "aspect": 0.711,
+  "file": "items/red-and-silver-triangle-earrings.webp",
+  "palette": [
+   "#938780",
+   "#3a2b26",
+   "#cc609b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-and-white-polka-dot-socks.webp": {
+  "aspect": 0.91,
+  "file": "items/red-and-white-polka-dot-socks.webp",
+  "palette": [
+   "#b6372b",
+   "#4f291e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-and-white-striped-socks.webp": {
+  "aspect": 0.574,
+  "file": "items/red-and-white-striped-socks.webp",
+  "palette": [
+   "#ae344e",
+   "#f5f1e0",
+   "#542b28"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-apple-straw-hat.webp": {
+  "aspect": 1.488,
+  "file": "items/red-apple-straw-hat.webp",
+  "palette": [
+   "#ef6d44",
+   "#bb422c",
+   "#b8d160"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-baseball-jacket.webp": {
+  "aspect": 1.089,
+  "file": "items/red-baseball-jacket.webp",
+  "palette": [
+   "#a83225",
+   "#f2eddc",
+   "#ad6b58"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-beret.webp": {
+  "aspect": 1.455,
+  "file": "items/red-beret.webp",
+  "palette": [
+   "#822e3c",
+   "#561f25"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-cargo-shorts.webp": {
+  "aspect": 0.895,
+  "file": "items/red-cargo-shorts.webp",
+  "palette": [
+   "#61443d",
+   "#392a23"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-headphones.webp": {
+  "aspect": 1.185,
+  "file": "items/red-headphones.webp",
+  "palette": [
+   "#bf3e5f",
+   "#eae4d3",
+   "#4a2e27"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-joggers.webp": {
+  "aspect": 0.543,
+  "file": "items/red-joggers.webp",
+  "palette": [
+   "#8c3529",
+   "#57271d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-mini-pencil-skirt.webp": {
+  "aspect": 1.0,
+  "file": "items/red-mini-pencil-skirt.webp",
+  "palette": [
+   "#83b4bb",
+   "#88352a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-plaid-pants.webp": {
+  "aspect": 0.77,
+  "file": "items/red-plaid-pants.webp",
+  "palette": [
+   "#bb3732",
+   "#8c211c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-platform-canvas-shoes.webp": {
+  "aspect": 1.023,
+  "file": "items/red-platform-canvas-shoes.webp",
+  "palette": [
+   "#dd383f",
+   "#faf0da",
+   "#8b3c36"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-ruffle-midi-skirt.webp": {
+  "aspect": 1.012,
+  "file": "items/red-ruffle-midi-skirt.webp",
+  "palette": [
+   "#c34261",
+   "#dcaeb0",
+   "#7b2c38"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-sports-shorts.webp": {
+  "aspect": 1.085,
+  "file": "items/red-sports-shorts.webp",
+  "palette": [
+   "#923731",
+   "#52221d",
+   "#a46c63"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-suit-jacket.webp": {
+  "aspect": 1.185,
+  "file": "items/red-suit-jacket.webp",
+  "palette": [
+   "#8b3241",
+   "#542427"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-suit-pants.webp": {
+  "aspect": 0.516,
+  "file": "items/red-suit-pants.webp",
+  "palette": [
+   "#63241b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-track-jacket.webp": {
+  "aspect": 1.208,
+  "file": "items/red-track-jacket.webp",
+  "palette": [
+   "#893528",
+   "#d5c4b3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-turtleneck-sweater.webp": {
+  "aspect": 1.185,
+  "file": "items/red-turtleneck-sweater.webp",
+  "palette": [
+   "#6a1628"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/ringed-mourning-eyes.webp": {
+  "aspect": 1.04,
+  "file": "items/ringed-mourning-eyes.webp",
+  "palette": [
+   "#5f4937",
+   "#ebe5db"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/ripped-by-design-bff-outfit.webp": {
+  "aspect": 1.03,
+  "file": "items/ripped-by-design-bff-outfit.webp",
+  "palette": [
+   "#f9f0d7",
+   "#39322d",
+   "#d0c6af"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/rose-latte-school-dress.webp": {
+  "aspect": 0.988,
+  "file": "items/rose-latte-school-dress.webp",
+  "palette": [
+   "#533522",
+   "#fbc6a7",
+   "#89664d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/rose-latte-school-hairband.webp": {
+  "aspect": 1.552,
+  "file": "items/rose-latte-school-hairband.webp",
+  "palette": [
+   "#473c39",
+   "#b86f73",
+   "#c49fa2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/route-patrol-bff-outfit.webp": {
+  "aspect": 1.051,
+  "file": "items/route-patrol-bff-outfit.webp",
+  "palette": [
+   "#443522",
+   "#f9edd6",
+   "#9f8f7c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sandfarer-bff-outfit.webp": {
+  "aspect": 0.752,
+  "file": "items/sandfarer-bff-outfit.webp",
+  "palette": [
+   "#b57b3d",
+   "#8c5d32",
+   "#362c23"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sanpaku-eyes.webp": {
+  "aspect": 1.63,
+  "file": "items/sanpaku-eyes.webp",
+  "palette": [
+   "#846d46",
+   "#e7dfd9",
+   "#5d4a3c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/save-often-bucket-hat.webp": {
+  "aspect": 1.561,
+  "file": "items/save-often-bucket-hat.webp",
+  "palette": [
+   "#ebe8d7",
+   "#9287b4",
+   "#685e75"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/serene-blue-dress.webp": {
+  "aspect": 0.68,
+  "file": "items/serene-blue-dress.webp",
+  "palette": [
+   "#243c52",
+   "#a2a7ac"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/shady-bucket-hat.webp": {
+  "aspect": 1.561,
+  "file": "items/shady-bucket-hat.webp",
+  "palette": [
+   "#7d4e9c",
+   "#372a2a",
+   "#f4e683"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/short-hair-with-fringe.webp": {
+  "aspect": 1.0,
+  "file": "items/short-hair-with-fringe.webp",
+  "palette": [
+   "#846c62",
+   "#524339"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/side-fringe-slickback.webp": {
+  "aspect": 1.165,
+  "file": "items/side-fringe-slickback.webp",
+  "palette": [
+   "#846c62",
+   "#5b4c42"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/side-part-twin-braids.webp": {
+  "aspect": 0.857,
+  "file": "items/side-part-twin-braids.webp",
+  "palette": [
+   "#846c62",
+   "#54463b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/silver-ginkgo-fabric-shoes.webp": {
+  "aspect": 1.516,
+  "file": "items/silver-ginkgo-fabric-shoes.webp",
+  "palette": [
+   "#6b5449",
+   "#998176",
+   "#f4e4d4"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/silver-ginkgo-gua.webp": {
+  "aspect": 1.038,
+  "file": "items/silver-ginkgo-gua.webp",
+  "palette": [
+   "#f9e7c7",
+   "#e4be71",
+   "#cb9c4e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/silver-ginkgo-ku.webp": {
+  "aspect": 0.68,
+  "file": "items/silver-ginkgo-ku.webp",
+  "palette": [
+   "#faeacd",
+   "#b59061",
+   "#724c2c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/silver-ginkgo-socks.webp": {
+  "aspect": 0.943,
+  "file": "items/silver-ginkgo-socks.webp",
+  "palette": [
+   "#f1eae5",
+   "#544f45",
+   "#bdb6af"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/silver-headphones.webp": {
+  "aspect": 1.188,
+  "file": "items/silver-headphones.webp",
+  "palette": [
+   "#5c513d",
+   "#ece2c8",
+   "#cec5aa"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-denim-jacket.webp": {
+  "aspect": 1.02,
+  "file": "items/simple-denim-jacket.webp",
+  "palette": [
+   "#485653",
+   "#698180",
+   "#f5efdf"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-denim-overalls.webp": {
+  "aspect": 0.632,
+  "file": "items/simple-denim-overalls.webp",
+  "palette": [
+   "#608bb0",
+   "#4a6588",
+   "#a1aeaf"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-flip-flops.webp": {
+  "aspect": 1.368,
+  "file": "items/simple-flip-flops.webp",
+  "palette": [
+   "#a1e8cd",
+   "#3d8b6e",
+   "#275840"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-gray-dress.webp": {
+  "aspect": 0.68,
+  "file": "items/simple-gray-dress.webp",
+  "palette": [
+   "#68616e",
+   "#453f41",
+   "#bbb6b7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-gray-pleated-skirt.webp": {
+  "aspect": 0.824,
+  "file": "items/simple-gray-pleated-skirt.webp",
+  "palette": [
+   "#877f6b",
+   "#67614f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-gray-trench-coat.webp": {
+  "aspect": 0.773,
+  "file": "items/simple-gray-trench-coat.webp",
+  "palette": [
+   "#a49c86",
+   "#403a2d",
+   "#827864"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-locs.webp": {
+  "aspect": 1.219,
+  "file": "items/simple-locs.webp",
+  "palette": [
+   "#846c62",
+   "#53443a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-long-jeans.webp": {
+  "aspect": 0.606,
+  "file": "items/simple-long-jeans.webp",
+  "palette": [
+   "#5d6b6f",
+   "#323b3e",
+   "#838886"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-white-sneakers.webp": {
+  "aspect": 1.429,
+  "file": "items/simple-white-sneakers.webp",
+  "palette": [
+   "#fef1e3",
+   "#d5c2ad",
+   "#9b7866"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/simple-yellow-pleated-skirt.webp": {
+  "aspect": 0.824,
+  "file": "items/simple-yellow-pleated-skirt.webp",
+  "palette": [
+   "#d5bf84",
+   "#a18a5a",
+   "#74603b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-1.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-1.webp",
+  "palette": [
+   "#f5dfc9",
+   "#564931",
+   "#d3bba4"
+  ],
+  "swatch": "#f6dec6"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-2.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-2.webp",
+  "palette": [
+   "#e2c4a9",
+   "#8a745a"
+  ],
+  "swatch": "#eac6ae"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-3.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-3.webp",
+  "palette": [
+   "#e9c49e",
+   "#5e4a2d"
+  ],
+  "swatch": "#eac6a2"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-4.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-4.webp",
+  "palette": [
+   "#ca9c77",
+   "#574225",
+   "#a47b59"
+  ],
+  "swatch": "#c69672"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-5.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-5.webp",
+  "palette": [
+   "#a67b60",
+   "#543e24",
+   "#845e44"
+  ],
+  "swatch": "#a27e5a"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-6.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-6.webp",
+  "palette": [
+   "#73543d",
+   "#39281a"
+  ],
+  "swatch": "#725a42"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/skin-tone-7.webp": {
+  "aspect": 0.786,
+  "file": "items/skin-tone-7.webp",
+  "palette": [
+   "#fceee3",
+   "#9a8e7c"
+  ],
+  "swatch": "#ffeade"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sky-blue-cuffed-t-shirt.webp": {
+  "aspect": 0.914,
+  "file": "items/sky-blue-cuffed-t-shirt.webp",
+  "palette": [
+   "#fcf8ea",
+   "#c0c5c2",
+   "#7a7e7e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sky-blue-knit-top.webp": {
+  "aspect": 1.067,
+  "file": "items/sky-blue-knit-top.webp",
+  "palette": [
+   "#b7d0dc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sky-blue-pinafore-dress.webp": {
+  "aspect": 0.953,
+  "file": "items/sky-blue-pinafore-dress.webp",
+  "palette": [
+   "#c2dae6",
+   "#fefcef"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleek-black-backpack.webp": {
+  "aspect": 0.821,
+  "file": "items/sleek-black-backpack.webp",
+  "palette": [
+   "#3f291c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepy-bear-canvas-shoes.webp": {
+  "aspect": 1.28,
+  "file": "items/sleepy-bear-canvas-shoes.webp",
+  "palette": [
+   "#c1baa4",
+   "#918273",
+   "#f2eddf"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepy-bear-headband.webp": {
+  "aspect": 1.766,
+  "file": "items/sleepy-bear-headband.webp",
+  "palette": [
+   "#b0aa98",
+   "#a5d2e6",
+   "#645d50"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepy-bear-hoodie.webp": {
+  "aspect": 1.274,
+  "file": "items/sleepy-bear-hoodie.webp",
+  "palette": [
+   "#9fcde2",
+   "#bcb4a0",
+   "#78776b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepymoon-bed-socks.webp": {
+  "aspect": 1.184,
+  "file": "items/sleepymoon-bed-socks.webp",
+  "palette": [
+   "#ebd361",
+   "#b5dedf",
+   "#6a6c46"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepymoon-nightcap.webp": {
+  "aspect": 1.146,
+  "file": "items/sleepymoon-nightcap.webp",
+  "palette": [
+   "#f1eae4",
+   "#c2c5a6",
+   "#76735e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepymoon-nightgown.webp": {
+  "aspect": 0.862,
+  "file": "items/sleepymoon-nightgown.webp",
+  "palette": [
+   "#faecca",
+   "#decf94",
+   "#9a9471"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sleepymoon-slippers.webp": {
+  "aspect": 1.764,
+  "file": "items/sleepymoon-slippers.webp",
+  "palette": [
+   "#f3ebe2",
+   "#c7c6b4",
+   "#716e5f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/snappy-crab-hat.webp": {
+  "aspect": 1.012,
+  "file": "items/snappy-crab-hat.webp",
+  "palette": [
+   "#fab440",
+   "#cc5e22"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/snow-latte-socks.webp": {
+  "aspect": 0.752,
+  "file": "items/snow-latte-socks.webp",
+  "palette": [
+   "#a99ea1",
+   "#d2c6c9",
+   "#f3eaeb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/snowpeak-letter.webp": {
+  "aspect": 0.909,
+  "file": "items/snowpeak-letter.webp",
+  "palette": [
+   "#cec7bf",
+   "#929292",
+   "#373430"
+  ],
+  "swatch": "#ded2c6"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/solar-flare-chic.webp": {
+  "aspect": 1.01,
+  "file": "items/solar-flare-chic.webp",
+  "palette": [
+   "#806c62",
+   "#594b40"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sonic-flare-chic.webp": {
+  "aspect": 0.873,
+  "file": "items/sonic-flare-chic.webp",
+  "palette": [
+   "#836b61",
+   "#57493f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sophisticated-bff-outfit.webp": {
+  "aspect": 1.243,
+  "file": "items/sophisticated-bff-outfit.webp",
+  "palette": [
+   "#f3efdc",
+   "#523f18",
+   "#c5b647"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sound-of-the-waves-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/sound-of-the-waves-socks.webp",
+  "palette": [
+   "#f2e7e1",
+   "#4a3d85"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sparkling-round-eyes.webp": {
+  "aspect": 1.164,
+  "file": "items/sparkling-round-eyes.webp",
+  "palette": [
+   "#846d46",
+   "#e8dfd7",
+   "#5b4839"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/spiky-front.webp": {
+  "aspect": 1.018,
+  "file": "items/spiky-front.webp",
+  "palette": [
+   "#846c62",
+   "#584a41"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sporty-blue-backpack.webp": {
+  "aspect": 0.824,
+  "file": "items/sporty-blue-backpack.webp",
+  "palette": [
+   "#9fd0ca",
+   "#759c95",
+   "#4b564c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/spot-on-puppy-hat.webp": {
+  "aspect": 1.969,
+  "file": "items/spot-on-puppy-hat.webp",
+  "palette": [
+   "#d7ccad",
+   "#432b17",
+   "#92846b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/spring-polka-dot-umbrella.webp": {
+  "aspect": 1.012,
+  "file": "items/spring-polka-dot-umbrella.webp",
+  "palette": [
+   "#4a7615",
+   "#fcf58e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sproutling-bff-outfit.webp": {
+  "aspect": 1.0,
+  "file": "items/sproutling-bff-outfit.webp",
+  "palette": [
+   "#fdedca",
+   "#e9c656",
+   "#6eb38f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/star-paint.webp": {
+  "aspect": 0.762,
+  "file": "items/star-paint.webp",
+  "palette": [
+   "#c2a46c",
+   "#5b6d86",
+   "#463d30"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starbloom-cape.webp": {
+  "aspect": 0.937,
+  "file": "items/starbloom-cape.webp",
+  "palette": [
+   "#4150c7",
+   "#2e285e",
+   "#b5bbec"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starbloom-headpiece.webp": {
+  "aspect": 1.257,
+  "file": "items/starbloom-headpiece.webp",
+  "palette": [
+   "#9eab1e",
+   "#c3cd28",
+   "#f4f179"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starbloom-pants.webp": {
+  "aspect": 0.673,
+  "file": "items/starbloom-pants.webp",
+  "palette": [
+   "#fae5c5",
+   "#e6d085",
+   "#897855"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starbloom-shoes.webp": {
+  "aspect": 1.104,
+  "file": "items/starbloom-shoes.webp",
+  "palette": [
+   "#c49035",
+   "#efe47c",
+   "#6c511b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starbloom-top.webp": {
+  "aspect": 0.918,
+  "file": "items/starbloom-top.webp",
+  "palette": [
+   "#fcec9f",
+   "#c7cf3d",
+   "#717320"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starcrest-beret.webp": {
+  "aspect": 1.219,
+  "file": "items/starcrest-beret.webp",
+  "palette": [
+   "#222449",
+   "#707dbe",
+   "#f2fcd9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starcrest-gloves.webp": {
+  "aspect": 1.196,
+  "file": "items/starcrest-gloves.webp",
+  "palette": [
+   "#ffffff",
+   "#b6a584",
+   "#c6c8c7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-backpack.webp": {
+  "aspect": 1.0,
+  "file": "items/stardash-backpack.webp",
+  "palette": [
+   "#83b4bb",
+   "#b5a27d",
+   "#55483d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-helmet.webp": {
+  "aspect": 1.0,
+  "file": "items/stardash-helmet.webp",
+  "palette": [
+   "#83b4bb",
+   "#7e7258",
+   "#c8dbc2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-uniform.webp": {
+  "aspect": 1.0,
+  "file": "items/stardash-uniform.webp",
+  "palette": [
+   "#83b4bb",
+   "#e0dca0",
+   "#716855"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardust-glasses.webp": {
+  "aspect": 2.188,
+  "file": "items/stardust-glasses.webp",
+  "palette": [
+   "#d0b67e",
+   "#947b4a",
+   "#f5e4ac"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardust-loafers.webp": {
+  "aspect": 1.255,
+  "file": "items/stardust-loafers.webp",
+  "palette": [
+   "#3c4572",
+   "#6e85c2",
+   "#a6b2c9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardust-long-socks.webp": {
+  "aspect": 0.859,
+  "file": "items/stardust-long-socks.webp",
+  "palette": [
+   "#342f34",
+   "#58555f",
+   "#7a7c8f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starlit-eyes.webp": {
+  "aspect": 1.071,
+  "file": "items/starlit-eyes.webp",
+  "palette": [
+   "#836b47",
+   "#ece2d9",
+   "#5e4a3a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starlit-loafers.webp": {
+  "aspect": 1.255,
+  "file": "items/starlit-loafers.webp",
+  "palette": [
+   "#f7f0e3",
+   "#d4c4aa",
+   "#a08a6f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starlit-monocle.webp": {
+  "aspect": 1.202,
+  "file": "items/starlit-monocle.webp",
+  "palette": [
+   "#d0ae75",
+   "#eede9e",
+   "#56472a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starlit-socks.webp": {
+  "aspect": 1.032,
+  "file": "items/starlit-socks.webp",
+  "palette": [
+   "#8c99cd",
+   "#485286",
+   "#fefefb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starry-curls.webp": {
+  "aspect": 1.126,
+  "file": "items/starry-curls.webp",
+  "palette": [
+   "#846c62",
+   "#514338",
+   "#a19082"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starry-eyes.webp": {
+  "aspect": 1.164,
+  "file": "items/starry-eyes.webp",
+  "palette": [
+   "#856c46",
+   "#ede1d6",
+   "#5e4938"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starry-night-straw-hat.webp": {
+  "aspect": 1.488,
+  "file": "items/starry-night-straw-hat.webp",
+  "palette": [
+   "#383433",
+   "#807282",
+   "#c8b64f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starry-twin-bows.webp": {
+  "aspect": 2.207,
+  "file": "items/starry-twin-bows.webp",
+  "palette": [
+   "#3d3f6c",
+   "#6f75b1",
+   "#baccdb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starsprig-twin-braids.webp": {
+  "aspect": 0.844,
+  "file": "items/starsprig-twin-braids.webp",
+  "palette": [
+   "#927e73",
+   "#584a3f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/starsprout-lantern.webp": {
+  "aspect": 0.821,
+  "file": "items/starsprout-lantern.webp",
+  "palette": [
+   "#a2b42b",
+   "#fcfadf",
+   "#c8f2e2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stellardream-eyes.webp": {
+  "aspect": 1.306,
+  "file": "items/stellardream-eyes.webp",
+  "palette": [
+   "#856b44",
+   "#e8e2dc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/striking-denim-overalls.webp": {
+  "aspect": 0.652,
+  "file": "items/striking-denim-overalls.webp",
+  "palette": [
+   "#3f447e",
+   "#9a5380",
+   "#292c52"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/subtle-denim-overalls.webp": {
+  "aspect": 0.652,
+  "file": "items/subtle-denim-overalls.webp",
+  "palette": [
+   "#e9e2d7",
+   "#b1cb67",
+   "#747753"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/summer-leaf-clogs.webp": {
+  "aspect": 1.43,
+  "file": "items/summer-leaf-clogs.webp",
+  "palette": [
+   "#ddc0a2",
+   "#949c6b",
+   "#5c5e40"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunny-orange-biker-shorts.webp": {
+  "aspect": 0.611,
+  "file": "items/sunny-orange-biker-shorts.webp",
+  "palette": [
+   "#523f30",
+   "#937e6d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunny-orange-helmet.webp": {
+  "aspect": 1.0,
+  "file": "items/sunny-orange-helmet.webp",
+  "palette": [
+   "#fff1e6",
+   "#f8cc5a",
+   "#73512b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunny-orange-jacket.webp": {
+  "aspect": 1.151,
+  "file": "items/sunny-orange-jacket.webp",
+  "palette": [
+   "#fcefdb",
+   "#f8d45b",
+   "#69471f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunny-orange-sneakers.webp": {
+  "aspect": 1.188,
+  "file": "items/sunny-orange-sneakers.webp",
+  "palette": [
+   "#fef1e7",
+   "#7a6754",
+   "#d3a96a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunny-yellow-backpack.webp": {
+  "aspect": 0.824,
+  "file": "items/sunny-yellow-backpack.webp",
+  "palette": [
+   "#f7db62",
+   "#ccae53",
+   "#7a6136"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunseekers-baggy-pants.webp": {
+  "aspect": 0.875,
+  "file": "items/sunseekers-baggy-pants.webp",
+  "palette": [
+   "#fedf2d",
+   "#7a5e18"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunseekers-sandals.webp": {
+  "aspect": 1.205,
+  "file": "items/sunseekers-sandals.webp",
+  "palette": [
+   "#4b2814",
+   "#e1bc6a",
+   "#fcf3ce"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunseekers-sunflower-headpiece.webp": {
+  "aspect": 1.173,
+  "file": "items/sunseekers-sunflower-headpiece.webp",
+  "palette": [
+   "#fdd32a",
+   "#c06407",
+   "#d98f18"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sunseekers-top.webp": {
+  "aspect": 0.798,
+  "file": "items/sunseekers-top.webp",
+  "palette": [
+   "#e26b10",
+   "#b34e12",
+   "#f9e092"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/surfer-bear-canvas-shoes.webp": {
+  "aspect": 1.28,
+  "file": "items/surfer-bear-canvas-shoes.webp",
+  "palette": [
+   "#98dcd8",
+   "#74afb1",
+   "#dfecdf"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/surfer-bear-headband.webp": {
+  "aspect": 1.766,
+  "file": "items/surfer-bear-headband.webp",
+  "palette": [
+   "#90d9d7",
+   "#d5ede8",
+   "#4f8686"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/surfer-bear-hoodie.webp": {
+  "aspect": 1.274,
+  "file": "items/surfer-bear-hoodie.webp",
+  "palette": [
+   "#cce8df",
+   "#94ddda",
+   "#73948c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sweat-bear-hoodie.webp": {
+  "aspect": 1.274,
+  "file": "items/sweat-bear-hoodie.webp",
+  "palette": [
+   "#f2ebd9",
+   "#f1afc9",
+   "#a97884"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sweet-bear-canvas-shoes.webp": {
+  "aspect": 1.28,
+  "file": "items/sweet-bear-canvas-shoes.webp",
+  "palette": [
+   "#f5b1cf",
+   "#cf7e9e",
+   "#f6f0e2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sweet-bear-headband.webp": {
+  "aspect": 1.766,
+  "file": "items/sweet-bear-headband.webp",
+  "palette": [
+   "#e9a8c4",
+   "#f5eedf",
+   "#a25b78"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sweet-lychee-eyes.webp": {
+  "aspect": 1.125,
+  "file": "items/sweet-lychee-eyes.webp",
+  "palette": [
+   "#806b44",
+   "#ede4d8",
+   "#5c4636"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sweetdream-lullaby.webp": {
+  "aspect": 0.909,
+  "file": "items/sweetdream-lullaby.webp",
+  "palette": [
+   "#d1c4bc",
+   "#f39ea3",
+   "#373330"
+  ],
+  "swatch": "#f6a2a2"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/sylvan-dream-dinosaur-onesie.webp": {
+  "aspect": 0.607,
+  "file": "items/sylvan-dream-dinosaur-onesie.webp",
+  "palette": [
+   "#7c8b3f",
+   "#bbc37a",
+   "#b32a1c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/teal-and-brown-polka-dot-cami.webp": {
+  "aspect": 0.871,
+  "file": "items/teal-and-brown-polka-dot-cami.webp",
+  "palette": [
+   "#c1ead1",
+   "#5b3726",
+   "#736b4b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/teal-towel-turban.webp": {
+  "aspect": 1.869,
+  "file": "items/teal-towel-turban.webp",
+  "palette": [
+   "#d7f8e2",
+   "#65836a",
+   "#a5c7ad"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/textured-medium-bowl-cut.webp": {
+  "aspect": 1.089,
+  "file": "items/textured-medium-bowl-cut.webp",
+  "palette": [
+   "#806a62",
+   "#5b4c42"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/tide-ballad-bff-outfit.webp": {
+  "aspect": 0.912,
+  "file": "items/tide-ballad-bff-outfit.webp",
+  "palette": [
+   "#ede9e5",
+   "#433237",
+   "#a5a3a8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/trendy-pink-basketball-jersey.webp": {
+  "aspect": 0.836,
+  "file": "items/trendy-pink-basketball-jersey.webp",
+  "palette": [
+   "#eda4aa",
+   "#f7f1e2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/trendy-pink-basketball-shorts.webp": {
+  "aspect": 1.202,
+  "file": "items/trendy-pink-basketball-shorts.webp",
+  "palette": [
+   "#efa6c6"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/trendy-yellow-basketball-jersey.webp": {
+  "aspect": 0.836,
+  "file": "items/trendy-yellow-basketball-jersey.webp",
+  "palette": [
+   "#eccc54",
+   "#f8f2dc",
+   "#665a6b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/trendy-yellow-basketball-shorts.webp": {
+  "aspect": 1.202,
+  "file": "items/trendy-yellow-basketball-shorts.webp",
+  "palette": [
+   "#f4d65d",
+   "#423d6a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/twin-tailed-princess-curls.webp": {
+  "aspect": 1.078,
+  "file": "items/twin-tailed-princess-curls.webp",
+  "palette": [
+   "#836b61",
+   "#524339"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/undershorts.webp": {
+  "aspect": 1.25,
+  "file": "items/undershorts.webp",
+  "palette": [
+   "#efe8d8",
+   "#473c34",
+   "#d3c8b2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/valiant-puppy-hat.webp": {
+  "aspect": 1.969,
+  "file": "items/valiant-puppy-hat.webp",
+  "palette": [
+   "#b19e81",
+   "#7f6e57",
+   "#554835"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/vibrant-red-backpack.webp": {
+  "aspect": 0.824,
+  "file": "items/vibrant-red-backpack.webp",
+  "palette": [
+   "#9e2b42",
+   "#4c1e20"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/vibrant-spring-flared-skirt.webp": {
+  "aspect": 1.036,
+  "file": "items/vibrant-spring-flared-skirt.webp",
+  "palette": [
+   "#e5d47e",
+   "#f9f1a9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/vintage-green-trench-coat.webp": {
+  "aspect": 0.773,
+  "file": "items/vintage-green-trench-coat.webp",
+  "palette": [
+   "#94966f",
+   "#806e4e",
+   "#4c4832"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/violet-rain.webp": {
+  "aspect": 0.909,
+  "file": "items/violet-rain.webp",
+  "palette": [
+   "#cfc7c2",
+   "#5e44ab",
+   "#343531"
+  ],
+  "swatch": "#5a42ae"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-adhesive-bandage.webp": {
+  "aspect": 2.043,
+  "file": "items/white-adhesive-bandage.webp",
+  "palette": [
+   "#e2d9c7"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-beret.webp": {
+  "aspect": 1.455,
+  "file": "items/white-beret.webp",
+  "palette": [
+   "#d3c6a5",
+   "#b9a283",
+   "#7a6c57"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-bow-headband.webp": {
+  "aspect": 1.638,
+  "file": "items/white-bow-headband.webp",
+  "palette": [
+   "#fdf9f1",
+   "#dbbeaf",
+   "#4a3428"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-cargo-pants.webp": {
+  "aspect": 0.814,
+  "file": "items/white-cargo-pants.webp",
+  "palette": [
+   "#f8ede6",
+   "#8f8880"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-puffer-coat.webp": {
+  "aspect": 0.77,
+  "file": "items/white-puffer-coat.webp",
+  "palette": [
+   "#dcd6c2",
+   "#948b79"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-puffer-jacket.webp": {
+  "aspect": 1.202,
+  "file": "items/white-puffer-jacket.webp",
+  "palette": [
+   "#d0c9b5",
+   "#f3eddb"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-ruffle-midi-skirt.webp": {
+  "aspect": 1.012,
+  "file": "items/white-ruffle-midi-skirt.webp",
+  "palette": [
+   "#f7f3e2",
+   "#776a50",
+   "#d6cfba"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-skinny-jeans.webp": {
+  "aspect": 0.496,
+  "file": "items/white-skinny-jeans.webp",
+  "palette": [
+   "#e8e2d1",
+   "#6c6453"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-sports-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/white-sports-socks.webp",
+  "palette": [
+   "#f5e6d5",
+   "#763729"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-striped-tights.webp": {
+  "aspect": 0.431,
+  "file": "items/white-striped-tights.webp",
+  "palette": [
+   "#fdf1e0",
+   "#c6b7a0",
+   "#60523d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-suit-vest.webp": {
+  "aspect": 1.169,
+  "file": "items/white-suit-vest.webp",
+  "palette": [
+   "#ddd7c3",
+   "#443628"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-towel-turban.webp": {
+  "aspect": 1.869,
+  "file": "items/white-towel-turban.webp",
+  "palette": [
+   "#fcf8e9",
+   "#ccc1af",
+   "#89806e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-turtleneck-sweater.webp": {
+  "aspect": 1.185,
+  "file": "items/white-turtleneck-sweater.webp",
+  "palette": [
+   "#e8d0b3"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-utility-jumpsuit.webp": {
+  "aspect": 0.621,
+  "file": "items/white-utility-jumpsuit.webp",
+  "palette": [
+   "#e1dac6",
+   "#665c46"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/white-with-yellow-toe-socks.webp": {
+  "aspect": 1.033,
+  "file": "items/white-with-yellow-toe-socks.webp",
+  "palette": [
+   "#f8e8d7",
+   "#fbdb80",
+   "#655439"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wide-awake-sleep-mask.webp": {
+  "aspect": 2.207,
+  "file": "items/wide-awake-sleep-mask.webp",
+  "palette": [
+   "#608063",
+   "#394632"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wild-strawberry.webp": {
+  "aspect": 0.901,
+  "file": "items/wild-strawberry.webp",
+  "palette": [
+   "#c7bab4",
+   "#9e3c42",
+   "#353531"
+  ],
+  "swatch": "#a24242"
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/winter-banquet-dress.webp": {
+  "aspect": 0.863,
+  "file": "items/winter-banquet-dress.webp",
+  "palette": [
+   "#f9f3e5",
+   "#9ccae3",
+   "#bfb4bc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/winter-banquet-headband.webp": {
+  "aspect": 1.984,
+  "file": "items/winter-banquet-headband.webp",
+  "palette": [
+   "#9dd0ea",
+   "#588ccd",
+   "#c6b4bc"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/winter-banquet-shoes.webp": {
+  "aspect": 1.118,
+  "file": "items/winter-banquet-shoes.webp",
+  "palette": [
+   "#a6cfe4",
+   "#4b63a4",
+   "#7795b8"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wispfire-cape.webp": {
+  "aspect": 0.348,
+  "file": "items/wispfire-cape.webp",
+  "palette": [
+   "#cdf1e7",
+   "#b3b6a6",
+   "#5d695a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wispfire-dress-shoes.webp": {
+  "aspect": 1.478,
+  "file": "items/wispfire-dress-shoes.webp",
+  "palette": [
+   "#475166",
+   "#292f42",
+   "#788394"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wispfire-headband.webp": {
+  "aspect": 1.893,
+  "file": "items/wispfire-headband.webp",
+  "palette": [
+   "#f2efe7",
+   "#99958c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wispfire-stacked-pants.webp": {
+  "aspect": 0.608,
+  "file": "items/wispfire-stacked-pants.webp",
+  "palette": [
+   "#bcc7d7",
+   "#606c7e",
+   "#8ea0b5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wispfire-top.webp": {
+  "aspect": 0.899,
+  "file": "items/wispfire-top.webp",
+  "palette": [
+   "#f9eee0",
+   "#adaca2",
+   "#67645a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wonky-cat-smirkin-shoes.webp": {
+  "aspect": 1.208,
+  "file": "items/wonky-cat-smirkin-shoes.webp",
+  "palette": [
+   "#b07f59",
+   "#5b3a24",
+   "#815639"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wonky-cat-witchs-dress.webp": {
+  "aspect": 1.019,
+  "file": "items/wonky-cat-witchs-dress.webp",
+  "palette": [
+   "#7e542f",
+   "#c58a4a",
+   "#efdab9"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wonky-cat-witchs-hat.webp": {
+  "aspect": 1.688,
+  "file": "items/wonky-cat-witchs-hat.webp",
+  "palette": [
+   "#755239",
+   "#c3a382",
+   "#4f321c"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/wonky-cat-witchs-leggings.webp": {
+  "aspect": 0.451,
+  "file": "items/wonky-cat-witchs-leggings.webp",
+  "palette": [
+   "#fdf0e5",
+   "#bfab98"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yakgenuity-bff-outfit.webp": {
+  "aspect": 1.02,
+  "file": "items/yakgenuity-bff-outfit.webp",
+  "palette": [
+   "#3a351d",
+   "#fdedc5",
+   "#f5d989"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yakgenuity-hat.webp": {
+  "aspect": 2.306,
+  "file": "items/yakgenuity-hat.webp",
+  "palette": [
+   "#f4c47c",
+   "#403e3f",
+   "#7d6a50"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-and-blue-collared-sweatshirt.webp": {
+  "aspect": 1.202,
+  "file": "items/yellow-and-blue-collared-sweatshirt.webp",
+  "palette": [
+   "#f4dc83",
+   "#9795d2",
+   "#706676"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-and-white-fleece-pajama-top.webp": {
+  "aspect": 1.133,
+  "file": "items/yellow-and-white-fleece-pajama-top.webp",
+  "palette": [
+   "#faf6e6",
+   "#d0bc93",
+   "#efdfad"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-and-white-polka-dot-cami.webp": {
+  "aspect": 0.871,
+  "file": "items/yellow-and-white-polka-dot-cami.webp",
+  "palette": [
+   "#f8de62",
+   "#fcebbd"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-and-white-striped-ankle-socks.webp": {
+  "aspect": 1.515,
+  "file": "items/yellow-and-white-striped-ankle-socks.webp",
+  "palette": [
+   "#fbe689",
+   "#d0ae5d",
+   "#fcf4d5"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-and-white-striped-knee-socks.webp": {
+  "aspect": 0.579,
+  "file": "items/yellow-and-white-striped-knee-socks.webp",
+  "palette": [
+   "#f3de78",
+   "#fbebc0",
+   "#f9e041"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-and-white-visor.webp": {
+  "aspect": 1.488,
+  "file": "items/yellow-and-white-visor.webp",
+  "palette": [
+   "#f7dc67",
+   "#faf3e1",
+   "#cdaf6e"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-beret.webp": {
+  "aspect": 1.455,
+  "file": "items/yellow-beret.webp",
+  "palette": [
+   "#ab8125",
+   "#674c23"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-denim-shorts.webp": {
+  "aspect": 1.48,
+  "file": "items/yellow-denim-shorts.webp",
+  "palette": [
+   "#faeeca",
+   "#efd995",
+   "#907c59"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-fleece-pajama-pants.webp": {
+  "aspect": 0.676,
+  "file": "items/yellow-fleece-pajama-pants.webp",
+  "palette": [
+   "#f9df81",
+   "#987f49"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-headphones.webp": {
+  "aspect": 1.185,
+  "file": "items/yellow-headphones.webp",
+  "palette": [
+   "#f9e066",
+   "#ece4ca",
+   "#4b3f2b"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-layered-top.webp": {
+  "aspect": 1.299,
+  "file": "items/yellow-layered-top.webp",
+  "palette": [
+   "#eee36f",
+   "#96924d"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-mini-pencil-skirt.webp": {
+  "aspect": 1.32,
+  "file": "items/yellow-mini-pencil-skirt.webp",
+  "palette": [
+   "#e8c751"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-palm-print-shirt.webp": {
+  "aspect": 0.781,
+  "file": "items/yellow-palm-print-shirt.webp",
+  "palette": [
+   "#e7cb57",
+   "#f3eedf",
+   "#c7cb9f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-platform-canvas-shoes.webp": {
+  "aspect": 1.036,
+  "file": "items/yellow-platform-canvas-shoes.webp",
+  "palette": [
+   "#e8c857",
+   "#fdf9ea",
+   "#e9dcb2"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-puffer-jacket.webp": {
+  "aspect": 1.202,
+  "file": "items/yellow-puffer-jacket.webp",
+  "palette": [
+   "#dabc82",
+   "#f6e09f"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-ruffle-midi-skirt.webp": {
+  "aspect": 1.012,
+  "file": "items/yellow-ruffle-midi-skirt.webp",
+  "palette": [
+   "#fde56a"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-shell-jacket.webp": {
+  "aspect": 1.249,
+  "file": "items/yellow-shell-jacket.webp",
+  "palette": [
+   "#f2d75f",
+   "#c0a149"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-sports-crop-top.webp": {
+  "aspect": 1.213,
+  "file": "items/yellow-sports-crop-top.webp",
+  "palette": [
+   "#f7e7b4",
+   "#fffdf0",
+   "#918266"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-sports-shorts.webp": {
+  "aspect": 1.085,
+  "file": "items/yellow-sports-shorts.webp",
+  "palette": [
+   "#f8ef6c",
+   "#948944"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-towel-turban.webp": {
+  "aspect": 1.869,
+  "file": "items/yellow-towel-turban.webp",
+  "palette": [
+   "#fae8a6",
+   "#8c7043",
+   "#cfb076"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yellow-turtleneck-sweater.webp": {
+  "aspect": 1.185,
+  "file": "items/yellow-turtleneck-sweater.webp",
+  "palette": [
+   "#d8bd74"
+  ]
+ },
+ "https://img.petitplanetwiki.net/petitplanet/entries/clothing/yummy-crab-hat.webp": {
+  "aspect": 1.012,
+  "file": "items/yummy-crab-hat.webp",
+  "palette": [
+   "#f26f38",
+   "#a71708",
+   "#e03413"
+  ]
+ }
+}

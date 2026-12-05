@@ -1,7 +1,7 @@
 // The chibi "paper doll": a drawn mannequin with the worn items' icons pinned
 // on top. There are no transparent character sprites for this game, so this
 // is an approximation meant for judging colours, styles and combinations.
-import type { Catalog, EquipSlot, Item } from '../lib/data';
+import { type Catalog, type EquipSlot, imageUrl, type Item } from '../lib/data';
 import type { Outfit } from '../lib/outfit';
 
 const DEFAULT_SKIN = '#f3d6bd';
@@ -34,11 +34,12 @@ function luminanceMatrix(hex: string, gain = 2.1): string {
 }
 
 function Pinned({ item, box, filter, mirror }: { item: Item; box: Box; filter?: string; mirror?: boolean }) {
-  if (!item.image) return null;
+  const src = imageUrl(item);
+  if (!src) return null;
   const transform = mirror ? `translate(${box.x * 2 + box.w} 0) scale(-1 1)` : undefined;
   return (
     <image
-      href={item.image}
+      href={src}
       x={box.x}
       y={box.y}
       width={box.w}

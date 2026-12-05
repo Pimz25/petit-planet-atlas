@@ -22,6 +22,12 @@ export interface RawItem {
   price: string | null;
   quality: Quality | null;
   image: string | null;
+  /** self-hosted cropped copy (relative to the site root) */
+  thumb?: string;
+  /** width / height of the cropped image */
+  aspect?: number;
+  /** up to 3 main colours of the icon, used for the 3D model */
+  palette?: string[];
   swatch?: string;
 }
 
@@ -44,6 +50,12 @@ export interface Catalog {
 }
 
 /** Slots that describe the body rather than clothing: not scored, not bought as outfits. */
+/** URL of the best image for an item: our cropped copy, else the wiki original. */
+export function imageUrl(it: RawItem): string | null {
+  if (it.thumb) return `${import.meta.env.BASE_URL}${it.thumb}`;
+  return it.image;
+}
+
 export const APPEARANCE_SLOTS: EquipSlot[] = ['hairstyle', 'haircolor', 'eyes', 'eyecolor', 'brows', 'skin'];
 
 const DIRECT: Record<string, EquipSlot> = {

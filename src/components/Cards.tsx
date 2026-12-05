@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { COLOR_HEX, type Item, QUALITY_COLOR } from '../lib/data';
+import { COLOR_HEX, type Item, imageUrl, QUALITY_COLOR } from '../lib/data';
 import type { Ownership } from '../lib/outfit';
 import { Icons } from './icons';
 
@@ -10,7 +10,8 @@ export function colorFill(name: string | undefined): string {
 /** Image with a coloured placeholder when the wiki has no picture (or it fails). */
 export function ItemImage({ item, class: cls }: { item: Item; class?: string }) {
   const [broken, setBroken] = useState(false);
-  if (!item.image || broken) {
+  const src = imageUrl(item);
+  if (!src || broken) {
     const [a, b] = [colorFill(item.colors[0]), colorFill(item.colors[1] ?? item.colors[0])];
     return (
       <span class={`fallback ${cls ?? ''}`} style={{ background: `linear-gradient(135deg, ${a} 0 50%, ${b} 50% 100%)` }}>
@@ -21,7 +22,7 @@ export function ItemImage({ item, class: cls }: { item: Item; class?: string }) 
   return (
     <img
       class={cls}
-      src={item.image}
+      src={src}
       alt={item.name}
       loading="lazy"
       decoding="async"
@@ -123,7 +124,7 @@ function BrowGlyph({ name }: { name: string }) {
 
 export function SetCard(props: { name: string; pieces: Item[]; complete: boolean; onClick: () => void; count: string }) {
   const preview = [...props.pieces]
-    .filter((p) => p.image)
+    .filter((p) => imageUrl(p))
     .sort((a, b) => rank(a) - rank(b))
     .slice(0, 3);
   const q = QUALITY_COLOR[props.pieces.find((p) => p.quality)?.quality ?? 'Gray'];
@@ -134,7 +135,7 @@ export function SetCard(props: { name: string; pieces: Item[]; complete: boolean
         <span class="hanger-tag" />
         <span class="set-stack">
           {preview.map((p, i) => (
-            <img key={p.id} src={p.image!} alt="" loading="lazy" class={`stack-${i}`} draggable={false} />
+            <img key={p.id} src={imageUrl(p)!} alt="" loading="lazy" class={`stack-${i}`} draggable={false} />
           ))}
         </span>
         {props.complete && (

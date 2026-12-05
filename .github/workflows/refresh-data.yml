@@ -28,13 +28,13 @@ jobs:
       - name: Commit changes
         id: commit
         run: |
-          if git diff --quiet -- public/data scripts/swatch-cache.json; then
+          git add -A public/data public/items scripts/image-cache.json
+          if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data scripts/swatch-cache.json
           git commit -m "Update item data from wiki" -m "$(grep '^diff:' scrape.log || true)"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
