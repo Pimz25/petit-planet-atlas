@@ -31,7 +31,7 @@ Workflow `Refresh item data` chạy **mỗi thứ Hai lúc 9:43 sáng (giờ VN)
 ## Bật web lần đầu (GitHub Pages)
 1. Repo → **Settings** → **Pages** → *Build and deployment* → Source: **GitHub Actions**.
 2. Tab **Actions** → *Deploy* → **Run workflow** (hoặc push lên `main`).
-3. Link web: `https://<tên-user>.github.io/<tên-repo>/`.
+3. Link web: https://pimz25.github.io/petit-planet-atlas/
 
 ## Dành cho dev / agent
 ```bash

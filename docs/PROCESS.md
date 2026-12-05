@@ -7,7 +7,7 @@
 | 2. Mockup thành spec UI (16 ảnh màn Dress Up trong game) | ✅ Xong, spec nằm trong CLAUDE.md |
 | 3. Khung app Vite + Preact + TS | ✅ Xong |
 | 4. Tính năng: catalog/lọc/tìm, thử đồ + quy tắc slot, Style Check, wishlist, lưu + chia sẻ link, so sánh | ✅ Xong |
-| 5. Test (unit + chụp màn hình desktop/mobile), workflow deploy + cập nhật dữ liệu hằng tuần | ✅ Xong, chờ bật GitHub Pages |
+| 5. Test (unit + chụp màn hình desktop/mobile), workflow deploy + cập nhật dữ liệu hằng tuần | ✅ Đã deploy: https://pimz25.github.io/petit-planet-atlas/ |
 | Mở rộng: tiếng Việt và các ngôn ngữ khác | ⏳ Đã có khung i18n (`src/lib/i18n.ts`) |
 
 Quyết định đã chốt: dùng link ảnh trực tiếp từ wiki (chỉ tải về tự host nếu ảnh wiki quá tệ); giao diện tiếng Anh trước; hình nhân chibi tự vẽ.
