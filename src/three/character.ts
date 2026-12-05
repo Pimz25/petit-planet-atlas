@@ -11,7 +11,7 @@ import { FACE, paintFace } from './face';
 import {
   backKind, bottomKind, faceKind, type HairSpec, hairSpec, hatKind, onePieceKind, type ShoeKind, shoeKind, sockKind, topKind,
 } from './kinds';
-import { buildHair, earringX, type HairCover, hairCrown, hairSide } from './hair';
+import { buildHair, earringX, type HairCover, hairCrown, hairRadius, hairSide } from './hair';
 import { cutout, loadTexture, planarUV, plain, printed, setMap, toonRamp } from './material';
 
 export const DEFAULT_SKIN = '#f3d6bd';
@@ -52,11 +52,11 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
     return m;
   };
   /** Flat cut-outs that turn to face the camera (see applyBillboards). */
-  const addBillboard = (at: Vector3, outward: number, mesh: Mesh, front = 0, name = 'billboard') => {
+  const addBillboard = (at: Vector3, outward: number, mesh: Mesh, front = 0, name = 'billboard', always = false) => {
     mesh.name = name;
     const pivot = new Group();
     pivot.position.copy(at);
-    pivot.userData.billboard = { outward, side: Math.sign(at.x), front };
+    pivot.userData.billboard = { outward, side: Math.sign(at.x), front, always };
     pivot.add(mesh);
     group.add(pivot);
     disposables.push(mesh);
@@ -114,8 +114,8 @@ export function buildCharacter(outfit: Outfit, catalog: Catalog): Built {
   const hatK = hat ? hatKind(hat) : null;
   const cover: HairCover =
     hatK === 'helmet' || (onepiece && onePieceKind(onepiece) === 'onesie') ? 'hood'
-      : hatK === 'band' ? 'band'
-        : hatK && hatK !== 'dome' ? 'crown' : 'none';
+      : hatK === 'band' || hatK === 'headpiece' ? 'band'
+        : hatK ? 'crown' : 'none';
   const hs = hairSpec(hairstyle);
   const faceItem = get('face');
   const ear = get('ear') ?? (faceItem && faceKind(faceItem) === 'earring' ? faceItem : undefined);
@@ -387,7 +387,7 @@ type Adder = (g: BufferGeometry, m: Material, name?: string) => Mesh;
 function buildHat(
   it: Item,
   garment: (it: Item, parts: BufferGeometry[], facing?: 1 | -1, print?: boolean) => MeshToonMaterial,
-  addBillboard: (at: Vector3, outward: number, mesh: Mesh, front?: number, name?: string) => void,
+  addBillboard: (at: Vector3, outward: number, mesh: Mesh, front?: number, name?: string, always?: boolean) => void,
   waits: Promise<unknown>[],
   hair: HairSpec,
 ) {
@@ -399,43 +399,87 @@ function buildHat(
       new Matrix4().makeRotationX(tilt).premultiply(at(0)),
     );
 
+  // Hats are worn down onto the head: their opening (y ≈ 1.67) sits at the
+  // forehead, wider than the hair there, so the head never shows through.
+  const BASE = 1.67;
+  const OPEN = 0.48; // radius of a hat's opening, just outside the hair
+  const ring = (rad: number, tubeR: number, y: number) =>
+    new TorusGeometry(rad, tubeR, 10, 48).applyMatrix4(new Matrix4().makeRotationX(Math.PI / 2)).applyMatrix4(new Matrix4().makeScale(1, 1, 0.93)).applyMatrix4(at(y));
+  /** soft cap hugging the head, `out` above the hair, down to `theta` */
+  const cap = (out: number, theta = 1.13) => headPatch(r + 0.03 + out, 0, Math.PI * 2, 0, theta);
+  /** a flat picture of the item, fitted over the head: width `W`, bottom at `bottom`, kept in front of the head */
+  const sticker = (W: number, maxH: number, bottom: number, front: number) => {
+    const url = imageUrl(it);
+    if (!url) return;
+    const H = Math.min(W / (it.aspect ?? 1.2), maxH);
+    waits.push(
+      loadTexture(url).then((t) => {
+        // kept in front of the hair from every side, curls, puffs and buns included
+        const out = hairCrown(hair) - hairRadius(hair) + (hair.extra === 'double-bun' ? 0.12 : 0);
+        if (t) addBillboard(new Vector3(0, bottom, 0), 0, new Mesh(new PlaneGeometry(W, H).translate(0, H / 2, 0), cutout(t)), front + hair.volume + out, `headwear:${it.id}`, true);
+      }),
+    );
+  };
+
   if (kind === 'brim') {
-    const crown = latheShape([[0.36, 1.76], [0.37, 1.9], [0.32, 2.0], [0.0, 2.03]], 0.95);
-    garment(it, [crown, brim(0.34, 0.64, 1.77, -0.06)]);
+    const crown = latheShape([[OPEN, BASE - 0.01], [OPEN, 1.82], [0.44, 1.97], [0.3, 2.06], [0.0, 2.08]], 0.95);
+    garment(it, [crown, brim(OPEN - 0.03, 0.8, BASE, -0.06)]);
   } else if (kind === 'cone') {
-    const cone = latheShape([[0.37, 1.76], [0.33, 1.88], [0.18, 2.12], [0.0, 2.42]], 0.95);
-    garment(it, [cone, brim(0.35, 0.6, 1.77)]);
+    const cone = latheShape([[OPEN, BASE - 0.01], [0.45, 1.8], [0.25, 2.12], [0.0, 2.5]], 0.95);
+    garment(it, [cone, brim(OPEN - 0.03, 0.72, BASE)]);
   } else if (kind === 'cap') {
-    const dome = headPatch(r + 0.06, 0, Math.PI * 2, 0, 1.12); // above the hair (r + 0.03)
+    const dome = cap(0.03); // above the hair (r + 0.03)
     const visor = new CylinderGeometry(0.3, 0.3, 0.02, 32, 1, false, -Math.PI / 2, Math.PI)
       .applyMatrix4(new Matrix4().makeScale(1, 1, 0.9))
       .applyMatrix4(new Matrix4().makeRotationX(0.18))
-      .applyMatrix4(new Matrix4().makeTranslation(0, 1.76, 0.24));
-    garment(it, /visor/i.test(it.name) ? [headPatch(r + 0.055, 0, Math.PI * 2, 0.62, 0.36), visor] : [dome, visor]);
+      .applyMatrix4(new Matrix4().makeTranslation(0, 1.72, 0.26));
+    garment(it, /visor/i.test(it.name) ? [headPatch(r + 0.055, 0, Math.PI * 2, 0.62, 0.42), visor] : [dome, visor]);
   } else if (kind === 'beret') {
-    const beret = ellipsoid(new Vector3(0.05, 1.86, -0.02), new Vector3(0.5, 0.14, 0.47)).applyMatrix4(
-      new Matrix4().makeTranslation(-0.05, -1.86, 0.02).premultiply(new Matrix4().makeRotationZ(-0.14)).premultiply(new Matrix4().makeTranslation(0.05, 1.86, -0.02)),
+    // worn low and tilted: its band hugs the head, the flat crown overhangs to one side
+    const c = new Vector3(0.05, 1.84, -0.03);
+    const beret = ellipsoid(c, new Vector3(0.56, 0.17, 0.53)).applyMatrix4(
+      new Matrix4().makeTranslation(-c.x, -c.y, -c.z).premultiply(new Matrix4().makeRotationZ(-0.14)).premultiply(new Matrix4().makeTranslation(c.x, c.y, c.z)),
     );
-    garment(it, [beret, ellipsoid(new Vector3(0.0, 2.0, -0.02), new Vector3(0.03, 0.04, 0.03))]);
+    garment(it, [beret, cap(0.035, 0.95), ellipsoid(new Vector3(0.0, 2.02, -0.02), new Vector3(0.03, 0.04, 0.03))]);
   } else if (kind === 'helmet') {
     garment(it, [
       headPatch(r + 0.07, 0, Math.PI * 2, 0, 0.95),
       headPatch(r + 0.068, Math.PI / 2 + 0.85, Math.PI * 2 - 1.7, 0, 1.95),
     ], 1, false);
-  } else if (kind === 'dome') {
-    // novelty hats (plush, animal, ribboned…) have no common shape: show the
-    // icon itself sitting on the head, always facing the viewer
-    const url = imageUrl(it);
-    if (url) {
-      const W = 0.86;
-      const H = Math.min(W / (it.aspect ?? 1.2), 0.72);
-      waits.push(
-        loadTexture(url).then((t) => {
-          // in front of the hair, however full it is
-          if (t) addBillboard(B.head.clone(), 0, new Mesh(new PlaneGeometry(W, H).translate(0, 0.14 + H * 0.36, 0), cutout(t)), 0.46 + hair.volume, `headwear:${it.id}`);
-        }),
-      );
-    }
+  } else if (kind === 'beanie') {
+    // knitted cap with a folded cuff
+    garment(it, [cap(0.05, 1.28), headPatch(r + 0.1, 0, Math.PI * 2, 1.04, 0.26)]); // pulled down to the brows
+  } else if (kind === 'turban') {
+    // wrapped towel: rounded crown, a thick roll round the head, a knot at the front
+    garment(it, [
+      cap(0.06, 1.05),
+      ring(0.45, 0.07, 1.71),
+      ellipsoid(new Vector3(0, 1.98, 0.3), new Vector3(0.13, 0.1, 0.09)),
+      ellipsoid(new Vector3(0.14, 1.9, 0.33), new Vector3(0.09, 0.08, 0.07)),
+    ]);
+  } else if (kind === 'bandana') {
+    // a scarf tied tight over the hair, knot and tails at the back
+    garment(it, [
+      cap(0.04, 1.1),
+      headPatch(r + 0.08, Math.PI / 2 - 1.2, 2.4, 0.9, 0.24), // folded edge over the forehead
+      ellipsoid(new Vector3(0, 1.76, -0.45), new Vector3(0.08, 0.07, 0.06)),
+      tube(new Vector3(0.02, 1.74, -0.48), new Vector3(0.12, 1.62, -0.53), 0.04, 0.014, false),
+      tube(new Vector3(-0.02, 1.74, -0.48), new Vector3(-0.1, 1.61, -0.53), 0.04, 0.014, false),
+    ]);
+  } else if (kind === 'nightcap') {
+    // soft cap whose long tip flops to the side, with a pompom
+    const a = new Vector3(0, 1.98, -0.02);
+    const b = new Vector3(0.28, 2.1, -0.08);
+    const c = new Vector3(0.52, 1.86, -0.12);
+    garment(it, [cap(0.05, 1.1), ring(0.47, 0.05, 1.7), tube(a, b, 0.2, 0.11, false), tube(b, c, 0.11, 0.04, false), ellipsoid(c, new Vector3(0.07, 0.07, 0.07))]);
+  } else if (kind === 'headpiece') {
+    // an ornament on top of the head (hairpins and bows a little smaller)
+    if (/(hairpin|clip|bows?\b)/i.test(it.name)) sticker(0.55, 0.45, 1.8, 0.36);
+    else sticker(0.62, 0.55, 1.84, 0.36);
+  } else if (kind === 'plush') {
+    // novelty hats (animals, food…) have no common shape: the icon itself,
+    // as wide as the head, its lower edge at the forehead
+    sticker(1.0, 0.8, 1.64, 0.5);
   } else {
     // band: a thin arc over the head, plus the icon itself as the decoration
     // over the hair, however full it is; leaning forward, clear of pigtails and buns at the back
@@ -504,12 +548,14 @@ function halfPlane(W: number, H: number, side: 1 | -1, turn: number): BufferGeom
  */
 export function applyBillboards(group: Group, angle: number) {
   for (const child of group.children) {
-    const b = child.userData.billboard as { outward: number; side: number; front: number } | undefined;
+    const b = child.userData.billboard as { outward: number; side: number; front: number; always?: boolean } | undefined;
     if (!b) continue;
     child.rotation.y = -angle;
     const mesh = child.children[0];
     // stickers sit in front of the face when seen from the front and sink into the
-    // head plane from the side/back, so only the part above the head shows there
-    if (mesh) mesh.position.set(b.outward * b.side * Math.cos(angle), 0, b.front * Math.max(0, Math.cos(angle)));
+    // head plane from the side/back, so only the part above the head shows there;
+    // `always` ones (hats drawn from their icon) stay in front of the head from every side
+    const front = b.always ? b.front : b.front * Math.max(0, Math.cos(angle));
+    if (mesh) mesh.position.set(b.outward * b.side * Math.cos(angle), 0, front);
   }
 }

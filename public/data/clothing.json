@@ -2567,10 +2567,10 @@
    "quality": "Gray",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-skirt.webp",
    "thumb": "items/loomix-nova-skirt.webp",
-   "aspect": 1.0,
+   "aspect": 0.932,
    "palette": [
-    "#83b4bb",
-    "#4d534f"
+    "#2a2218",
+    "#474942"
    ]
   },
   {
@@ -2589,10 +2589,11 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-shorts.webp",
    "thumb": "items/lotus-leaf-shorts.webp",
-   "aspect": 1.0,
+   "aspect": 1.068,
    "palette": [
-    "#c7c1ac",
-    "#394531"
+    "#53654a",
+    "#2c3727",
+    "#7e9352"
    ]
   },
   {
@@ -3097,10 +3098,9 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-mini-pencil-skirt.webp",
    "thumb": "items/red-mini-pencil-skirt.webp",
-   "aspect": 1.0,
+   "aspect": 0.919,
    "palette": [
-    "#83b4bb",
-    "#88352a"
+    "#91382c"
    ]
   },
   {
@@ -5575,11 +5575,11 @@
    "quality": "Gray",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/olive-loomix-top.webp",
    "thumb": "items/olive-loomix-top.webp",
-   "aspect": 1.0,
+   "aspect": 0.901,
    "palette": [
-    "#83b4bb",
-    "#f2dda5",
-    "#979868"
+    "#e5c646",
+    "#ead5bc",
+    "#7c7a57"
    ]
   },
   {
@@ -6404,9 +6404,9 @@
    "thumb": "items/stardash-uniform.webp",
    "aspect": 1.0,
    "palette": [
-    "#83b4bb",
-    "#e0dca0",
-    "#716855"
+    "#fdd25f",
+    "#634933",
+    "#a8dbe3"
    ]
   },
   {
@@ -7457,9 +7457,11 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-pink-cat-eye-sunglasses.webp",
    "thumb": "items/chic-pink-cat-eye-sunglasses.webp",
-   "aspect": 1.0,
+   "aspect": 1.034,
    "palette": [
-    "#83b4bb"
+    "#63444d",
+    "#cf6181",
+    "#8f606e"
    ]
   },
   {
@@ -8766,11 +8768,11 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-backpack.webp",
    "thumb": "items/stardash-backpack.webp",
-   "aspect": 1.0,
+   "aspect": 0.945,
    "palette": [
-    "#83b4bb",
-    "#b5a27d",
-    "#55483d"
+    "#d9a96a",
+    "#4c362b",
+    "#e4c498"
    ]
   },
   {
@@ -11538,10 +11540,11 @@
    "quality": "Gray",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-tree-sapling-hat.webp",
    "thumb": "items/handcrafted-tree-sapling-hat.webp",
-   "aspect": 1.0,
+   "aspect": 1.165,
    "palette": [
-    "#c7c1ac",
-    "#7b5e47"
+    "#796149",
+    "#fef4da",
+    "#ebe0ab"
    ]
   },
   {
@@ -11775,11 +11778,11 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-headpiece.webp",
    "thumb": "items/lotus-leaf-headpiece.webp",
-   "aspect": 1.0,
+   "aspect": 1.059,
    "palette": [
-    "#c7c1ac",
-    "#8da657",
-    "#b3c67d"
+    "#acc96a",
+    "#8aac4c",
+    "#5b6d34"
    ]
   },
   {
@@ -11917,10 +11920,11 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-nightcap.webp",
    "thumb": "items/polystar-nightcap.webp",
-   "aspect": 1.0,
+   "aspect": 0.928,
    "palette": [
-    "#83b4bb",
-    "#f4db71"
+    "#f1d158",
+    "#fbed99",
+    "#717142"
    ]
   },
   {
@@ -12084,9 +12088,9 @@
    "thumb": "items/stardash-helmet.webp",
    "aspect": 1.0,
    "palette": [
-    "#83b4bb",
-    "#7e7258",
-    "#c8dbc2"
+    "#71583b",
+    "#88e3e5",
+    "#f1c478"
    ]
   },
   {
@@ -13258,10 +13262,11 @@
    "quality": "Gray",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-patch-socks.webp",
    "thumb": "items/loomix-nova-patch-socks.webp",
-   "aspect": 1.0,
+   "aspect": 0.697,
    "palette": [
-    "#83b4bb",
-    "#5a5d54"
+    "#3f3021",
+    "#e3d8c2",
+    "#69736a"
    ]
   },
   {
@@ -14288,10 +14293,11 @@
    "quality": "Green",
    "image": "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-gloves.webp",
    "thumb": "items/new-rain-gloves.webp",
-   "aspect": 1.0,
+   "aspect": 0.92,
    "palette": [
-    "#83b4bb",
-    "#fbf0de"
+    "#fff2e2",
+    "#948a72",
+    "#74674d"
    ]
   },
   {

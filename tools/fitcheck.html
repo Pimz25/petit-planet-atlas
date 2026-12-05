@@ -29,6 +29,7 @@
         }
         return out;
       };
+      window.slotItems = async (slot) => (await loadCatalog()).items.filter((i) => i.equip === slot).map((i) => i.name);
       window.ready = true;
     </script>
   </body>

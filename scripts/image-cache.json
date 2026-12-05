@@ -1153,10 +1153,12 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-pink-cat-eye-sunglasses.webp": {
-  "aspect": 1.0,
+  "aspect": 1.034,
   "file": "items/chic-pink-cat-eye-sunglasses.webp",
   "palette": [
-   "#83b4bb"
+   "#63444d",
+   "#cf6181",
+   "#8f606e"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/chic-purple-cat-eye-sunglasses.webp": {
@@ -2453,11 +2455,12 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-tree-sapling-hat.webp": {
-  "aspect": 1.0,
+  "aspect": 1.165,
   "file": "items/handcrafted-tree-sapling-hat.webp",
   "palette": [
-   "#c7c1ac",
-   "#7b5e47"
+   "#796149",
+   "#fef4da",
+   "#ebe0ab"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/handcrafted-waving-hand-hat.webp": {
@@ -2872,19 +2875,20 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-patch-socks.webp": {
-  "aspect": 1.0,
+  "aspect": 0.697,
   "file": "items/loomix-nova-patch-socks.webp",
   "palette": [
-   "#83b4bb",
-   "#5a5d54"
+   "#3f3021",
+   "#e3d8c2",
+   "#69736a"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-skirt.webp": {
-  "aspect": 1.0,
+  "aspect": 0.932,
   "file": "items/loomix-nova-skirt.webp",
   "palette": [
-   "#83b4bb",
-   "#4d534f"
+   "#2a2218",
+   "#474942"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/loomix-nova-sneakers.webp": {
@@ -2914,20 +2918,21 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-headpiece.webp": {
-  "aspect": 1.0,
+  "aspect": 1.059,
   "file": "items/lotus-leaf-headpiece.webp",
   "palette": [
-   "#c7c1ac",
-   "#8da657",
-   "#b3c67d"
+   "#acc96a",
+   "#8aac4c",
+   "#5b6d34"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-shorts.webp": {
-  "aspect": 1.0,
+  "aspect": 1.068,
   "file": "items/lotus-leaf-shorts.webp",
   "palette": [
-   "#c7c1ac",
-   "#394531"
+   "#53654a",
+   "#2c3727",
+   "#7e9352"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/lotus-leaf-top.webp": {
@@ -3183,11 +3188,12 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-gloves.webp": {
-  "aspect": 1.0,
+  "aspect": 0.92,
   "file": "items/new-rain-gloves.webp",
   "palette": [
-   "#83b4bb",
-   "#fbf0de"
+   "#fff2e2",
+   "#948a72",
+   "#74674d"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/new-rain-shan.webp": {
@@ -3246,12 +3252,12 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/olive-loomix-top.webp": {
-  "aspect": 1.0,
+  "aspect": 0.901,
   "file": "items/olive-loomix-top.webp",
   "palette": [
-   "#83b4bb",
-   "#f2dda5",
-   "#979868"
+   "#e5c646",
+   "#ead5bc",
+   "#7c7a57"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/orange-and-yellow-argyle-socks.webp": {
@@ -3736,11 +3742,12 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-nightcap.webp": {
-  "aspect": 1.0,
+  "aspect": 0.928,
   "file": "items/polystar-nightcap.webp",
   "palette": [
-   "#83b4bb",
-   "#f4db71"
+   "#f1d158",
+   "#fbed99",
+   "#717142"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/polystar-nightgown.webp": {
@@ -4182,11 +4189,10 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-mini-pencil-skirt.webp": {
-  "aspect": 1.0,
+  "aspect": 0.919,
   "file": "items/red-mini-pencil-skirt.webp",
   "palette": [
-   "#83b4bb",
-   "#88352a"
+   "#91382c"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/red-plaid-pants.webp": {
@@ -4844,30 +4850,30 @@
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-backpack.webp": {
-  "aspect": 1.0,
+  "aspect": 0.945,
   "file": "items/stardash-backpack.webp",
   "palette": [
-   "#83b4bb",
-   "#b5a27d",
-   "#55483d"
+   "#d9a96a",
+   "#4c362b",
+   "#e4c498"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-helmet.webp": {
   "aspect": 1.0,
   "file": "items/stardash-helmet.webp",
   "palette": [
-   "#83b4bb",
-   "#7e7258",
-   "#c8dbc2"
+   "#71583b",
+   "#88e3e5",
+   "#f1c478"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardash-uniform.webp": {
   "aspect": 1.0,
   "file": "items/stardash-uniform.webp",
   "palette": [
-   "#83b4bb",
-   "#e0dca0",
-   "#716855"
+   "#fdd25f",
+   "#634933",
+   "#a8dbe3"
   ]
  },
  "https://img.petitplanetwiki.net/petitplanet/entries/clothing/stardust-glasses.webp": {

@@ -166,12 +166,41 @@ def palette_of(im) -> list[str]:
     return [hex_of(*c[:3]) for c in clusters if c[3] >= 0.07 * total][:3]
 
 
+def strip_disc(im):
+    """Some icons sit on an opaque round backdrop: make it transparent.
+
+    Detected when the middle of all four edges is opaque and the same colour
+    (an item drawn to the edge never is); the backdrop is flood-filled from
+    there, and its soft rim (same colour, partly transparent) is cleared too.
+    """
+    from PIL import ImageDraw
+
+    W, H = im.size
+    pts = [(1, H // 2), (W - 2, H // 2), (W // 2, 1), (W // 2, H - 2)]
+    px = [im.getpixel(p) for p in pts]
+    if any(p[3] < 250 for p in px):
+        return im
+    ref = px[0]
+    if any(sum(abs(a - b) for a, b in zip(p[:3], ref[:3])) > 12 for p in px):
+        return im
+    im = im.copy()
+    for p in pts:
+        if im.getpixel(p)[3]:
+            ImageDraw.floodfill(im, p, (0, 0, 0, 0), thresh=22)
+    data = [
+        (0, 0, 0, 0) if a < 255 and sum(abs(c - r) for c, r in zip((cr, cg, cb), ref[:3])) < 40 else (cr, cg, cb, a)
+        for cr, cg, cb, a in im.getdata()
+    ]
+    im.putdata(data)
+    return im
+
+
 def process_image(data: bytes, item: dict) -> dict:
     """Crop to the visible pixels, save a small self-hosted copy, measure it."""
     import io
     from PIL import Image
 
-    im = Image.open(io.BytesIO(data)).convert("RGBA")
+    im = strip_disc(Image.open(io.BytesIO(data)).convert("RGBA"))
     W, H = im.size
     bbox = im.getchannel("A").point(lambda a: 255 if a > 24 else 0).getbbox() or (0, 0, W, H)
     crop = im.crop(bbox)

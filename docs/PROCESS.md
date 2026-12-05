@@ -92,3 +92,9 @@ Cách làm: viết công cụ `npm run fitcheck` kiểm tra tự động mọi m
 - Băng đô và hình trang trí đặt trước tóc; tai nghe ôm ngoài tóc; khuyên tai treo ngoài tóc, tóc xoăn/locs chừa chỗ tai.
 - Mắt Dewy/Sunlit và lông mày mặc định vẽ khác nhau.
 Lần chạy cuối: 0 lỗi; 6 phần che nhỏ đúng vật lý được ghi kèm lý do trong báo cáo.
+
+## 6. Update 3 – Phụ kiện đầu vừa với đầu (branch `feature/3d-doll`)
+Người dùng: phụ kiện đầu không fit với đầu. Từ đây `feature/3d-doll` chuyên sửa phụ kiện.
+
+Soát toàn bộ 104 món headwear (3 góc). Lỗi: mũ thú bông là ảnh phẳng lơ lửng trước trán, nhìn nghiêng thì mất; mũ rộng vành/nón nhọn nhỏ, đặt trên đỉnh đầu; một số icon còn nền tròn đục.
+Sửa: mũ đội xuống đầu (miệng mũ ở trán, rộng hơn tóc); thêm khuôn mũ len, turban, bandana, mũ ngủ; beret to và thấp hơn; kẹp tóc/nơ không còn vòng băng đô thừa; sticker mũ thú bông vừa bề ngang đầu và luôn ở trước đầu; scraper xoá nền tròn (13 icon). Fit check: 0 lỗi.

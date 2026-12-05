@@ -41,7 +41,14 @@ describe('3D template choice', () => {
     expect(hatKind(item('Bazaar Pointed Hat'))).toBe('cone');
     expect(hatKind(item('Lumenite Miner\'s Hat'))).toBe('helmet');
     expect(hatKind(item('Blue Feather Straw Hat'))).toBe('brim');
-    expect(hatKind(item('Cute Crab Hat'))).toBe('dome');
+    expect(hatKind(item('Cute Crab Hat'))).toBe('plush');
+    expect(hatKind(item('Deckgraff Beanie'))).toBe('beanie');
+    expect(hatKind(item('Pink Towel Turban'))).toBe('turban');
+    expect(hatKind(item('Hardy Work Bandana'))).toBe('bandana');
+    expect(hatKind(item('Polystar Nightcap'))).toBe('nightcap');
+    expect(hatKind(item('Coffee Cup Headpiece'))).toBe('headpiece');
+    expect(hatKind(item('Legato Hairpin'))).toBe('headpiece');
+    expect(hatKind(item('Starry Twin Bows'))).toBe('headpiece');
     expect(faceKind(item('Stardust Glasses'))).toBe('glasses');
     expect(faceKind(item("Galactic Dreamseeker's Earring"))).toBe('earring');
     expect(faceKind(item('Wide-Awake Sleep Mask'))).toBe('decal-eyes');

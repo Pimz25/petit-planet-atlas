@@ -213,8 +213,7 @@ export async function runFitCheck(catalog: Catalog, log: (s: string) => void = (
   /** Angles to measure an item at: flat stickers on a hat sink into the head when turned away. */
   // a headband sits over the front of the head: from behind, the head and hair rightly hide it
   const anglesFor = (slot: EquipSlot, it: Item) =>
-    shape.get(it.id)?.startsWith('cut:') && slot === 'headwear' ? [0]
-    : slot === 'headwear' && hatKind(it) === 'band' ? [0, 90, 270]
+    slot === 'headwear' && hatKind(it) === 'band' ? (shape.get(it.id)?.startsWith('cut:') ? [0] : [0, 90, 270])
       : slot === 'ear' ? [0, 90, 270]
         : ANGLES;
   const decals: Item[] = [];

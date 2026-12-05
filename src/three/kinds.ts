@@ -6,7 +6,9 @@ export type BottomKind = 'shorts' | 'skirt' | 'pants';
 export type OnePieceKind = 'dress' | 'longdress' | 'jumpsuit' | 'onesie';
 export type SockKind = 'socks' | 'tights';
 export type ShoeKind = 'shoes' | 'boots' | 'sandals';
-export type HatKind = 'brim' | 'cone' | 'cap' | 'beret' | 'band' | 'helmet' | 'dome';
+export type HatKind =
+  | 'brim' | 'cone' | 'cap' | 'beret' | 'band' | 'helmet'
+  | 'beanie' | 'turban' | 'bandana' | 'nightcap' | 'headpiece' | 'plush';
 export type FaceKind = 'glasses' | 'earring' | 'decal-eyes' | 'decal-cheek' | 'decal-mouth';
 export type BackKind = 'backpack' | 'cape' | 'wings';
 export type HairKind = 'short' | 'bob' | 'long' | 'pigtails' | 'ponytail' | 'bun' | 'curly';
@@ -49,14 +51,20 @@ export function shoeKind(it: Item): ShoeKind {
 
 export function hatKind(it: Item): HatKind {
   const n = it.name;
-  if (has(n, /(headband|hairband|hair bow|\bbows?\b|ears|headphones|crown|tiara|hairpin|clip|wreath|halo)/i)) return 'band';
+  if (has(n, /(headband|hairband|ears|headphones|crown|tiara|wreath|halo)/i)) return 'band';
+  if (has(n, /(hairpin|clip|hair bow|\bbows?\b)/i)) return 'headpiece'; // pinned in the hair, no band
   if (has(n, /beret/i)) return 'beret';
   if (has(n, /(\bcap\b|visor)/i)) return 'cap';
   if (has(n, /helmet/i)) return 'helmet';
   if (has(n, /(pointed|witch|wizard|party hat|cone)/i)) return 'cone';
   if (has(n, /miner/i)) return 'helmet';
   if (has(n, /(straw|sun ?hat|bucket|fedora|cowboy|top hat|bonnet|brim|boater|explorer|farming)/i)) return 'brim';
-  return 'dome'; // plush / novelty hats that hug the head
+  if (has(n, /beanie/i)) return 'beanie';
+  if (has(n, /turban/i)) return 'turban';
+  if (has(n, /(bandana|kerchief)/i)) return 'bandana';
+  if (has(n, /(nightcap|sleep(ing)? cap)/i)) return 'nightcap';
+  if (has(n, /(headpiece|flower|blossom|leaf)/i)) return 'headpiece'; // an ornament worn on top
+  return 'plush'; // novelty hats (animals, food…): the icon itself, fitted to the head
 }
 
 export function faceKind(it: Item): FaceKind {
